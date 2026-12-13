@@ -1,6 +1,6 @@
 # Enumeration: RedundancyLevel
 
-Defined in: [bee-js/src/types/index.ts:184](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L184)
+Defined in: [bee-js/src/types/index.ts:193](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L193)
 
 Add redundancy to the data being uploaded so that downloaders can download it with better UX.
 0 value is default and does not add any redundancy to the file.
@@ -11,7 +11,7 @@ Add redundancy to the data being uploaded so that downloaders can download it wi
 
 > **INSANE**: `3`
 
-Defined in: [bee-js/src/types/index.ts:188](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L188)
+Defined in: [bee-js/src/types/index.ts:197](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L197)
 
 ***
 
@@ -19,7 +19,7 @@ Defined in: [bee-js/src/types/index.ts:188](https://github.com/ethersphere/bee-j
 
 > **MEDIUM**: `1`
 
-Defined in: [bee-js/src/types/index.ts:186](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L186)
+Defined in: [bee-js/src/types/index.ts:195](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L195)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [bee-js/src/types/index.ts:186](https://github.com/ethersphere/bee-j
 
 > **OFF**: `0`
 
-Defined in: [bee-js/src/types/index.ts:185](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L185)
+Defined in: [bee-js/src/types/index.ts:194](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L194)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [bee-js/src/types/index.ts:185](https://github.com/ethersphere/bee-j
 
 > **PARANOID**: `4`
 
-Defined in: [bee-js/src/types/index.ts:189](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L189)
+Defined in: [bee-js/src/types/index.ts:198](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L198)
 
 ***
 
@@ -43,4 +43,4 @@ Defined in: [bee-js/src/types/index.ts:189](https://github.com/ethersphere/bee-j
 
 > **STRONG**: `2`
 
-Defined in: [bee-js/src/types/index.ts:187](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L187)
+Defined in: [bee-js/src/types/index.ts:196](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L196)

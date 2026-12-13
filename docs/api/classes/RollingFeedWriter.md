@@ -1,6 +1,6 @@
 # Class: RollingFeedWriter
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:81](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L81)
+Defined in: [bee-js/src/modules/rolling-feed.ts:81](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L81)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:81](https://github.com/ethersphe
 
 > **new RollingFeedWriter**(`context`, `baseTopic`, `signer`, `periodLength`): `RollingFeedWriter`
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:82](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L82)
+Defined in: [bee-js/src/modules/rolling-feed.ts:82](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L82)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:82](https://github.com/ethersphe
 
 > **catchUp**(`postageBatchId`, `periodIdx?`, `maxBackfill?`): `Promise`\<`void`\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:148](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L148)
+Defined in: [bee-js/src/modules/rolling-feed.ts:148](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L148)
 
 Backfills up to `maxBackfill` periods strictly between the last populated one and
 `periodIdx` (default: current) with that period's last known payload/reference. Never
@@ -76,7 +76,7 @@ if no populated period is found within that bound.
 
 > **isCaughtUp**(`periodIdx?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:127](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L127)
+Defined in: [bee-js/src/modules/rolling-feed.ts:127](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L127)
 
 True unless the period right before `periodIdx` (default: current) never got mirrored
 forward into it, i.e. the writer went silent for at least one whole period.
@@ -95,9 +95,9 @@ forward into it, i.e. the writer went silent for at least one whole period.
 
 ### uploadPayload()
 
-> **uploadPayload**(`postageBatchId`, `payload`, `options?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+> **uploadPayload**(`postageBatchId`, `payload`, `options?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:89](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L89)
+Defined in: [bee-js/src/modules/rolling-feed.ts:89](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L89)
 
 #### Parameters
 
@@ -111,19 +111,19 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:89](https://github.com/ethersphe
 
 ##### options?
 
-`FeedUploadOptions`
+[`FeedUploadOptions`](../interfaces/FeedUploadOptions.md)
 
 #### Returns
 
-`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
 ***
 
 ### uploadReference()
 
-> **uploadReference**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+> **uploadReference**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:106](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L106)
+Defined in: [bee-js/src/modules/rolling-feed.ts:106](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L106)
 
 #### Parameters
 
@@ -137,8 +137,8 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:106](https://github.com/ethersph
 
 ##### options?
 
-`FeedUploadOptions`
+[`FeedUploadOptions`](../interfaces/FeedUploadOptions.md)
 
 #### Returns
 
-`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>

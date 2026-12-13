@@ -1,6 +1,6 @@
 # Interface: SOCReader
 
-Defined in: [bee-js/src/types/index.ts:485](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L485)
+Defined in: [bee-js/src/types/index.ts:578](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L578)
 
 Interface for downloading single owner chunks
 
@@ -14,7 +14,7 @@ Interface for downloading single owner chunks
 
 > **download**: (`identifier`) => `Promise`\<[`SingleOwnerChunk`](SingleOwnerChunk.md)\>
 
-Defined in: [bee-js/src/types/index.ts:492](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L492)
+Defined in: [bee-js/src/types/index.ts:585](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L585)
 
 Downloads a single owner chunk
 
@@ -36,4 +36,4 @@ The identifier of the chunk
 
 > `readonly` **owner**: [`EthAddress`](../classes/EthAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:486](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L486)
+Defined in: [bee-js/src/types/index.ts:579](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L579)

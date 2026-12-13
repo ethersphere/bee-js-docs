@@ -1,6 +1,6 @@
 # Interface: FeedWriter
 
-Defined in: [bee-js/src/types/index.ts:451](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L451)
+Defined in: [bee-js/src/types/index.ts:544](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L544)
 
 FeedWriter is an interface for updating feeds
 
@@ -14,7 +14,7 @@ FeedWriter is an interface for updating feeds
 
 > `readonly` **owner**: [`EthAddress`](../classes/EthAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L429)
+Defined in: [bee-js/src/types/index.ts:522](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L522)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-j
 
 > `readonly` **topic**: [`Topic`](../classes/Topic.md)
 
-Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L430)
+Defined in: [bee-js/src/types/index.ts:523](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L523)
 
 #### Inherited from
 
@@ -36,19 +36,19 @@ Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-j
 
 ### ~~download()~~
 
-> **download**(`options?`): `Promise`\<`FeedPayloadResult`\>
+> **download**(`options?`): `Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:435](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L435)
+Defined in: [bee-js/src/types/index.ts:528](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L528)
 
 #### Parameters
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedPayloadResult`\>
+`Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
 #### Deprecated
 
@@ -62,9 +62,9 @@ Use `downloadReference` or `downloadPayload` instead to disambiguate how the dat
 
 ### downloadPayload()
 
-> **downloadPayload**(`options?`): `Promise`\<`FeedPayloadResult`\>
+> **downloadPayload**(`options?`): `Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:445](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L445)
+Defined in: [bee-js/src/types/index.ts:538](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L538)
 
 Downloads the feed update (latest if no index is specified) and returns it as a payload.
 
@@ -72,11 +72,11 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedPayloadResult`\>
+`Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
 #### Inherited from
 
@@ -86,9 +86,9 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ### downloadReference()
 
-> **downloadReference**(`options?`): `Promise`\<`FeedReferenceResult`\>
+> **downloadReference**(`options?`): `Promise`\<[`FeedReferenceResult`](FeedReferenceResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:440](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L440)
+Defined in: [bee-js/src/types/index.ts:533](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L533)
 
 Downloads the feed update (latest if no index is specified) and returns it as a reference.
 
@@ -96,11 +96,11 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedReferenceResult`\>
+`Promise`\<[`FeedReferenceResult`](FeedReferenceResult.md)\>
 
 #### Inherited from
 
@@ -110,9 +110,9 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ### ~~upload()~~
 
-> **upload**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\>
+> **upload**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/types/index.ts:463](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L463)
+Defined in: [bee-js/src/types/index.ts:556](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L556)
 
 Upload a new feed update
 
@@ -132,13 +132,13 @@ The reference to be stored in the new update
 
 ##### options?
 
-`FeedUploadOptions`
+[`FeedUploadOptions`](FeedUploadOptions.md)
 
 Additional options like `at`
 
 #### Returns
 
-`Promise`\<[`UploadResult`](UploadResult.md)\>
+`Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
 UpdateResult that points at Single Owner Chunk that contains the new update and pointer to the updated chunk reference.
 
@@ -150,9 +150,9 @@ Use `uploadReference` or `uploadPayload` instead to disambiguate how the data sh
 
 ### uploadPayload()
 
-> **uploadPayload**(`postageBatchId`, `payload`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\>
+> **uploadPayload**(`postageBatchId`, `payload`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/types/index.ts:475](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L475)
+Defined in: [bee-js/src/types/index.ts:568](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L568)
 
 #### Parameters
 
@@ -166,19 +166,19 @@ Defined in: [bee-js/src/types/index.ts:475](https://github.com/ethersphere/bee-j
 
 ##### options?
 
-`FeedUploadOptions`
+[`FeedUploadOptions`](FeedUploadOptions.md)
 
 #### Returns
 
-`Promise`\<[`UploadResult`](UploadResult.md)\>
+`Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
 ***
 
 ### uploadReference()
 
-> **uploadReference**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\>
+> **uploadReference**(`postageBatchId`, `reference`, `options?`): `Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/types/index.ts:469](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L469)
+Defined in: [bee-js/src/types/index.ts:562](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L562)
 
 #### Parameters
 
@@ -192,8 +192,8 @@ Defined in: [bee-js/src/types/index.ts:469](https://github.com/ethersphere/bee-j
 
 ##### options?
 
-`FeedUploadOptions`
+[`FeedUploadOptions`](FeedUploadOptions.md)
 
 #### Returns
 
-`Promise`\<[`UploadResult`](UploadResult.md)\>
+`Promise`\<[`UploadResult`](UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>

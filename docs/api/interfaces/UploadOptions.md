@@ -1,12 +1,13 @@
 # Interface: UploadOptions
 
-Defined in: [bee-js/src/types/index.ts:123](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L123)
+Defined in: [bee-js/src/types/index.ts:132](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L132)
 
 ## Extended by
 
 - [`RedundantUploadOptions`](RedundantUploadOptions.md)
 - [`FileUploadOptions`](FileUploadOptions.md)
 - [`CollectionUploadOptions`](CollectionUploadOptions.md)
+- [`FeedUploadOptions`](FeedUploadOptions.md)
 
 ## Properties
 
@@ -14,7 +15,7 @@ Defined in: [bee-js/src/types/index.ts:123](https://github.com/ethersphere/bee-j
 
 > `optional` **act**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:127](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L127)
+Defined in: [bee-js/src/types/index.ts:136](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L136)
 
 If set to true, an ACT will be created for the uploaded data.
 
@@ -24,7 +25,7 @@ If set to true, an ACT will be created for the uploaded data.
 
 > `optional` **actHistoryAddress**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`Reference`](../classes/Reference.md)
 
-Defined in: [bee-js/src/types/index.ts:129](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L129)
+Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L138)
 
 ***
 
@@ -32,7 +33,7 @@ Defined in: [bee-js/src/types/index.ts:129](https://github.com/ethersphere/bee-j
 
 > `optional` **deferred**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:169](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L169)
+Defined in: [bee-js/src/types/index.ts:178](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L178)
 
 Determines if the uploaded data should be sent to the network immediately (eq. deferred=false) or in a deferred fashion (eq. deferred=true).
 
@@ -53,7 +54,7 @@ true
 
 > `optional` **encrypt**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L148)
+Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L157)
 
 Will encrypt the uploaded data and return longer hash which also includes the decryption key.
 
@@ -69,7 +70,7 @@ Will encrypt the uploaded data and return longer hash which also includes the de
 
 > `optional` **pin**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:139](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L139)
+Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L148)
 
 Will pin the data locally in the Bee node as well.
 
@@ -86,7 +87,7 @@ Locally pinned data is possible to reupload to network if it disappear.
 
 > `optional` **tag**: `number`
 
-Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L157)
+Defined in: [bee-js/src/types/index.ts:166](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L166)
 
 Tags keep track of syncing the data with network. This option allows attach existing Tag UUID to the uploaded data.
 

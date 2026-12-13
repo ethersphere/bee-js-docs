@@ -1,6 +1,6 @@
 # Interface: LastCashoutActionResponse
 
-Defined in: [bee-js/src/types/debug.ts:57](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L57)
+Defined in: [bee-js/src/types/debug.ts:63](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L63)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:57](https://github.com/ethersphere/bee-js
 
 > **lastCashedCheque**: [`Cheque`](Cheque.md) \| `null`
 
-Defined in: [bee-js/src/types/debug.ts:61](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L61)
+Defined in: [bee-js/src/types/debug.ts:67](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L67)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:61](https://github.com/ethersphere/bee-js
 
 > **peer**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:58](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L58)
+Defined in: [bee-js/src/types/debug.ts:64](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L64)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:58](https://github.com/ethersphere/bee-js
 
 > **result**: [`CashoutResult`](CashoutResult.md) \| `null`
 
-Defined in: [bee-js/src/types/debug.ts:62](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L62)
+Defined in: [bee-js/src/types/debug.ts:68](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L68)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/debug.ts:62](https://github.com/ethersphere/bee-js
 
 > **transactionHash**: `string` \| `null`
 
-Defined in: [bee-js/src/types/debug.ts:60](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L60)
+Defined in: [bee-js/src/types/debug.ts:66](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L66)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [bee-js/src/types/debug.ts:60](https://github.com/ethersphere/bee-js
 
 > **uncashedAmount**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:59](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L59)
+Defined in: [bee-js/src/types/debug.ts:65](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L65)

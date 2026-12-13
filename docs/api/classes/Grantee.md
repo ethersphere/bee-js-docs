@@ -1,6 +1,6 @@
 # Class: Grantee
 
-Defined in: [bee-js/src/modules/grantee.ts:11](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/grantee.ts#L11)
+Defined in: [bee-js/src/modules/grantee.ts:12](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/grantee.ts#L12)
 
 Grantee (access control) operations.
 
@@ -12,7 +12,7 @@ Accessed as `bee.grantee`.
 
 > **new Grantee**(`context`): `Grantee`
 
-Defined in: [bee-js/src/modules/grantee.ts:12](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/grantee.ts#L12)
+Defined in: [bee-js/src/modules/grantee.ts:13](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/grantee.ts#L13)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/grantee.ts:12](https://github.com/ethersphere/be
 
 > **create**(`postageBatchId`, `grantees`, `requestOptions?`): `Promise`\<[`GranteesResult`](../interfaces/GranteesResult.md)\>
 
-Defined in: [bee-js/src/modules/grantee.ts:21](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/grantee.ts#L21)
+Defined in: [bee-js/src/modules/grantee.ts:22](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/grantee.ts#L22)
 
 Creates grantees for a postage batch.
 
@@ -62,7 +62,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **get**(`reference`, `requestOptions?`): `Promise`\<[`GetGranteesResult`](../interfaces/GetGranteesResult.md)\>
 
-Defined in: [bee-js/src/modules/grantee.ts:38](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/grantee.ts#L38)
+Defined in: [bee-js/src/modules/grantee.ts:39](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/grantee.ts#L39)
 
 Retrieves the grantees for a given reference.
 
@@ -72,7 +72,7 @@ Retrieves the grantees for a given reference.
 
 The reference.
 
-`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Reference`](../classes/Reference.md)
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`ActReference`](../classes/ActReference.md) | [`Reference`](../classes/Reference.md)
 
 ##### requestOptions?
 
@@ -90,7 +90,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **patch**(`postageBatchId`, `reference`, `history`, `grantees`, `requestOptions?`): `Promise`\<[`GranteesResult`](../interfaces/GranteesResult.md)\>
 
-Defined in: [bee-js/src/modules/grantee.ts:56](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/grantee.ts#L56)
+Defined in: [bee-js/src/modules/grantee.ts:57](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/grantee.ts#L57)
 
 Updates the grantees of a specific reference and history.
 
@@ -106,7 +106,7 @@ The ID of the postage batch.
 
 The reference.
 
-`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Reference`](../classes/Reference.md)
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`ActReference`](../classes/ActReference.md) | [`Reference`](../classes/Reference.md)
 
 ##### history
 

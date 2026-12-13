@@ -1,6 +1,6 @@
 # Interface: DownloadOptions
 
-Defined in: [bee-js/src/types/index.ts:213](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L213)
+Defined in: [bee-js/src/types/index.ts:222](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L222)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:213](https://github.com/ethersphere/bee-j
 
 > `optional` **actHistoryAddress**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`Reference`](../classes/Reference.md)
 
-Defined in: [bee-js/src/types/index.ts:237](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L237)
+Defined in: [bee-js/src/types/index.ts:246](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L246)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:237](https://github.com/ethersphere/bee-j
 
 > `optional` **actPublisher**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`PublicKey`](../classes/PublicKey.md)
 
-Defined in: [bee-js/src/types/index.ts:235](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L235)
+Defined in: [bee-js/src/types/index.ts:244](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L244)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:235](https://github.com/ethersphere/bee-j
 
 > `optional` **actTimestamp**: `string` \| `number`
 
-Defined in: [bee-js/src/types/index.ts:239](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L239)
+Defined in: [bee-js/src/types/index.ts:248](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L248)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:239](https://github.com/ethersphere/bee-j
 
 > `optional` **fallback**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:226](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L226)
+Defined in: [bee-js/src/types/index.ts:235](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L235)
 
 Specify if the retrieve strategies (chunk prefetching on redundant data) are used in a fallback cascade. The default is true.
 
@@ -44,7 +44,7 @@ Only applicable for erasure coded data.
 
 > `optional` **redundancyStrategy**: [`RedundancyStrategy`](../enumerations/RedundancyStrategy.md)
 
-Defined in: [bee-js/src/types/index.ts:219](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L219)
+Defined in: [bee-js/src/types/index.ts:228](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L228)
 
 Specify the retrieve strategy on redundant data.
 
@@ -56,7 +56,7 @@ Only applicable for erasure coded data.
 
 > `optional` **timeoutMs**: `number`
 
-Defined in: [bee-js/src/types/index.ts:233](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L233)
+Defined in: [bee-js/src/types/index.ts:242](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L242)
 
 Specify the timeout for chunk retrieval. The default is 30 seconds.
 

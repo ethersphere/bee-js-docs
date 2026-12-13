@@ -1,6 +1,6 @@
 # Interface: Tag
 
-Defined in: [bee-js/src/types/index.ts:297](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L297)
+Defined in: [bee-js/src/types/index.ts:306](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L306)
 
 Object that contains information about upload progress of data to network.
 
@@ -18,7 +18,7 @@ The actual progress of the upload can be tracked by the `seen + synced` properti
 
 > **address**: `string`
 
-Defined in: [bee-js/src/types/index.ts:304](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L304)
+Defined in: [bee-js/src/types/index.ts:313](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L313)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [bee-js/src/types/index.ts:304](https://github.com/ethersphere/bee-j
 
 > **seen**: `number`
 
-Defined in: [bee-js/src/types/index.ts:299](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L299)
+Defined in: [bee-js/src/types/index.ts:308](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L308)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [bee-js/src/types/index.ts:299](https://github.com/ethersphere/bee-j
 
 > **sent**: `number`
 
-Defined in: [bee-js/src/types/index.ts:301](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L301)
+Defined in: [bee-js/src/types/index.ts:310](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L310)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [bee-js/src/types/index.ts:301](https://github.com/ethersphere/bee-j
 
 > **split**: `number`
 
-Defined in: [bee-js/src/types/index.ts:298](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L298)
+Defined in: [bee-js/src/types/index.ts:307](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L307)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [bee-js/src/types/index.ts:298](https://github.com/ethersphere/bee-j
 
 > **startedAt**: `string`
 
-Defined in: [bee-js/src/types/index.ts:305](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L305)
+Defined in: [bee-js/src/types/index.ts:314](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L314)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [bee-js/src/types/index.ts:305](https://github.com/ethersphere/bee-j
 
 > **stored**: `number`
 
-Defined in: [bee-js/src/types/index.ts:300](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L300)
+Defined in: [bee-js/src/types/index.ts:309](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L309)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [bee-js/src/types/index.ts:300](https://github.com/ethersphere/bee-j
 
 > **synced**: `number`
 
-Defined in: [bee-js/src/types/index.ts:302](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L302)
+Defined in: [bee-js/src/types/index.ts:311](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L311)
 
 ***
 
@@ -74,4 +74,4 @@ Defined in: [bee-js/src/types/index.ts:302](https://github.com/ethersphere/bee-j
 
 > **uid**: `number`
 
-Defined in: [bee-js/src/types/index.ts:303](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L303)
+Defined in: [bee-js/src/types/index.ts:312](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L312)

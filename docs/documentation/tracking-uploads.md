@@ -137,6 +137,27 @@ Upload fully synced!
 ```
 
 
+## Listing Tags
+
+`bee.tag.getAll()` returns the node's tags one page at a time. Pass `limit` to set the page size, and page through the list with one of two options:
+
+- `offset` skips a number of tags. When uploads create tags while you are paging, the pages can shift and repeat or skip a tag.
+- `after` returns the tags whose UID comes after the given one. Pass the `uid` of the last tag of the previous page, and the pages stay stable while new tags are created.
+
+```js
+let page = await bee.tag.getAll({ limit: 100 })
+
+while (page.length > 0) {
+  for (const tag of page) {
+    console.log(tag.uid, `${tag.synced + tag.seen}/${tag.split}`)
+  }
+
+  page = await bee.tag.getAll({ limit: 100, after: page[page.length - 1].uid })
+}
+```
+
+Paging with `after` requires Bee 2.8.4 or later.
+
 ## Deleting Tags
 
 You can delete tags you no longer need using their UID:

@@ -42,7 +42,7 @@ Operations on the `Bee` class are grouped into namespaces by subject. Instead of
 | [`bee.feed`](../api/classes/Feed.md) | Feed readers, writers and manifests. |
 | [`bee.rollingFeed`](../api/classes/RollingFeed.md) | Rolling feed readers and writers. |
 | [`bee.soc`](../api/classes/Soc.md) | Single owner chunk readers and writers. |
-| [`bee.messaging`](../api/classes/Messaging.md) | PSS and GSOC messaging. |
+| [`bee.messaging`](../api/classes/Messaging.md) | PSS, GSOC and BPS messaging. |
 | [`bee.stamp`](../api/classes/Stamp.md) | Postage batches expressed in amount and depth. |
 | [`bee.storage`](../api/classes/Storage.md) | Postage batches expressed in size and duration. |
 | [`bee.tag`](../api/classes/Tag.md) | Tags for tracking upload progress. |
@@ -62,6 +62,10 @@ A handful of methods stay directly on `bee` because they do not belong to any on
 
 :::tip Migrating from v12 or earlier
 Earlier versions exposed every method directly on `bee`, for example `bee.uploadData` and `bee.getAllPostageBatch`. Those are now `bee.data.upload` and `bee.stamp.getAll`. A codemod ships with the library and rewrites the call sites for you. See [Migrating from v12 to v13](./migrating-to-v13.md) for the full mapping and the other breaking changes.
+:::
+
+:::tip Migrating from v13
+Version 14 requires Bee 2.8.4, returns 81-byte `ActReference` values for ACT uploads, and moves to `core-sdk` 2.x with a new `ChunkSplitter` constructor. See [Migrating from v13 to v14](./migrating-to-v14.md).
 :::
 
 ### Type interfaces
@@ -92,6 +96,7 @@ The `toString` method uses `toHex`.
 | Name          | Description                         | Methods                         |
 | ------------- | ----------------------------------- | ------------------------------- |
 | Reference     | 32/64 bytes reference (chunk, feed) | `toCid`                         |
+| ActReference  | 81 bytes ACT reference; also accepts legacy 32/64 bytes | `isLegacy`, `static seal` |
 | Identifier    | 32 bytes identifier (SOC, Feed)     | -                               |
 | TransactionId | 32 bytes transaction ID             | -                               |
 | FeedIndex     | 8 bytes feed index (BE)             | `static fromBigInt`, `toBigInt` |
@@ -130,13 +135,13 @@ Both use 1000 rather than 1024 as the base for unit conversions, matching the Sw
 | Name          | Description                                          | Methods                                                                                                                                         |
 | ------------- | ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | MantarayNode  | Compact trie with reference values and JSON metadata | `addFork`, `removeFork`, `calculateSelfAddress`, `find`, `findClosest`, `collect`, `marshal`, `unmarshal`, `saveRecursively`, `loadRecursively` |
-| ChunkSplitter | Streaming BMT that turns a byte stream into chunks   | `append`, `finalize`, `static root`, `static encryptedRoot`                                                                                     |
+| ChunkSplitter | Streaming BMT that turns a byte stream into chunks   | `append`, `finalize`, `static split`, `static root`, `static encryptedRoot`                                                                     |
 | ChunkBuilder  | A single chunk under construction                    | `build`, `hash`, `encryptedHash`                                                                                                                |
 | ChunkJoiner   | Reassembles a chunk tree back into bytes             | `join`, `static collect`, `static collectEncrypted`                                                                                             |
 | Stamper       | Signs postage stamps locally                         | `stamp`, `getState`, `static fromBlank`, `static fromState`                                                                                     |
 
-:::note `MerkleTree` was renamed
-`MerkleTree` is now `ChunkSplitter`, and `ChunkBuilder.hash()` returns a `Reference` rather than a `Uint8Array`. The [codemod](./migrating-to-v13.md) handles both changes.
+:::note `ChunkSplitter` options
+`ChunkSplitter` takes an options object, `new ChunkSplitter({ encrypted, redundancyLevel, onChunk })`, and calls `onChunk` with the `address` and `data` of every chunk it produces. `finalize()` returns the root `Reference`. Before v14 the constructor took a batch callback; the [codemod](./migrating-to-v14.md#core-sdk-20) converts most uses. In v12 and earlier the class was called `MerkleTree`.
 :::
 
 ### Swarm objects
@@ -176,6 +181,7 @@ The node mode column reads as a minimum, so a more capable node also serves the 
 | `file.download` | `GET /bzz/:reference` [🔗](https://docs.ethswarm.org/api/#tag/BZZ/paths/~1bzz~1%7Breference%7D/get) | Ultra-light |
 | `file.download` _with path_ | `GET /bzz/:reference/:path` [🔗](https://docs.ethswarm.org/api/#tag/BZZ/paths/~1bzz~1%7Breference%7D~1%7Bpath%7D/get) | Ultra-light |
 | `file.downloadReadable` | `GET /bzz/:reference` [🔗](https://docs.ethswarm.org/api/#tag/BZZ/paths/~1bzz~1%7Breference%7D/get) | Ultra-light |
+| `file.probe` | `HEAD /bzz/:reference/:path` [🔗](https://docs.ethswarm.org/api/#tag/BZZ/paths/~1bzz~1%7Breference%7D~1%7Bpath%7D/head) | Ultra-light |
 
 #### `bee.collection`
 
@@ -193,6 +199,7 @@ The node mode column reads as a minimum, so a more capable node also serves the 
 | --- | --- | --- |
 | `chunk.upload` | `POST /chunks` [🔗](https://docs.ethswarm.org/api/#tag/Chunk/paths/~1chunks/post) | Light |
 | `chunk.download` | `GET /chunks/:reference` [🔗](https://docs.ethswarm.org/api/#tag/Chunk/paths/~1chunks~1%7Baddress%7D/get) | Ultra-light |
+| `chunk.openStream` _Websocket_ | `GET /chunks/stream` [🔗](https://docs.ethswarm.org/api/#tag/Chunk/paths/~1chunks~1stream/get) | Ultra-light (`get`), Light (`put`) |
 
 #### `bee.feed`
 
@@ -229,6 +236,8 @@ The node mode column reads as a minimum, so a more capable node also serves the 
 | `messaging.pssReceive` | `GET /pss/subscribe/:topic` [🔗](https://docs.ethswarm.org/api/#tag/Postal-Service-for-Swarm/paths/~1pss~1subscribe~1%7Btopic%7D/get) | Full |
 | `messaging.gsocSend` | `POST /soc/:owner/:identifier` [🔗](https://docs.ethswarm.org/api/#tag/Single-owner-chunk/paths/~1soc~1%7Bowner%7D~1%7Bid%7D/post) | Light |
 | `messaging.gsocSubscribe` _Websocket_ | `GET /gsoc/subscribe/:address` | Full |
+| `messaging.bpsSubscribe` _Websocket_ | `GET /bps/feeds/subscribe/:principal/:topic` | Ultra-light |
+| `messaging.bpsPublish` _Websocket_ | `GET /bps/feeds/subscribe/:principal/:topic` | Ultra-light |
 
 #### `bee.stamp`
 
@@ -327,6 +336,7 @@ The node mode column reads as a minimum, so a more capable node also serves the 
 | `connectivity.isGateway` | `GET /gateway` | Ultra-light |
 | `connectivity.getNodeAddresses` | `GET /addresses` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1addresses/get) | Ultra-light |
 | `connectivity.getPeers` | `GET /peers` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1peers/get) | Ultra-light |
+| `connectivity.connect` | `POST /connect/:multiaddress` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1connect~1%7Bmulti-address%7D/post) | Ultra-light |
 | `connectivity.getBlocklist` | `GET /blocklist` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1blocklist/get) | Ultra-light |
 | `connectivity.removePeer` | `DELETE /peers/:peer` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1peers~1%7Baddress%7D/delete) | Ultra-light |
 | `connectivity.ping` | `POST /pingpong/:peer` [🔗](https://docs.ethswarm.org/api/#tag/Connectivity/paths/~1pingpong~1%7Bpeer-id%7D/post) | Ultra-light |
@@ -382,7 +392,8 @@ The node mode column reads as a minimum, so a more capable node also serves the 
 | --- | --- | --- |
 | `transaction.getAll` | `GET /transactions` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions/get) | Light |
 | `transaction.get` | `GET /transactions/:id` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions~1%7BtxHash%7D/get) | Light |
-| `transaction.rebroadcast` | `POST /transactions/:id` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions~1%7BtxHash%7D/post) | Light |
+| `transaction.resend` | `POST /transactions/:id` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions~1%7BtxHash%7D/post) | Light |
+| `transaction.rebroadcast` _deprecated_ | `POST /transactions/:id` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions~1%7BtxHash%7D/post) | Light |
 | `transaction.cancel` | `DELETE /transactions/:id` [🔗](https://docs.ethswarm.org/api/#tag/Transaction/paths/~1transactions~1%7BtxHash%7D/delete) | Light |
 
 #### Directly on `bee`

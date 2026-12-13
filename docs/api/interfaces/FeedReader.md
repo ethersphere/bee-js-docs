@@ -1,6 +1,6 @@
 # Interface: FeedReader
 
-Defined in: [bee-js/src/types/index.ts:428](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L428)
+Defined in: [bee-js/src/types/index.ts:521](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L521)
 
 FeedReader is an interface for downloading feed updates
 
@@ -14,7 +14,7 @@ FeedReader is an interface for downloading feed updates
 
 > `readonly` **owner**: [`EthAddress`](../classes/EthAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L429)
+Defined in: [bee-js/src/types/index.ts:522](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L522)
 
 ***
 
@@ -22,25 +22,25 @@ Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-j
 
 > `readonly` **topic**: [`Topic`](../classes/Topic.md)
 
-Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L430)
+Defined in: [bee-js/src/types/index.ts:523](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L523)
 
 ## Methods
 
 ### ~~download()~~
 
-> **download**(`options?`): `Promise`\<`FeedPayloadResult`\>
+> **download**(`options?`): `Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:435](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L435)
+Defined in: [bee-js/src/types/index.ts:528](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L528)
 
 #### Parameters
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedPayloadResult`\>
+`Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
 #### Deprecated
 
@@ -50,9 +50,9 @@ Use `downloadReference` or `downloadPayload` instead to disambiguate how the dat
 
 ### downloadPayload()
 
-> **downloadPayload**(`options?`): `Promise`\<`FeedPayloadResult`\>
+> **downloadPayload**(`options?`): `Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:445](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L445)
+Defined in: [bee-js/src/types/index.ts:538](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L538)
 
 Downloads the feed update (latest if no index is specified) and returns it as a payload.
 
@@ -60,19 +60,19 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedPayloadResult`\>
+`Promise`\<[`FeedPayloadResult`](FeedPayloadResult.md)\>
 
 ***
 
 ### downloadReference()
 
-> **downloadReference**(`options?`): `Promise`\<`FeedReferenceResult`\>
+> **downloadReference**(`options?`): `Promise`\<[`FeedReferenceResult`](FeedReferenceResult.md)\>
 
-Defined in: [bee-js/src/types/index.ts:440](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L440)
+Defined in: [bee-js/src/types/index.ts:533](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L533)
 
 Downloads the feed update (latest if no index is specified) and returns it as a reference.
 
@@ -80,8 +80,8 @@ Downloads the feed update (latest if no index is specified) and returns it as a 
 
 ##### options?
 
-`FeedUpdateOptions`
+[`FeedUpdateOptions`](FeedUpdateOptions.md)
 
 #### Returns
 
-`Promise`\<`FeedReferenceResult`\>
+`Promise`\<[`FeedReferenceResult`](FeedReferenceResult.md)\>

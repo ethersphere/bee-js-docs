@@ -1,6 +1,6 @@
 # Class: BeeError
 
-Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/utils/error.ts#L1)
+Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/error.ts#L1)
 
 ## Extends
 
@@ -10,6 +10,7 @@ Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/
 
 - [`BeeArgumentError`](BeeArgumentError.md)
 - [`BeeResponseError`](BeeResponseError.md)
+- [`ChunkStreamError`](ChunkStreamError.md)
 
 ## Constructors
 
@@ -17,7 +18,7 @@ Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/
 
 > **new BeeError**(`message`): `BeeError`
 
-Defined in: [bee-js/src/utils/error.ts:2](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/utils/error.ts#L2)
+Defined in: [bee-js/src/utils/error.ts:2](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/error.ts#L2)
 
 #### Parameters
 

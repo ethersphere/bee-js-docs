@@ -1,6 +1,6 @@
 # Class: Messaging
 
-Defined in: [bee-js/src/modules/messaging.ts:41](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L41)
+Defined in: [bee-js/src/modules/messaging.ts:55](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L55)
 
 Messaging protocols — PSS (Postal Service for Swarm) and GSOC. Method names keep
 their `pss`/`gsoc` prefixes to distinguish the two protocols within the namespace.
@@ -13,7 +13,7 @@ Accessed as `bee.messaging`.
 
 > **new Messaging**(`context`): `Messaging`
 
-Defined in: [bee-js/src/modules/messaging.ts:42](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L42)
+Defined in: [bee-js/src/modules/messaging.ts:56](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L56)
 
 #### Parameters
 
@@ -27,11 +27,75 @@ Defined in: [bee-js/src/modules/messaging.ts:42](https://github.com/ethersphere/
 
 ## Methods
 
+### bpsPublish()
+
+> **bpsPublish**(`principal`, `topic`, `options`, `handler?`): `Promise`\<[`BpsPublisher`](../interfaces/BpsPublisher.md)\>
+
+Defined in: [bee-js/src/modules/messaging.ts:316](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L316)
+
+Opens a BPS publisher stream as the signer (the principal or a rostered seat); resolves once authenticated.
+
+#### Parameters
+
+##### principal
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`EthAddress`](../classes/EthAddress.md)
+
+##### topic
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Topic`](../classes/Topic.md)
+
+##### options
+
+[`BpsPublishOptions`](../interfaces/BpsPublishOptions.md)
+
+##### handler?
+
+[`BpsMessageHandler`](../interfaces/BpsMessageHandler.md)\<[`BpsPublisher`](../interfaces/BpsPublisher.md)\>
+
+#### Returns
+
+`Promise`\<[`BpsPublisher`](../interfaces/BpsPublisher.md)\>
+
+***
+
+### bpsSubscribe()
+
+> **bpsSubscribe**(`principal`, `topic`, `handler`, `options`): [`BpsSubscription`](../interfaces/BpsSubscription.md)
+
+Defined in: [bee-js/src/modules/messaging.ts:278](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L278)
+
+Subscribes to a BPS live channel; pass a previous subscription's `position` to resume without duplicates.
+
+#### Parameters
+
+##### principal
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`EthAddress`](../classes/EthAddress.md)
+
+##### topic
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Topic`](../classes/Topic.md)
+
+##### handler
+
+[`BpsMessageHandler`](../interfaces/BpsMessageHandler.md)
+
+##### options
+
+[`BpsSubscribeOptions`](../interfaces/BpsSubscribeOptions.md)
+
+#### Returns
+
+[`BpsSubscription`](../interfaces/BpsSubscription.md)
+
+***
+
 ### gsocMine()
 
 > **gsocMine**(`targetOverlay`, `identifier`, `proximity`): [`PrivateKey`](../classes/PrivateKey.md)
 
-Defined in: [bee-js/src/modules/messaging.ts:154](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L154)
+Defined in: [bee-js/src/modules/messaging.ts:168](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L168)
 
 Mines the signer (a private key) to be used to send GSOC messages to the specific target overlay address.
 
@@ -57,9 +121,9 @@ Mines the signer (a private key) to be used to send GSOC messages to the specifi
 
 ### gsocSend()
 
-> **gsocSend**(`postageBatchId`, `signer`, `identifier`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+> **gsocSend**(`postageBatchId`, `signer`, `identifier`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/messaging.ts:189](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L189)
+Defined in: [bee-js/src/modules/messaging.ts:203](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L203)
 
 Sends a GSOC message with the specified signer and identifier.
 
@@ -95,7 +159,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 #### Returns
 
-`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
 ***
 
@@ -103,7 +167,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **gsocSubscribe**(`address`, `identifier`, `handler`, `options?`): [`GsocSubscription`](../interfaces/GsocSubscription.md)
 
-Defined in: [bee-js/src/modules/messaging.ts:217](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L217)
+Defined in: [bee-js/src/modules/messaging.ts:231](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L231)
 
 Subscribes to GSOC messages for the specified owner (of the signer) and identifier.
 
@@ -139,7 +203,7 @@ SOC fields to receive and whether to cache the wrapped chunk; requires Bee 2.8.3
 
 > **pssReceive**(`topic`, `timeoutMsec`): `Promise`\<[`Bytes`](../classes/Bytes.md)\>
 
-Defined in: [bee-js/src/modules/messaging.ts:114](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L114)
+Defined in: [bee-js/src/modules/messaging.ts:128](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L128)
 
 Receives a single message using the Postal Service for Swarm.
 
@@ -169,7 +233,7 @@ Timeout in milliseconds
 
 > **pssSend**(`postageBatchId`, `topic`, `target`, `data`, `recipient?`, `requestOptions?`): `Promise`\<`void`\>
 
-Defined in: [bee-js/src/modules/messaging.ts:56](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L56)
+Defined in: [bee-js/src/modules/messaging.ts:70](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L70)
 
 Sends data to a recipient or target with the Postal Service for Swarm.
 
@@ -223,7 +287,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **pssSubscribe**(`topic`, `handler`): [`PssSubscription`](../interfaces/PssSubscription.md)
 
-Defined in: [bee-js/src/modules/messaging.ts:80](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/messaging.ts#L80)
+Defined in: [bee-js/src/modules/messaging.ts:94](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/messaging.ts#L94)
 
 Subscribes to messages for the given topic with the Postal Service for Swarm.
 

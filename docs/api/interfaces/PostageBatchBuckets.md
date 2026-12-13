@@ -1,6 +1,6 @@
 # Interface: PostageBatchBuckets
 
-Defined in: [bee-js/src/types/index.ts:584](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L584)
+Defined in: [bee-js/src/types/index.ts:677](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L677)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:584](https://github.com/ethersphere/bee-j
 
 > **bucketDepth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:586](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L586)
+Defined in: [bee-js/src/types/index.ts:679](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L679)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:586](https://github.com/ethersphere/bee-j
 
 > **buckets**: [`BatchBucket`](BatchBucket.md)[]
 
-Defined in: [bee-js/src/types/index.ts:588](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L588)
+Defined in: [bee-js/src/types/index.ts:681](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L681)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:588](https://github.com/ethersphere/bee-j
 
 > **bucketUpperBound**: `number`
 
-Defined in: [bee-js/src/types/index.ts:587](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L587)
+Defined in: [bee-js/src/types/index.ts:680](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L680)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/index.ts:587](https://github.com/ethersphere/bee-j
 
 > **depth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:585](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L585)
+Defined in: [bee-js/src/types/index.ts:678](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L678)

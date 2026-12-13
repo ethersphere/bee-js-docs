@@ -1,6 +1,6 @@
 # Class: RollingFeedReader
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L211)
+Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L211)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersph
 
 > **new RollingFeedReader**(`context`, `baseTopic`, `owner`, `periodLength`): `RollingFeedReader`
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L212)
+Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L212)
 
 #### Parameters
 
@@ -36,9 +36,9 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersph
 
 ### downloadPayload()
 
-> **downloadPayload**(`options?`): `Promise`\<`FeedPayloadResult`\>
+> **downloadPayload**(`options?`): `Promise`\<[`FeedPayloadResult`](../interfaces/FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:223](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L223)
+Defined in: [bee-js/src/modules/rolling-feed.ts:223](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L223)
 
 Reads the current period's feed; falls back to the previous period once if empty,
 to tolerate clock skew between writer and reader.
@@ -47,22 +47,22 @@ to tolerate clock skew between writer and reader.
 
 ##### options?
 
-`Omit`\<`FeedUpdateOptions`, `"index"`\>
+`Omit`\<[`FeedUpdateOptions`](../interfaces/FeedUpdateOptions.md), `"index"`\>
 
 #### Returns
 
-`Promise`\<`FeedPayloadResult`\>
+`Promise`\<[`FeedPayloadResult`](../interfaces/FeedPayloadResult.md)\>
 
 ***
 
 ### downloadReference()
 
-> **downloadReference**(): `Promise`\<`FeedReferenceResult`\>
+> **downloadReference**(): `Promise`\<[`FeedReferenceResult`](../interfaces/FeedReferenceResult.md)\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:241](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L241)
+Defined in: [bee-js/src/modules/rolling-feed.ts:241](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L241)
 
 Same as `downloadPayload`, but for a reference to data uploaded elsewhere.
 
 #### Returns
 
-`Promise`\<`FeedReferenceResult`\>
+`Promise`\<[`FeedReferenceResult`](../interfaces/FeedReferenceResult.md)\>

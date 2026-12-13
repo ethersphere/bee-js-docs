@@ -1,6 +1,6 @@
 # Interface: Readiness
 
-Defined in: [bee-js/src/types/debug.ts:117](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L117)
+Defined in: [bee-js/src/types/debug.ts:123](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L123)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:117](https://github.com/ethersphere/bee-j
 
 > **apiVersion**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:120](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L120)
+Defined in: [bee-js/src/types/debug.ts:126](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L126)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:120](https://github.com/ethersphere/bee-j
 
 > **status**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:118](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L118)
+Defined in: [bee-js/src/types/debug.ts:124](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L124)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [bee-js/src/types/debug.ts:118](https://github.com/ethersphere/bee-j
 
 > **version**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:119](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L119)
+Defined in: [bee-js/src/types/debug.ts:125](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L125)

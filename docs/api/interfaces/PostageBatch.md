@@ -1,6 +1,6 @@
 # Interface: PostageBatch
 
-Defined in: [bee-js/src/types/index.ts:525](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L525)
+Defined in: [bee-js/src/types/index.ts:618](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L618)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:525](https://github.com/ethersphere/bee-j
 
 > **amount**: [`NumberString`](../type-aliases/NumberString.md)
 
-Defined in: [bee-js/src/types/index.ts:539](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L539)
+Defined in: [bee-js/src/types/index.ts:632](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L632)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:539](https://github.com/ethersphere/bee-j
 
 > **batchID**: [`BatchId`](../classes/BatchId.md)
 
-Defined in: [bee-js/src/types/index.ts:526](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L526)
+Defined in: [bee-js/src/types/index.ts:619](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L619)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:526](https://github.com/ethersphere/bee-j
 
 > **blockNumber**: `number`
 
-Defined in: [bee-js/src/types/index.ts:541](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L541)
+Defined in: [bee-js/src/types/index.ts:634](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L634)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:541](https://github.com/ethersphere/bee-j
 
 > **bucketDepth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:540](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L540)
+Defined in: [bee-js/src/types/index.ts:633](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L633)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/types/index.ts:540](https://github.com/ethersphere/bee-j
 
 > **depth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:538](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L538)
+Defined in: [bee-js/src/types/index.ts:631](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L631)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [bee-js/src/types/index.ts:538](https://github.com/ethersphere/bee-j
 
 > **duration**: [`Duration`](../classes/Duration.md)
 
-Defined in: [bee-js/src/types/index.ts:546](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L546)
+Defined in: [bee-js/src/types/index.ts:639](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L639)
 
 Estimated time until the batch expires
 
@@ -58,7 +58,7 @@ Estimated time until the batch expires
 
 > **immutableFlag**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:542](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L542)
+Defined in: [bee-js/src/types/index.ts:635](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L635)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [bee-js/src/types/index.ts:542](https://github.com/ethersphere/bee-j
 
 > **label**: `string`
 
-Defined in: [bee-js/src/types/index.ts:537](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L537)
+Defined in: [bee-js/src/types/index.ts:630](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L630)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [bee-js/src/types/index.ts:537](https://github.com/ethersphere/bee-j
 
 > **remainingSize**: [`Size`](../classes/Size.md)
 
-Defined in: [bee-js/src/types/index.ts:562](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L562)
+Defined in: [bee-js/src/types/index.ts:655](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L655)
 
 Estimated remaining size
 
@@ -84,7 +84,7 @@ Estimated remaining size
 
 > **size**: [`Size`](../classes/Size.md)
 
-Defined in: [bee-js/src/types/index.ts:558](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L558)
+Defined in: [bee-js/src/types/index.ts:651](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L651)
 
 Effective size
 
@@ -94,7 +94,7 @@ Effective size
 
 > **theoreticalSize**: [`Size`](../classes/Size.md)
 
-Defined in: [bee-js/src/types/index.ts:566](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L566)
+Defined in: [bee-js/src/types/index.ts:659](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L659)
 
 Theoretical size in bytes
 
@@ -104,7 +104,7 @@ Theoretical size in bytes
 
 > **usable**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:536](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L536)
+Defined in: [bee-js/src/types/index.ts:629](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L629)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [bee-js/src/types/index.ts:536](https://github.com/ethersphere/bee-j
 
 > **usage**: `number`
 
-Defined in: [bee-js/src/types/index.ts:550](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L550)
+Defined in: [bee-js/src/types/index.ts:643](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L643)
 
 A floating point number from 0 to 1, where 0 is no usage, 1 is full usage.
 
@@ -122,7 +122,7 @@ A floating point number from 0 to 1, where 0 is no usage, 1 is full usage.
 
 > **usageText**: `string`
 
-Defined in: [bee-js/src/types/index.ts:554](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L554)
+Defined in: [bee-js/src/types/index.ts:647](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L647)
 
 Human readable usage text, like "50%" or "100%", no fractions
 
@@ -132,7 +132,7 @@ Human readable usage text, like "50%" or "100%", no fractions
 
 > **utilization**: `number`
 
-Defined in: [bee-js/src/types/index.ts:535](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L535)
+Defined in: [bee-js/src/types/index.ts:628](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L628)
 
 Represents how much of the batch is used up.
 
@@ -147,7 +147,7 @@ the 512MB theoretical max size for the smallest stamp comes from `2 * 65536 * 40
 
 > **calculateRemainingSize**(`encryption`, `redundancyLevel`): [`Size`](../classes/Size.md)
 
-Defined in: [bee-js/src/types/index.ts:576](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L576)
+Defined in: [bee-js/src/types/index.ts:669](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L669)
 
 Calculates the remaining size of data that can be uploaded with this postage batch
 based on whether encryption is used and the desired redundancy level.
@@ -172,7 +172,7 @@ based on whether encryption is used and the desired redundancy level.
 
 > **calculateSize**(`encryption`, `redundancyLevel`): [`Size`](../classes/Size.md)
 
-Defined in: [bee-js/src/types/index.ts:571](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L571)
+Defined in: [bee-js/src/types/index.ts:664](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L664)
 
 Calculates the effective size of data that can be uploaded with this postage batch
 based on whether encryption is used and the desired redundancy level.

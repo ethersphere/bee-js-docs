@@ -1,6 +1,6 @@
 # Interface: LastChequesResponse
 
-Defined in: [bee-js/src/types/debug.ts:81](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L81)
+Defined in: [bee-js/src/types/debug.ts:87](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L87)
 
 ## Properties
 
@@ -8,4 +8,4 @@ Defined in: [bee-js/src/types/debug.ts:81](https://github.com/ethersphere/bee-js
 
 > **lastcheques**: [`LastChequesForPeerResponse`](LastChequesForPeerResponse.md)[]
 
-Defined in: [bee-js/src/types/debug.ts:82](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L82)
+Defined in: [bee-js/src/types/debug.ts:88](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L88)

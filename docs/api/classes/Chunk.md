@@ -1,6 +1,6 @@
 # Class: Chunk
 
-Defined in: [bee-js/src/modules/chunk.ts:15](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chunk.ts#L15)
+Defined in: [bee-js/src/modules/chunk.ts:16](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L16)
 
 Chunk operations backed by the `/chunks` endpoint.
 
@@ -12,7 +12,7 @@ Accessed as `bee.chunk`.
 
 > **new Chunk**(`context`): `Chunk`
 
-Defined in: [bee-js/src/modules/chunk.ts:16](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chunk.ts#L16)
+Defined in: [bee-js/src/modules/chunk.ts:17](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L17)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/chunk.ts:16](https://github.com/ethersphere/bee-
 
 > **download**(`reference`, `options?`, `requestOptions?`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [bee-js/src/modules/chunk.ts:67](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chunk.ts#L67)
+Defined in: [bee-js/src/modules/chunk.ts:68](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L68)
 
 Downloads a chunk as a `Uint8Array`.
 
@@ -60,11 +60,61 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 ***
 
+### openStream()
+
+> **openStream**(`options?`, `requestOptions?`): `Promise`\<[`ChunkStream`](../classes/ChunkStream.md)\>
+
+Defined in: [bee-js/src/modules/chunk.ts:106](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L106)
+
+Opens a WebSocket stream to the node's `/chunks/stream` endpoint, over which chunk downloads
+and uploads are pipelined on one connection. Requires Bee 2.8.4 or newer.
+
+Uploads on the stream are always direct: [ChunkStream.put](../classes/ChunkStream.md#put) resolves once the node has
+pushed the chunk to the network.
+
+In browsers, the `headers` of the request options are not sent, because browsers cannot set
+WebSocket headers.
+
+#### Parameters
+
+##### options?
+
+[`ChunkStreamOptions`](../interfaces/ChunkStreamOptions.md)
+
+Default batch for uploads, caching, and how many requests may wait for a reply.
+
+##### requestOptions?
+
+[`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
+
+Options for the connection request, such as headers (Node.js only).
+
+#### Returns
+
+`Promise`\<[`ChunkStream`](../classes/ChunkStream.md)\>
+
+#### Example
+
+```ts
+const stream = await bee.chunk.openStream({ postageBatchId })
+
+await stream.put(chunk)
+const data = await stream.get(chunk.address)
+
+await stream.close()
+```
+
+#### Throws
+
+BeeError when the node does not support the stream protocol.
+
+***
+
 ### upload()
 
-> **upload**(`stamp`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+> **upload**(`stamp`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/chunk.ts:28](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chunk.ts#L28)
+Defined in: [bee-js/src/modules/chunk.ts:29](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L29)
 
 Uploads a chunk to the network.
 
@@ -98,4 +148,4 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 #### Returns
 
-`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>

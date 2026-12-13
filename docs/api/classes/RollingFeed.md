@@ -1,6 +1,6 @@
 # Class: RollingFeed
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:69](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L69)
+Defined in: [bee-js/src/modules/rolling-feed.ts:69](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L69)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:69](https://github.com/ethersphe
 
 > **new RollingFeed**(`context`): `RollingFeed`
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:70](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L70)
+Defined in: [bee-js/src/modules/rolling-feed.ts:70](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L70)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:70](https://github.com/ethersphe
 
 > **makeReader**(`baseTopic`, `owner`, `periodLength`): [`RollingFeedReader`](RollingFeedReader.md)
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:76](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L76)
+Defined in: [bee-js/src/modules/rolling-feed.ts:76](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L76)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:76](https://github.com/ethersphe
 
 > **makeWriter**(`baseTopic`, `signer`, `periodLength`): [`RollingFeedWriter`](RollingFeedWriter.md)
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:72](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/rolling-feed.ts#L72)
+Defined in: [bee-js/src/modules/rolling-feed.ts:72](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L72)
 
 #### Parameters
 

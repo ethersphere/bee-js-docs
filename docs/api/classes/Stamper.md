@@ -1,6 +1,6 @@
 # Class: Stamper
 
-Defined in: [core-sdk/src/stamper/stamper.ts:45](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L45)
+Defined in: [core-sdk/src/stamper/stamper.ts:69](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L69)
 
 Stateful postage stamp issuer: tracks how many chunks have been stamped
 into each of the batch's 65536 buckets, so each chunk gets a distinct,
@@ -12,7 +12,7 @@ capacity-respecting index without the caller managing that bookkeeping.
 
 > **batchId**: [`BatchId`](BatchId.md)
 
-Defined in: [core-sdk/src/stamper/stamper.ts:47](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L47)
+Defined in: [core-sdk/src/stamper/stamper.ts:71](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L71)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [core-sdk/src/stamper/stamper.ts:47](https://github.com/ethersphere/
 
 > **buckets**: `Uint32Array`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:48](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L48)
+Defined in: [core-sdk/src/stamper/stamper.ts:72](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L72)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [core-sdk/src/stamper/stamper.ts:48](https://github.com/ethersphere/
 
 > **depth**: `number`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:49](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L49)
+Defined in: [core-sdk/src/stamper/stamper.ts:73](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L73)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [core-sdk/src/stamper/stamper.ts:49](https://github.com/ethersphere/
 
 > **maxSlot**: `number`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:50](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L50)
+Defined in: [core-sdk/src/stamper/stamper.ts:74](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L74)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [core-sdk/src/stamper/stamper.ts:50](https://github.com/ethersphere/
 
 > **signer**: [`PrivateKey`](PrivateKey.md)
 
-Defined in: [core-sdk/src/stamper/stamper.ts:46](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L46)
+Defined in: [core-sdk/src/stamper/stamper.ts:70](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L70)
 
 ## Methods
 
@@ -52,7 +52,7 @@ Defined in: [core-sdk/src/stamper/stamper.ts:46](https://github.com/ethersphere/
 
 > **getState**(): `Uint32Array`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:108](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L108)
+Defined in: [core-sdk/src/stamper/stamper.ts:132](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L132)
 
 Returns the live bucket-height state, for persisting and later resuming
 via [fromState](#fromstate).
@@ -67,7 +67,7 @@ via [fromState](#fromstate).
 
 > **stamp**(`address`, `timestampMs?`): [`EnvelopeWithBatchId`](../interfaces/EnvelopeWithBatchId.md)
 
-Defined in: [core-sdk/src/stamper/stamper.ts:91](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L91)
+Defined in: [core-sdk/src/stamper/stamper.ts:115](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L115)
 
 Stamps a chunk address, automatically picking and reserving the next
 free slot in its bucket. Throws once a bucket reaches its depth-derived capacity.
@@ -92,7 +92,7 @@ free slot in its bucket. Throws once a bucket reaches its depth-derived capacity
 
 > `static` **fromBlank**(`signer`, `batchId`, `depth`): `Stamper`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:67](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L67)
+Defined in: [core-sdk/src/stamper/stamper.ts:91](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L91)
 
 Creates a fresh Stamper for a batch with no chunks stamped yet.
 
@@ -120,7 +120,7 @@ Creates a fresh Stamper for a batch with no chunks stamped yet.
 
 > `static` **fromState**(`signer`, `batchId`, `buckets`, `depth`): `Stamper`
 
-Defined in: [core-sdk/src/stamper/stamper.ts:78](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/stamper/stamper.ts#L78)
+Defined in: [core-sdk/src/stamper/stamper.ts:102](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/stamper/stamper.ts#L102)
 
 Resumes a Stamper from a previously persisted bucket state (see [getState](#getstate)).
 

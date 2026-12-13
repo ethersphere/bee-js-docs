@@ -1,96 +1,40 @@
 # Class: ChunkSplitter
 
-Defined in: [core-sdk/src/chunk/splitter.ts:66](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L66)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:24](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L24)
 
-Splits arbitrary data into a tree of 4096-byte chunks (the inverse of
-ChunkJoiner), calling `onBatch` with each level's sealed chunks as they
-fill up - e.g. to upload them, or (via erasure-coding/batch.ts) to add
-Reed-Solomon parity chunks.
+Splits data into ready-to-upload chunks, including parity chunks, the root chunk and its replicas.
 
 ## Constructors
 
 ### Constructor
 
-> **new ChunkSplitter**(`onBatch`, `maxShards?`, `encrypted?`, `onIntermediateChunk?`): `ChunkSplitter`
+> **new ChunkSplitter**(`__namedParameters?`): `ChunkSplitter`
 
-Defined in: [core-sdk/src/chunk/splitter.ts:90](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L90)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:31](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L31)
 
 #### Parameters
 
-##### onBatch
+##### \_\_namedParameters?
 
-(`batch`) => `Promise`\<`ChunkEntry`[]\>
-
-Called with each level's sealed chunks as a batch fills
-up; return any parity entries to append as extra references (empty
-array for no redundancy).
-
-##### maxShards?
-
-`number`
-
-Max data-chunk references per intermediate node.
-Defaults to as many as fit in one 4096-byte node; pass a smaller value
-(e.g. via erasure-coding's getMaxShards) to leave room for parity refs.
-
-##### encrypted?
-
-`boolean`
-
-##### onIntermediateChunk?
-
-(`chunk`, `hasParity`) => `void`
-
-Called with each intermediate chunk as it's
-sealed, so callers can tag it (e.g. encoding a redundancy level into its span).
+[`ChunkSplitterOptions`](../interfaces/ChunkSplitterOptions.md)
 
 #### Returns
 
 `ChunkSplitter`
 
-## Properties
-
-### NOOP()
-
-> `readonly` `static` **NOOP**: (`_`) => `Promise`\<`ChunkEntry`[]\>
-
-Defined in: [core-sdk/src/chunk/splitter.ts:67](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L67)
-
-#### Parameters
-
-##### \_
-
-`ChunkEntry`[]
-
-#### Returns
-
-`Promise`\<`ChunkEntry`[]\>
-
 ## Methods
 
 ### append()
 
-> **append**(`data`, `level?`, `spanIncrement?`): `Promise`\<`void`\>
+> **append**(`data`): `Promise`\<`void`\>
 
-Defined in: [core-sdk/src/chunk/splitter.ts:132](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L132)
-
-Appends more data to the tree, sealing and elevating chunks as needed.
-`level`/`spanIncrement` are internal - callers building a tree from raw
-input data should always call this at the default level 0.
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:78](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L78)
 
 #### Parameters
 
 ##### data
 
 `Uint8Array`
-
-##### level?
-
-`number`
-
-##### spanIncrement?
-
-`bigint`
 
 #### Returns
 
@@ -100,22 +44,13 @@ input data should always call this at the default level 0.
 
 ### finalize()
 
-> **finalize**(`level?`): `Promise`\<[`ChunkBuilder`](ChunkBuilder.md)\>
+> **finalize**(): `Promise`\<[`Reference`](Reference.md)\>
 
-Defined in: [core-sdk/src/chunk/splitter.ts:217](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L217)
-
-Seals every level and returns the tree's root chunk. `level` is
-internal - callers should always start at the default level 0.
-
-#### Parameters
-
-##### level?
-
-`number`
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:83](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L83)
 
 #### Returns
 
-`Promise`\<[`ChunkBuilder`](ChunkBuilder.md)\>
+`Promise`\<[`Reference`](Reference.md)\>
 
 ***
 
@@ -123,10 +58,9 @@ internal - callers should always start at the default level 0.
 
 > `static` **encryptedRoot**(`data`): `Promise`\<\{ `address`: [`Reference`](Reference.md); `key`: `Uint8Array`; \}\>
 
-Defined in: [core-sdk/src/chunk/splitter.ts:119](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L119)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:69](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L69)
 
-Splits `data` into an encrypted chunk tree (no upload callback) and
-returns the root's encrypted address and key.
+Returns the encrypted root address and key of `data` without emitting any chunks.
 
 #### Parameters
 
@@ -144,10 +78,9 @@ returns the root's encrypted address and key.
 
 > `static` **root**(`data`): `Promise`\<[`ChunkBuilder`](ChunkBuilder.md)\>
 
-Defined in: [core-sdk/src/chunk/splitter.ts:108](https://github.com/ethersphere/core-sdk/blob/599be256a6dfdd96418988f234bbe147146fe59b/src/chunk/splitter.ts#L108)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:59](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L59)
 
-Splits `data` into a chunk tree (no redundancy, no encryption, no
-upload callback) and returns just its root chunk.
+Returns the unencrypted root chunk of `data` without emitting any chunks.
 
 #### Parameters
 
@@ -158,3 +91,25 @@ upload callback) and returns just its root chunk.
 #### Returns
 
 `Promise`\<[`ChunkBuilder`](ChunkBuilder.md)\>
+
+***
+
+### split()
+
+> `static` **split**(`data`, `options?`): `Promise`\<[`Reference`](Reference.md)\>
+
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:49](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L49)
+
+#### Parameters
+
+##### data
+
+`Uint8Array`
+
+##### options?
+
+[`ChunkSplitterOptions`](../interfaces/ChunkSplitterOptions.md)
+
+#### Returns
+
+`Promise`\<[`Reference`](Reference.md)\>

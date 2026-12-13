@@ -1,6 +1,6 @@
 # Class: Connectivity
 
-Defined in: [bee-js/src/modules/connectivity.ts:12](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L12)
+Defined in: [bee-js/src/modules/connectivity.ts:13](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L13)
 
 Peer, topology and network connectivity operations.
 
@@ -12,7 +12,7 @@ Accessed as `bee.connectivity`.
 
 > **new Connectivity**(`context`): `Connectivity`
 
-Defined in: [bee-js/src/modules/connectivity.ts:13](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L13)
+Defined in: [bee-js/src/modules/connectivity.ts:14](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L14)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/connectivity.ts:13](https://github.com/ethersphe
 
 > **checkConnection**(`requestOptions?`): `Promise`\<`void`\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:21](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L21)
+Defined in: [bee-js/src/modules/connectivity.ts:22](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L22)
 
 Pings the Bee node to see if there is a live Bee node on the given URL.
 
@@ -52,11 +52,45 @@ If connection was not successful throw error
 
 ***
 
+### connect()
+
+> **connect**(`multiaddress`, `requestOptions?`): `Promise`\<[`PeerAddress`](../classes/PeerAddress.md)\>
+
+Defined in: [bee-js/src/modules/connectivity.ts:96](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L96)
+
+Connects the Bee node to a peer by its underlay multiaddress, for example to reach a BPS broker
+that is not yet among the node's peers. The peer's own `getNodeAddresses()` lists its underlays.
+
+Bee rejects the call with `500 already connected` when the peer is already connected, so check
+[getPeers](#getpeers) for the peer's overlay first when the connection may already exist.
+
+#### Parameters
+
+##### multiaddress
+
+`string`
+
+Underlay address of the peer, e.g. `/ip4/203.0.113.5/tcp/1634/p2p/QmPeerId`.
+
+##### requestOptions?
+
+[`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
+
+Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
+
+#### Returns
+
+`Promise`\<[`PeerAddress`](../classes/PeerAddress.md)\>
+
+Overlay address of the connected peer.
+
+***
+
 ### getBlocklist()
 
 > **getBlocklist**(`requestOptions?`): `Promise`\<[`Peer`](../interfaces/Peer.md)[]\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:71](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L71)
+Defined in: [bee-js/src/modules/connectivity.ts:72](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L72)
 
 Fetches the list of blocked peers for this node.
 
@@ -78,7 +112,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getNodeAddresses**(`requestOptions?`): `Promise`\<[`NodeAddresses`](../interfaces/NodeAddresses.md)\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:62](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L62)
+Defined in: [bee-js/src/modules/connectivity.ts:63](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L63)
 
 Fetches the overlay, underlay, Ethereum, and other addresses of the Bee node.
 
@@ -100,7 +134,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getPeers**(`requestOptions?`): `Promise`\<[`Peer`](../interfaces/Peer.md)[]\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:80](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L80)
+Defined in: [bee-js/src/modules/connectivity.ts:81](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L81)
 
 Gets list of peers for this node.
 
@@ -122,7 +156,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getTopology**(`requestOptions?`): `Promise`\<[`Topology`](../interfaces/Topology.md)\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:101](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L101)
+Defined in: [bee-js/src/modules/connectivity.ts:121](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L121)
 
 Fetches topology and connectivity information of the Bee node.
 
@@ -144,7 +178,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **isConnected**(`requestOptions?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:31](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L31)
+Defined in: [bee-js/src/modules/connectivity.ts:32](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L32)
 
 Pings the Bee node to see if there is a live Bee node on the given URL.
 
@@ -168,7 +202,7 @@ true if successful, false on error
 
 > **isGateway**(`requestOptions?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:49](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L49)
+Defined in: [bee-js/src/modules/connectivity.ts:50](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L50)
 
 Checks the `/gateway` endpoint to see if the remote API is a gateway.
 
@@ -193,7 +227,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **ping**(`peer`, `requestOptions?`): `Promise`\<[`PingResponse`](../interfaces/PingResponse.md)\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:111](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L111)
+Defined in: [bee-js/src/modules/connectivity.ts:131](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L131)
 
 Pings a specific peer to check its availability.
 
@@ -221,7 +255,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **removePeer**(`peer`, `requestOptions?`): `Promise`\<[`RemovePeerResponse`](../interfaces/RemovePeerResponse.md)\>
 
-Defined in: [bee-js/src/modules/connectivity.ts:90](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/connectivity.ts#L90)
+Defined in: [bee-js/src/modules/connectivity.ts:110](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/connectivity.ts#L110)
 
 Disconnects from a specific peer.
 

@@ -2,7 +2,7 @@
 
 > `const` **capacityBreakpoints**: `object`
 
-Defined in: [bee-js/src/types/index.ts:648](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L648)
+Defined in: [bee-js/src/types/index.ts:755](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L755)
 
 ## Type Declaration
 

@@ -1,6 +1,6 @@
 # Interface: PeerBalance
 
-Defined in: [bee-js/src/types/debug.ts:85](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L85)
+Defined in: [bee-js/src/types/debug.ts:91](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L91)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:85](https://github.com/ethersphere/bee-js
 
 > **balance**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:87](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L87)
+Defined in: [bee-js/src/types/debug.ts:93](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L93)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [bee-js/src/types/debug.ts:87](https://github.com/ethersphere/bee-js
 
 > **peer**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:86](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L86)
+Defined in: [bee-js/src/types/debug.ts:92](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L92)

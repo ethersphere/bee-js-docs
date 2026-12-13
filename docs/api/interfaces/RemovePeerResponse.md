@@ -1,6 +1,6 @@
 # Interface: RemovePeerResponse
 
-Defined in: [bee-js/src/types/debug.ts:197](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L197)
+Defined in: [bee-js/src/types/debug.ts:203](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L203)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:197](https://github.com/ethersphere/bee-j
 
 > **code**: `0`
 
-Defined in: [bee-js/src/types/debug.ts:199](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L199)
+Defined in: [bee-js/src/types/debug.ts:205](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L205)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [bee-js/src/types/debug.ts:199](https://github.com/ethersphere/bee-j
 
 > **message**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:198](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L198)
+Defined in: [bee-js/src/types/debug.ts:204](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L204)

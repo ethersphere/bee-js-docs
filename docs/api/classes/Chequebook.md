@@ -1,6 +1,6 @@
 # Class: Chequebook
 
-Defined in: [bee-js/src/modules/chequebook.ts:13](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L13)
+Defined in: [bee-js/src/modules/chequebook.ts:18](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L18)
 
 Chequebook contract operations (address, balance, deposit, withdraw).
 
@@ -12,7 +12,7 @@ Accessed as `bee.chequebook`.
 
 > **new Chequebook**(`context`): `Chequebook`
 
-Defined in: [bee-js/src/modules/chequebook.ts:14](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L14)
+Defined in: [bee-js/src/modules/chequebook.ts:19](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L19)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/chequebook.ts:14](https://github.com/ethersphere
 
 > **deposit**(`amount`, `gasPrice?`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/chequebook.ts:41](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L41)
+Defined in: [bee-js/src/modules/chequebook.ts:46](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L46)
 
 Deposits tokens from the node wallet into the chequebook.
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getAddress**(`requestOptions?`): `Promise`\<[`ChequebookAddressResponse`](../interfaces/ChequebookAddressResponse.md)\>
 
-Defined in: [bee-js/src/modules/chequebook.ts:21](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L21)
+Defined in: [bee-js/src/modules/chequebook.ts:26](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L26)
 
 Gets the address of the deployed chequebook.
 
@@ -86,7 +86,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getBalance**(`requestOptions?`): `Promise`\<[`ChequebookBalanceResponse`](../interfaces/ChequebookBalanceResponse.md)\>
 
-Defined in: [bee-js/src/modules/chequebook.ts:30](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L30)
+Defined in: [bee-js/src/modules/chequebook.ts:35](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L35)
 
 Gets the balance of the chequebook.
 
@@ -108,7 +108,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **withdraw**(`amount`, `gasPrice?`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/chequebook.ts:61](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/chequebook.ts#L61)
+Defined in: [bee-js/src/modules/chequebook.ts:66](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chequebook.ts#L66)
 
 Withdraws tokens from the chequebook to the node wallet.
 

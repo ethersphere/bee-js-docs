@@ -1,6 +1,6 @@
 # Class: Transaction
 
-Defined in: [bee-js/src/modules/transaction.ts:12](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L12)
+Defined in: [bee-js/src/modules/transaction.ts:19](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L19)
 
 Pending transaction operations for the Bee node's `/transactions` queue.
 
@@ -12,7 +12,7 @@ Accessed as `bee.transaction`.
 
 > **new Transaction**(`context`): `Transaction`
 
-Defined in: [bee-js/src/modules/transaction.ts:13](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L13)
+Defined in: [bee-js/src/modules/transaction.ts:20](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L20)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/transaction.ts:13](https://github.com/etherspher
 
 > **cancel**(`transactionHash`, `gasPrice?`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/transaction.ts:63](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L63)
+Defined in: [bee-js/src/modules/transaction.ts:78](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L78)
 
 Cancels a currently pending transaction.
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **get**(`transactionHash`, `requestOptions?`): `Promise`\<[`TransactionInfo`](../interfaces/TransactionInfo.md)\>
 
-Defined in: [bee-js/src/modules/transaction.ts:30](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L30)
+Defined in: [bee-js/src/modules/transaction.ts:37](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L37)
 
 Fetches the transaction information for a specific pending transaction.
 
@@ -92,7 +92,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getAll**(`requestOptions?`): `Promise`\<[`TransactionInfo`](../interfaces/TransactionInfo.md)[]\>
 
-Defined in: [bee-js/src/modules/transaction.ts:20](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L20)
+Defined in: [bee-js/src/modules/transaction.ts:27](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L27)
 
 Fetches the list of all current pending transactions for the Bee node.
 
@@ -110,21 +110,15 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 ***
 
-### rebroadcast()
+### ~~rebroadcast()~~
 
 > **rebroadcast**(`transactionHash`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/transaction.ts:47](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/transaction.ts#L47)
-
-Rebroadcasts an already created pending transaction.
-
-Mainly needed when the transaction falls off the mempool or is not incorporated into any block.
+Defined in: [bee-js/src/modules/transaction.ts:47](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L47)
 
 #### Parameters
 
 ##### transactionHash
-
-Hash of the transaction
 
 `string` | `Uint8Array`\<`ArrayBufferLike`\> | [`TransactionId`](../classes/TransactionId.md)
 
@@ -132,8 +126,38 @@ Hash of the transaction
 
 [`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
 
-Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
-
 #### Returns
 
 `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
+
+#### Deprecated
+
+Use [resend](#resend); this returns only the hash of the replacement transaction.
+
+***
+
+### resend()
+
+> **resend**(`transactionHash`, `options?`, `requestOptions?`): `Promise`\<[`TransactionResendResult`](../interfaces/TransactionResendResult.md)\>
+
+Defined in: [bee-js/src/modules/transaction.ts:55](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/transaction.ts#L55)
+
+Replaces a pending transaction with one paying higher fees; Bee raises them by at least 15%.
+
+#### Parameters
+
+##### transactionHash
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`TransactionId`](../classes/TransactionId.md)
+
+##### options?
+
+[`TransactionResendOptions`](../interfaces/TransactionResendOptions.md)
+
+##### requestOptions?
+
+[`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
+
+#### Returns
+
+`Promise`\<[`TransactionResendResult`](../interfaces/TransactionResendResult.md)\>
