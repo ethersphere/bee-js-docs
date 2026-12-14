@@ -2,7 +2,7 @@
 
 > **getFolderSize**(`dir`): `Promise`\<`number`\>
 
-Defined in: [bee-js/src/utils/collection.node.ts:51](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/utils/collection.node.ts#L51)
+Defined in: [bee-js/src/utils/collection.node.ts:51](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/collection.node.ts#L51)
 
 Calculate folder size recursively
 

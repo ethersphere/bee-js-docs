@@ -25,6 +25,8 @@
 - [SOC and Feeds](https://bee-js.ethswarm.org/docs/soc-and-feeds): Mutable data with single-owner chunks and feeds
 - [PSS Messaging](https://bee-js.ethswarm.org/docs/pss): Send encrypted messages over the Swarm network
 - [GSOC](https://bee-js.ethswarm.org/docs/gsoc): Graffiti SOC for pub/sub messaging to full nodes
+- [Pub/Sub (BPS)](https://bee-js.ethswarm.org/docs/bps): Live publish and subscribe channels relayed by a broker node
+- [Chunk stream](https://bee-js.ethswarm.org/docs/chunk-stream): Upload and download individual chunks over one WebSocket connection
 - [ACT](https://bee-js.ethswarm.org/docs/act): Access Control Trie for encrypting content to specific recipients
 - [Manifests](https://bee-js.ethswarm.org/docs/manifests): Map file paths to Swarm references for website hosting
 - [Pinning](https://bee-js.ethswarm.org/docs/pinning): Pin content locally to prevent garbage collection
@@ -38,5 +40,6 @@
 ## Reference
 
 - [SDK Overview](https://bee-js.ethswarm.org/docs/overview): Complete index of all public classes, methods, and types
+- [Migrating from v13 to v14](https://bee-js.ethswarm.org/docs/migrating-to-v14): Bee 2.8.4, 81-byte ACT references, the core-sdk 2.x ChunkSplitter, and the v14 codemod
 - [Migrating from v12 to v13](https://bee-js.ethswarm.org/docs/migrating-to-v13): Namespaced methods, the bundled codemod, and the full v12 to v13 mapping
 - [Utility Classes](https://bee-js.ethswarm.org/docs/utilities): Size, Duration, BZZ, and Bytes helper classes

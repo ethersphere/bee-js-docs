@@ -1,6 +1,6 @@
 # Interface: WalletBalance
 
-Defined in: [bee-js/src/types/debug.ts:273](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L273)
+Defined in: [bee-js/src/types/debug.ts:279](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L279)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:273](https://github.com/ethersphere/bee-j
 
 > **bzzBalance**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:274](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L274)
+Defined in: [bee-js/src/types/debug.ts:280](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L280)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:274](https://github.com/ethersphere/bee-j
 
 > **chainID**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:276](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L276)
+Defined in: [bee-js/src/types/debug.ts:282](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L282)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:276](https://github.com/ethersphere/bee-j
 
 > **chequebookContractAddress**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:277](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L277)
+Defined in: [bee-js/src/types/debug.ts:283](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L283)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/debug.ts:277](https://github.com/ethersphere/bee-j
 
 > **nativeTokenBalance**: [`DAI`](../classes/DAI.md)
 
-Defined in: [bee-js/src/types/debug.ts:275](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L275)
+Defined in: [bee-js/src/types/debug.ts:281](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L281)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [bee-js/src/types/debug.ts:275](https://github.com/ethersphere/bee-j
 
 > **walletAddress**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:278](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L278)
+Defined in: [bee-js/src/types/debug.ts:284](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L284)

@@ -1,16 +1,36 @@
-# Interface: UploadResult
+---
+title: 'Interface: UploadResult<R>'
+---
 
-Defined in: [bee-js/src/types/index.ts:106](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L106)
+# Interface: UploadResult\<R\>
+
+Defined in: [bee-js/src/types/index.ts:110](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L110)
 
 Result of upload calls.
 
+## Type Parameters
+
+### R
+
+`R` *extends* [`Reference`](../classes/Reference.md) \| [`ActReference`](../classes/ActReference.md) = [`Reference`](../classes/Reference.md)
+
 ## Properties
+
+### encryptionForced
+
+> **encryptionForced**: `boolean`
+
+Defined in: [bee-js/src/types/index.ts:129](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L129)
+
+True when Bee encrypted the upload although `encrypt` was not set, as it does for every ACT upload.
+
+***
 
 ### historyAddress
 
-> **historyAddress**: `Optional`\<[`Reference`](../classes/Reference.md)\>
+> **historyAddress**: [`Optional`](../classes/Optional.md)\<[`Reference`](../classes/Reference.md)\>
 
-Defined in: [bee-js/src/types/index.ts:120](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L120)
+Defined in: [bee-js/src/types/index.ts:124](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L124)
 
 History address of the uploaded data with ACT.
 
@@ -18,11 +38,11 @@ History address of the uploaded data with ACT.
 
 ### reference
 
-> **reference**: [`Reference`](../classes/Reference.md)
+> **reference**: `R`
 
-Defined in: [bee-js/src/types/index.ts:110](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L110)
+Defined in: [bee-js/src/types/index.ts:114](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L114)
 
-Reference of the uploaded data
+Reference of the uploaded data. Uploads with `act: true` return an [ActReference](../classes/ActReference.md).
 
 ***
 
@@ -30,6 +50,6 @@ Reference of the uploaded data
 
 > `optional` **tagUid**: `number`
 
-Defined in: [bee-js/src/types/index.ts:115](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L115)
+Defined in: [bee-js/src/types/index.ts:119](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L119)
 
 Automatically created tag's UID.

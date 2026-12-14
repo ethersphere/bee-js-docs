@@ -1,6 +1,6 @@
 # Interface: CashoutResult
 
-Defined in: [bee-js/src/types/debug.ts:51](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L51)
+Defined in: [bee-js/src/types/debug.ts:57](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L57)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:51](https://github.com/ethersphere/bee-js
 
 > **bounced**: `boolean`
 
-Defined in: [bee-js/src/types/debug.ts:54](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L54)
+Defined in: [bee-js/src/types/debug.ts:60](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L60)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:54](https://github.com/ethersphere/bee-js
 
 > **lastPayout**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:53](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L53)
+Defined in: [bee-js/src/types/debug.ts:59](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L59)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [bee-js/src/types/debug.ts:53](https://github.com/ethersphere/bee-js
 
 > **recipient**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:52](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L52)
+Defined in: [bee-js/src/types/debug.ts:58](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L58)

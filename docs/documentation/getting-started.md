@@ -61,7 +61,9 @@ That’s it! Now you can use the `bee` object.
 
 Operations are grouped into namespaces by subject, so uploading raw data is `bee.data.upload(...)`, listing postage batches is `bee.stamp.getAll(...)`, and so on. The [SDK Overview](./overview.md) lists every namespace.
 
-:::info Upgrading from v12?
+:::info Upgrading from an earlier version?
+Version 14 requires Bee 2.8.4 and changes ACT references and the `ChunkSplitter` constructor. See [Migrating from v13 to v14](./migrating-to-v14.md).
+
 Version 13 moved these methods out of the flat `bee.` surface into namespaces, and moved the Swarm primitives into a separate `@ethersphere/core-sdk` package. A codemod rewrites the call sites for you. See [Migrating from v12 to v13](./migrating-to-v13.md).
 :::
 

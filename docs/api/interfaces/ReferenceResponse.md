@@ -1,6 +1,6 @@
 # Interface: ReferenceResponse
 
-Defined in: [bee-js/src/types/index.ts:403](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L403)
+Defined in: [bee-js/src/types/index.ts:496](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L496)
 
 ## Properties
 
@@ -8,4 +8,4 @@ Defined in: [bee-js/src/types/index.ts:403](https://github.com/ethersphere/bee-j
 
 > **reference**: [`Reference`](../classes/Reference.md)
 
-Defined in: [bee-js/src/types/index.ts:404](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L404)
+Defined in: [bee-js/src/types/index.ts:497](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L497)

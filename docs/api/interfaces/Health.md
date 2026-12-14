@@ -1,6 +1,6 @@
 # Interface: Health
 
-Defined in: [bee-js/src/types/debug.ts:111](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L111)
+Defined in: [bee-js/src/types/debug.ts:117](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L117)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:111](https://github.com/ethersphere/bee-j
 
 > **apiVersion**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:114](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L114)
+Defined in: [bee-js/src/types/debug.ts:120](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L120)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:114](https://github.com/ethersphere/bee-j
 
 > **status**: `"ok"`
 
-Defined in: [bee-js/src/types/debug.ts:112](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L112)
+Defined in: [bee-js/src/types/debug.ts:118](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L118)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [bee-js/src/types/debug.ts:112](https://github.com/ethersphere/bee-j
 
 > **version**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:113](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L113)
+Defined in: [bee-js/src/types/debug.ts:119](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L119)

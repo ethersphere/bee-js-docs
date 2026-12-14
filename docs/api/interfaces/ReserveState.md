@@ -1,6 +1,6 @@
 # Interface: ReserveState
 
-Defined in: [bee-js/src/types/debug.ts:258](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L258)
+Defined in: [bee-js/src/types/debug.ts:264](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L264)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:258](https://github.com/ethersphere/bee-j
 
 > **commitment**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:261](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L261)
+Defined in: [bee-js/src/types/debug.ts:267](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L267)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:261](https://github.com/ethersphere/bee-j
 
 > **radius**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:259](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L259)
+Defined in: [bee-js/src/types/debug.ts:265](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L265)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:259](https://github.com/ethersphere/bee-j
 
 > **reserveCapacityDoubling**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:262](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L262)
+Defined in: [bee-js/src/types/debug.ts:268](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L268)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/debug.ts:262](https://github.com/ethersphere/bee-j
 
 > **storageRadius**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:260](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L260)
+Defined in: [bee-js/src/types/debug.ts:266](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L266)

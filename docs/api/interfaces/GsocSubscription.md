@@ -1,6 +1,6 @@
 # Interface: GsocSubscription
 
-Defined in: [bee-js/src/types/index.ts:381](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L381)
+Defined in: [bee-js/src/types/index.ts:396](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L396)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:381](https://github.com/ethersphere/bee-j
 
 > `readonly` **address**: [`EthAddress`](../classes/EthAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:382](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L382)
+Defined in: [bee-js/src/types/index.ts:397](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L397)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:382](https://github.com/ethersphere/bee-j
 
 > **cancel**: () => `void`
 
-Defined in: [bee-js/src/types/index.ts:383](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L383)
+Defined in: [bee-js/src/types/index.ts:398](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L398)
 
 #### Returns
 

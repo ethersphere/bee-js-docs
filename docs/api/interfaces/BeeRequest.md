@@ -1,6 +1,6 @@
 # Interface: BeeRequest
 
-Defined in: [bee-js/src/types/index.ts:411](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L411)
+Defined in: [bee-js/src/types/index.ts:504](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L504)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:411](https://github.com/ethersphere/bee-j
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [bee-js/src/types/index.ts:414](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L414)
+Defined in: [bee-js/src/types/index.ts:507](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L507)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:414](https://github.com/ethersphere/bee-j
 
 > **method**: `string`
 
-Defined in: [bee-js/src/types/index.ts:413](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L413)
+Defined in: [bee-js/src/types/index.ts:506](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L506)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:413](https://github.com/ethersphere/bee-j
 
 > `optional` **params**: `Record`\<`string`, `unknown`\>
 
-Defined in: [bee-js/src/types/index.ts:415](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L415)
+Defined in: [bee-js/src/types/index.ts:508](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L508)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/index.ts:415](https://github.com/ethersphere/bee-j
 
 > **url**: `string`
 
-Defined in: [bee-js/src/types/index.ts:412](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L412)
+Defined in: [bee-js/src/types/index.ts:505](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L505)

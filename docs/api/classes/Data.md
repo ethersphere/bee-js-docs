@@ -1,6 +1,6 @@
 # Class: Data
 
-Defined in: [bee-js/src/modules/data.ts:22](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L22)
+Defined in: [bee-js/src/modules/data.ts:23](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L23)
 
 Raw data operations backed by the `/bytes` endpoint.
 
@@ -12,7 +12,7 @@ Accessed as `bee.data`.
 
 > **new Data**(`context`): `Data`
 
-Defined in: [bee-js/src/modules/data.ts:23](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L23)
+Defined in: [bee-js/src/modules/data.ts:24](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L24)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/data.ts:23](https://github.com/ethersphere/bee-j
 
 > **download**(`resource`, `options?`, `requestOptions?`): `Promise`\<[`Bytes`](../classes/Bytes.md)\>
 
-Defined in: [bee-js/src/modules/data.ts:58](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L58)
+Defined in: [bee-js/src/modules/data.ts:77](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L77)
 
 Downloads raw data through the `GET /bytes/{reference}` endpoint.
 
@@ -40,7 +40,7 @@ Downloads raw data through the `GET /bytes/{reference}` endpoint.
 
 Swarm reference, Swarm CID, or ENS domain.
 
-`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Reference`](../classes/Reference.md)
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`ActReference`](../classes/ActReference.md) | [`Reference`](../classes/Reference.md)
 
 ##### options?
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **downloadReadable**(`resource`, `options?`, `requestOptions?`): `Promise`\<`ReadableStream`\<`Uint8Array`\<`ArrayBufferLike`\>\>\>
 
-Defined in: [bee-js/src/modules/data.ts:79](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L79)
+Defined in: [bee-js/src/modules/data.ts:98](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L98)
 
 Downloads raw data through the `GET /bytes/{reference}` endpoint as a readable stream.
 
@@ -76,7 +76,7 @@ Only tested in Node.js environment.
 
 Swarm reference, Swarm CID, or ENS domain.
 
-`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Reference`](../classes/Reference.md)
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`ActReference`](../classes/ActReference.md) | [`Reference`](../classes/Reference.md)
 
 ##### options?
 
@@ -100,7 +100,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **isRetrievable**(`reference`, `requestOptions?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/data.ts:116](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L116)
+Defined in: [bee-js/src/modules/data.ts:135](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L135)
 
 Checks if content specified by reference is retrievable from the network.
 
@@ -128,7 +128,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **probe**(`reference`, `requestOptions?`): `Promise`\<[`ReferenceInformation`](../interfaces/ReferenceInformation.md)\>
 
-Defined in: [bee-js/src/modules/data.ts:101](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L101)
+Defined in: [bee-js/src/modules/data.ts:120](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L120)
 
 Fetches content length for a `/bytes` reference through the `HEAD /bytes/{reference}` endpoint.
 
@@ -136,7 +136,7 @@ Fetches content length for a `/bytes` reference through the `HEAD /bytes/{refere
 
 ##### reference
 
-`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`Reference`](../classes/Reference.md)
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`ActReference`](../classes/ActReference.md) | [`Reference`](../classes/Reference.md)
 
 ##### requestOptions?
 
@@ -152,40 +152,122 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 ### upload()
 
-> **upload**(`postageBatchId`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+#### Call Signature
 
-Defined in: [bee-js/src/modules/data.ts:35](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/data.ts#L35)
+> **upload**(`postageBatchId`, `data`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
+
+Defined in: [bee-js/src/modules/data.ts:36](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L36)
 
 Uploads raw data through the `POST /bytes` endpoint.
 
 Data uploaded with this method should be retrieved with [download](#download).
 
-#### Parameters
+##### Parameters
 
-##### postageBatchId
+###### postageBatchId
 
 Usable Postage Batch ID with sufficient capacity to upload the data.
 
 `string` | `Uint8Array`\<`ArrayBufferLike`\> | [`BatchId`](../classes/BatchId.md)
 
-##### data
+###### data
 
 A `string` (text data) or `Uint8Array` (raw data) to be uploaded.
 
 `string` | `Uint8Array`\<`ArrayBufferLike`\> | `Blob` | `Readable`
 
-##### options?
+###### options
 
-[`RedundantUploadOptions`](../interfaces/RedundantUploadOptions.md)
+[`RedundantUploadOptions`](../interfaces/RedundantUploadOptions.md) & `object`
 
 Additional options like tag, encryption, pinning, content-type and request options.
 
-##### requestOptions?
+###### requestOptions?
 
 [`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
 
 Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
-#### Returns
+##### Returns
 
-`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\>
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
+
+#### Call Signature
+
+> **upload**(`postageBatchId`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
+
+Defined in: [bee-js/src/modules/data.ts:42](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L42)
+
+Uploads raw data through the `POST /bytes` endpoint.
+
+Data uploaded with this method should be retrieved with [download](#download).
+
+##### Parameters
+
+###### postageBatchId
+
+Usable Postage Batch ID with sufficient capacity to upload the data.
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`BatchId`](../classes/BatchId.md)
+
+###### data
+
+A `string` (text data) or `Uint8Array` (raw data) to be uploaded.
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | `Blob` | `Readable`
+
+###### options?
+
+[`RedundantUploadOptions`](../interfaces/RedundantUploadOptions.md) & `object`
+
+Additional options like tag, encryption, pinning, content-type and request options.
+
+###### requestOptions?
+
+[`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
+
+Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
+
+##### Returns
+
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
+
+#### Call Signature
+
+> **upload**(`postageBatchId`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
+
+Defined in: [bee-js/src/modules/data.ts:48](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L48)
+
+Uploads raw data through the `POST /bytes` endpoint.
+
+Data uploaded with this method should be retrieved with [download](#download).
+
+##### Parameters
+
+###### postageBatchId
+
+Usable Postage Batch ID with sufficient capacity to upload the data.
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | [`BatchId`](../classes/BatchId.md)
+
+###### data
+
+A `string` (text data) or `Uint8Array` (raw data) to be uploaded.
+
+`string` | `Uint8Array`\<`ArrayBufferLike`\> | `Blob` | `Readable`
+
+###### options?
+
+[`RedundantUploadOptions`](../interfaces/RedundantUploadOptions.md)
+
+Additional options like tag, encryption, pinning, content-type and request options.
+
+###### requestOptions?
+
+[`BeeRequestOptions`](../type-aliases/BeeRequestOptions.md)
+
+Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
+
+##### Returns
+
+`Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>

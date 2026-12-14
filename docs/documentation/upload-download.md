@@ -143,6 +143,20 @@ text/plain
 this is a sample file
 ```
 
+### Probing a File
+
+`bee.file.probe` reads a file's size, content type and name without downloading its content. It sends a `HEAD` request for the same reference and path that `bee.file.download` accepts:
+
+```js
+const info = await bee.file.probe(reference)
+
+console.log(info.contentLength) // Size in bytes
+console.log(info.contentType)   // 'text/plain'
+console.log(info.name)          // 'textfile.txt'
+```
+
+`contentType` and `name` are `undefined` when Bee does not report them. For ACT-protected files, pass the same `actPublisher` and `actHistoryAddress` options as for a download.
+
 ## Multiple Files 
 
 For uploading multiple files at once in a browser environment you can use the `bee.collection.uploadFromFileList` function. 

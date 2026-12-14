@@ -2,7 +2,7 @@
 
 > **BeeRequestOptions** = `object`
 
-Defined in: [bee-js/src/types/index.ts:51](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L51)
+Defined in: [bee-js/src/types/index.ts:55](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L55)
 
 Behavior of the HTTP client, such as `timeout`, additional `headers`, custom `httpAgent`, etc.
 
@@ -16,7 +16,7 @@ Behavior of the HTTP client, such as `timeout`, additional `headers`, custom `ht
 
 > `optional` **baseURL**: `string`
 
-Defined in: [bee-js/src/types/index.ts:52](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L52)
+Defined in: [bee-js/src/types/index.ts:56](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L56)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:52](https://github.com/ethersphere/bee-js
 
 > `optional` **endlesslyRetry**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:58](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L58)
+Defined in: [bee-js/src/types/index.ts:62](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L62)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:58](https://github.com/ethersphere/bee-js
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [bee-js/src/types/index.ts:54](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L54)
+Defined in: [bee-js/src/types/index.ts:58](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L58)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/types/index.ts:54](https://github.com/ethersphere/bee-js
 
 > `optional` **httpAgent**: `unknown`
 
-Defined in: [bee-js/src/types/index.ts:56](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L56)
+Defined in: [bee-js/src/types/index.ts:60](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L60)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [bee-js/src/types/index.ts:56](https://github.com/ethersphere/bee-js
 
 > `optional` **httpsAgent**: `unknown`
 
-Defined in: [bee-js/src/types/index.ts:57](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L57)
+Defined in: [bee-js/src/types/index.ts:61](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L61)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [bee-js/src/types/index.ts:57](https://github.com/ethersphere/bee-js
 
 > `optional` **onRequest**: (`request`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:55](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L55)
+Defined in: [bee-js/src/types/index.ts:59](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L59)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [bee-js/src/types/index.ts:55](https://github.com/ethersphere/bee-js
 
 > `optional` **signal**: `AbortSignal`
 
-Defined in: [bee-js/src/types/index.ts:59](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L59)
+Defined in: [bee-js/src/types/index.ts:63](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L63)
 
 ***
 
@@ -82,4 +82,4 @@ Defined in: [bee-js/src/types/index.ts:59](https://github.com/ethersphere/bee-js
 
 > `optional` **timeout**: `number`
 
-Defined in: [bee-js/src/types/index.ts:53](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L53)
+Defined in: [bee-js/src/types/index.ts:57](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L57)

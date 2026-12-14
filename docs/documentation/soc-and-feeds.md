@@ -349,6 +349,20 @@ async function run() {
 run().catch(console.error)
 ```
 
+#### Faster Lookups on Long Feeds
+
+To find the latest update, Bee probes the feed's indices starting from 0, so a lookup takes more requests as the feed grows. A reader that already knows an update exists, for example from an earlier read, can pass its index as `after`. Bee then starts the search at that index. The result is still the latest update, and if there is no update at the given index, Bee searches from 0.
+
+```js
+const reader = bee.feed.makeReader(topic, owner)
+
+let latest = await reader.downloadPayload()
+
+// Later, check for newer updates starting from the last known index
+latest = await reader.downloadPayload({ after: latest.feedIndex })
+```
+
+`downloadPayload()` and `downloadReference()` accept `after`, and it is ignored when `index` is set. It requires Bee 2.8.4 or newer. Older versions always search from 0 and return 404 when there is no update at the given index.
 
 ### Using Feed Manifests for Fixed References
 
@@ -382,7 +396,7 @@ const owner = privateKey.publicKey().address()
 console.log('Feed owner:', owner.toHex())
 
 const topic = Topic.fromString('uploaded-reference-demo')
-const manifestReference = await bee.feed.createManifest(POSTAGE_BATCH_ID, topic, owner)
+const { reference: manifestReference } = await bee.feed.createManifest(POSTAGE_BATCH_ID, topic, owner)
 console.log('\n Manifest created:')
 console.log('Ref:', manifestReference.toString())
 console.log('URL:', `${BEE_URL}/bzz/${manifestReference.toString()}/`)
@@ -413,6 +427,26 @@ for (let i = 0; i < 2; i++) {
   index = index.next()
 }
 ```
+
+`bee.feed.createManifest` resolves to an `UploadResult`, the same type the other upload methods return, so the manifest reference is its `reference` field. Before v14 it resolved to the reference itself.
+
+#### Feed Manifests With ACT
+
+A feed manifest can be protected with [ACT](./act.md). Pass `act: true`, and optionally the `actHistoryAddress` of a grantee list. The reference is then an 81 byte `ActReference`, and readers need the returned `historyAddress` and the publisher's public key to resolve it:
+
+```js
+const { reference, historyAddress } = await bee.feed.createManifest(POSTAGE_BATCH_ID, topic, owner, {
+  act: true,
+  actHistoryAddress: granteeHistoryRef,
+})
+
+const latest = await bee.file.download(reference, '', {
+  actPublisher: publisherPublicKey,
+  actHistoryAddress: historyAddress.getOrThrow(),
+})
+```
+
+Only the manifest is protected. The feed updates it points to are regular uploads, because a feed update cannot reference ACT content.
 
 
 ### Non-Sequential Feed Updates (Discouraged)
@@ -509,7 +543,7 @@ import { Bee, EthAddress, Topic } from '@ethersphere/bee-js'
 
 const bee = new Bee('http://localhost:1633')
 
-const owner = new EthAddress('0x8d3766440f0d7b949a5e32995d09619a7f86e632')
+const owner = new EthAddress('0xfcad0b19bb29d4674531d6f115237e16afce377c')
 const topic = Topic.fromString('my-rolling-feed')
 const periodLength = 600 // must match the writer
 

@@ -1,6 +1,6 @@
 # Interface: CollectionEntry
 
-Defined in: [bee-js/src/types/index.ts:358](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L358)
+Defined in: [bee-js/src/types/index.ts:373](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L373)
 
 Object represents a file and some of its metadata in [[Directory]] object.
 
@@ -10,7 +10,7 @@ Object represents a file and some of its metadata in [[Directory]] object.
 
 > `optional` **file**: `File`
 
-Defined in: [bee-js/src/types/index.ts:361](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L361)
+Defined in: [bee-js/src/types/index.ts:376](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L376)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [bee-js/src/types/index.ts:361](https://github.com/ethersphere/bee-j
 
 > `optional` **fsPath**: `string`
 
-Defined in: [bee-js/src/types/index.ts:362](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L362)
+Defined in: [bee-js/src/types/index.ts:377](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L377)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [bee-js/src/types/index.ts:362](https://github.com/ethersphere/bee-j
 
 > **path**: `string`
 
-Defined in: [bee-js/src/types/index.ts:359](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L359)
+Defined in: [bee-js/src/types/index.ts:374](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L374)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [bee-js/src/types/index.ts:359](https://github.com/ethersphere/bee-j
 
 > **size**: `number`
 
-Defined in: [bee-js/src/types/index.ts:360](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L360)
+Defined in: [bee-js/src/types/index.ts:375](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L375)

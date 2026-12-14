@@ -1,6 +1,6 @@
 # Class: Wallet
 
-Defined in: [bee-js/src/modules/wallet.ts:12](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/wallet.ts#L12)
+Defined in: [bee-js/src/modules/wallet.ts:12](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/wallet.ts#L12)
 
 Node wallet operations (balances and external withdrawals).
 
@@ -12,7 +12,7 @@ Accessed as `bee.wallet`.
 
 > **new Wallet**(`context`): `Wallet`
 
-Defined in: [bee-js/src/modules/wallet.ts:13](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/wallet.ts#L13)
+Defined in: [bee-js/src/modules/wallet.ts:13](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/wallet.ts#L13)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/wallet.ts:13](https://github.com/ethersphere/bee
 
 > **getBalance**(`requestOptions?`): `Promise`\<[`WalletBalance`](../interfaces/WalletBalance.md)\>
 
-Defined in: [bee-js/src/modules/wallet.ts:20](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/wallet.ts#L20)
+Defined in: [bee-js/src/modules/wallet.ts:20](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/wallet.ts#L20)
 
 Gets DAI and BZZ balances of the Bee node wallet.
 
@@ -52,7 +52,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **withdrawBZZ**(`amount`, `address`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/wallet.ts:31](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/wallet.ts#L31)
+Defined in: [bee-js/src/modules/wallet.ts:31](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/wallet.ts#L31)
 
 Withdraws BZZ from the node wallet (not chequebook) to a whitelisted external wallet address.
 
@@ -84,7 +84,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **withdrawDAI**(`amount`, `address`, `requestOptions?`): `Promise`\<[`TransactionId`](../classes/TransactionId.md)\>
 
-Defined in: [bee-js/src/modules/wallet.ts:49](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/modules/wallet.ts#L49)
+Defined in: [bee-js/src/modules/wallet.ts:49](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/wallet.ts#L49)
 
 Withdraws DAI from the node wallet (not chequebook) to a whitelisted external wallet address.
 

@@ -1,14 +1,22 @@
 # Interface: AllTagsOptions
 
-Defined in: [bee-js/src/types/index.ts:308](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L308)
+Defined in: [bee-js/src/types/index.ts:317](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L317)
 
 ## Properties
+
+### after?
+
+> `optional` **after**: `number`
+
+Defined in: [bee-js/src/types/index.ts:320](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L320)
+
+***
 
 ### limit?
 
 > `optional` **limit**: `number`
 
-Defined in: [bee-js/src/types/index.ts:309](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L309)
+Defined in: [bee-js/src/types/index.ts:318](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L318)
 
 ***
 
@@ -16,4 +24,4 @@ Defined in: [bee-js/src/types/index.ts:309](https://github.com/ethersphere/bee-j
 
 > `optional` **offset**: `number`
 
-Defined in: [bee-js/src/types/index.ts:310](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L310)
+Defined in: [bee-js/src/types/index.ts:319](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L319)

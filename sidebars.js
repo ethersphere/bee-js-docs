@@ -7,6 +7,7 @@ module.exports = {
       items: [
         'documentation/getting-started',
         'documentation/overview',
+        'documentation/migrating-to-v14',
         'documentation/migrating-to-v13',
         'documentation/status',
         'documentation/chequebook',
@@ -17,6 +18,8 @@ module.exports = {
         'documentation/staking',
         'documentation/pss',
         'documentation/gsoc',
+        'documentation/bps',
+        'documentation/chunk-stream',
         'documentation/soc-and-feeds',
         'documentation/act',
         // 'documentation/manifests',

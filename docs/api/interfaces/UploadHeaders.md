@@ -1,6 +1,6 @@
 # Interface: UploadHeaders
 
-Defined in: [bee-js/src/types/index.ts:280](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L280)
+Defined in: [bee-js/src/types/index.ts:289](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L289)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:280](https://github.com/ethersphere/bee-j
 
 > `optional` **swarm-act**: `string`
 
-Defined in: [bee-js/src/types/index.ts:281](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L281)
+Defined in: [bee-js/src/types/index.ts:290](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L290)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:281](https://github.com/ethersphere/bee-j
 
 > `optional` **swarm-encrypt**: `string`
 
-Defined in: [bee-js/src/types/index.ts:283](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L283)
+Defined in: [bee-js/src/types/index.ts:292](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L292)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:283](https://github.com/ethersphere/bee-j
 
 > `optional` **swarm-pin**: `string`
 
-Defined in: [bee-js/src/types/index.ts:282](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L282)
+Defined in: [bee-js/src/types/index.ts:291](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L291)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:282](https://github.com/ethersphere/bee-j
 
 > `optional` **swarm-postage-batch-id**: `string`
 
-Defined in: [bee-js/src/types/index.ts:285](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L285)
+Defined in: [bee-js/src/types/index.ts:294](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L294)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [bee-js/src/types/index.ts:285](https://github.com/ethersphere/bee-j
 
 > `optional` **swarm-tag**: `string`
 
-Defined in: [bee-js/src/types/index.ts:284](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/index.ts#L284)
+Defined in: [bee-js/src/types/index.ts:293](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L293)

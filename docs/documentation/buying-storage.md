@@ -87,6 +87,37 @@ Once the purchase transaction is complete, the method will return a unique posta
 
 The lifetime of the batch starts counting down from the moment of purchase. The batch in the example above will expire in about 24 hours.
 
+### Transaction Fees
+
+A batch purchase is a blockchain transaction sent by your Bee node. By default the node chooses the gas price. You can steer it with one of two options, which cannot be combined:
+
+- `feePriority` picks one of the node's fee levels: `'low'`, `'market'` or `'aggressive'`.
+- `gasPrice` sets an exact gas price in wei. Bee rejects prices above 1000 gwei.
+
+```javascript
+const batchId = await bee.storage.buy(Size.fromGigabytes(1), Duration.fromDays(1), {
+  feePriority: 'aggressive',
+})
+```
+
+`bee.stamp.create` accepts the same options. `bee.cheque.cashoutLast` and `bee.stake.deposit` accept `feePriority` and `gasPrice` in their transaction options as well. Passing both `feePriority` and `gasPrice` makes Bee answer with `400 Bad Request`. `feePriority` requires Bee 2.8.4 or later.
+
+If a transaction stays pending because its fees were too low, replace it with `bee.transaction.resend`. Bee raises the fees by at least 15 percent; `gasFeeBumpPercent` sets a larger increase, up to 100, and `gasPrice` sets an exact price instead:
+
+```javascript
+const pending = await bee.transaction.getAll()
+
+for (const transaction of pending) {
+  const { transactionHash, previousTransactionHashes } = await bee.transaction.resend(transaction.transactionHash, {
+    gasFeeBumpPercent: 30,
+  })
+
+  console.log(`Replaced ${previousTransactionHashes.map(hash => hash.toHex()).join(', ')} with ${transactionHash.toHex()}`)
+}
+```
+
+`previousTransactionHashes` lists every hash the transaction had before, which helps when tracking it in a block explorer. `bee.transaction.rebroadcast` is deprecated in favor of `resend`.
+
 ### Extending Storage Size
 
 :::tip
@@ -396,7 +427,7 @@ To use it, save the script to a file called `getBatch.js` so we can import it in
 
 ```javascript
 import { Bee } from '@ethersphere/bee-js'
-import { getBatch } from './getBatch'
+import { getBatch } from './getBatch.js'
 
 const bee = new Bee('http://localhost:1633')
 

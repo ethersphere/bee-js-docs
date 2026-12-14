@@ -1,6 +1,6 @@
 # Interface: Settlements
 
-Defined in: [bee-js/src/types/debug.ts:5](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L5)
+Defined in: [bee-js/src/types/debug.ts:5](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L5)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:5](https://github.com/ethersphere/bee-js/
 
 > **peer**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:6](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L6)
+Defined in: [bee-js/src/types/debug.ts:6](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L6)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:6](https://github.com/ethersphere/bee-js/
 
 > **received**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:7](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L7)
+Defined in: [bee-js/src/types/debug.ts:7](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L7)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [bee-js/src/types/debug.ts:7](https://github.com/ethersphere/bee-js/
 
 > **sent**: [`BZZ`](../classes/BZZ.md)
 
-Defined in: [bee-js/src/types/debug.ts:8](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/types/debug.ts#L8)
+Defined in: [bee-js/src/types/debug.ts:8](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L8)

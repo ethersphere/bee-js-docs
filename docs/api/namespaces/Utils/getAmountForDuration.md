@@ -2,7 +2,7 @@
 
 > **getAmountForDuration**(`duration`, `pricePerBlock`, `blockTime`): `bigint`
 
-Defined in: [bee-js/src/utils/stamps.ts:52](https://github.com/ethersphere/bee-js/blob/549318851eb60f91ad249acad8431ffc2cf86773/src/utils/stamps.ts#L52)
+Defined in: [bee-js/src/utils/stamps.ts:52](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/stamps.ts#L52)
 
 Get the postage batch `amount` required for a given `duration`.
 
