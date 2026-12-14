@@ -1,6 +1,6 @@
 # Class: Feed
 
-Defined in: [bee-js/src/modules/feed.ts:18](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L18)
+Defined in: [bee-js/src/modules/feed.ts:16](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L16)
 
 Feed operations.
 
@@ -12,7 +12,7 @@ Accessed as `bee.feed`. Delegates to the feed subsystem (`src/feed`).
 
 > **new Feed**(`context`): `Feed`
 
-Defined in: [bee-js/src/modules/feed.ts:19](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L19)
+Defined in: [bee-js/src/modules/feed.ts:17](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L17)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/modules/feed.ts:19](https://github.com/ethersphere/bee-j
 
 > **createManifest**(`postageBatchId`, `topic`, `owner`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/feed.ts:70](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L70)
+Defined in: [bee-js/src/modules/feed.ts:68](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L68)
 
 Creates a feed manifest chunk and returns the reference to it.
 
@@ -76,7 +76,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **createManifest**(`postageBatchId`, `topic`, `owner`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/feed.ts:77](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L77)
+Defined in: [bee-js/src/modules/feed.ts:75](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L75)
 
 Creates a feed manifest chunk and returns the reference to it.
 
@@ -120,7 +120,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **createManifest**(`postageBatchId`, `topic`, `owner`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/feed.ts:84](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L84)
+Defined in: [bee-js/src/modules/feed.ts:82](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L82)
 
 Creates a feed manifest chunk and returns the reference to it.
 
@@ -166,7 +166,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **fetchLatestUpdate**(`topic`, `owner`, `requestOptions?`): `Promise`\<[`FeedPayloadResult`](../interfaces/FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/modules/feed.ts:122](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L122)
+Defined in: [bee-js/src/modules/feed.ts:120](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L120)
 
 Fetches the latest feed update.
 
@@ -200,7 +200,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **isRetrievable**(`owner`, `topic`, `index?`, `options?`, `requestOptions?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/feed.ts:143](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L143)
+Defined in: [bee-js/src/modules/feed.ts:141](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L141)
 
 Validates whether a feed is retrievable in the network.
 
@@ -246,7 +246,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **makeReader**(`topic`, `owner`, `requestOptions?`): [`FeedReader`](../interfaces/FeedReader.md)
 
-Defined in: [bee-js/src/modules/feed.ts:28](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L28)
+Defined in: [bee-js/src/modules/feed.ts:26](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L26)
 
 Makes a new feed reader for downloading feed updates.
 
@@ -280,7 +280,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **makeWriter**(`topic`, `signer?`, `requestOptions?`): [`FeedWriter`](../interfaces/FeedWriter.md)
 
-Defined in: [bee-js/src/modules/feed.ts:47](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/feed.ts#L47)
+Defined in: [bee-js/src/modules/feed.ts:45](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/feed.ts#L45)
 
 Makes a new feed writer for updating feeds.
 

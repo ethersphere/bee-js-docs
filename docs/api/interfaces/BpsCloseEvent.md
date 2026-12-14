@@ -1,6 +1,6 @@
 # Interface: BpsCloseEvent
 
-Defined in: [bee-js/src/types/index.ts:434](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L434)
+Defined in: [bee-js/src/types/index.ts:434](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L434)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:434](https://github.com/ethersphere/bee-j
 
 > `readonly` **code**: `number`
 
-Defined in: [bee-js/src/types/index.ts:435](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L435)
+Defined in: [bee-js/src/types/index.ts:435](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L435)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:435](https://github.com/ethersphere/bee-j
 
 > `readonly` **ended**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:438](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L438)
+Defined in: [bee-js/src/types/index.ts:438](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L438)
 
 True when the principal ended the channel (`BpsCloseCode.EndOfStream`); do not resubscribe.
 
@@ -26,4 +26,4 @@ True when the principal ended the channel (`BpsCloseCode.EndOfStream`); do not r
 
 > `readonly` **reason**: `string`
 
-Defined in: [bee-js/src/types/index.ts:436](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L436)
+Defined in: [bee-js/src/types/index.ts:436](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L436)

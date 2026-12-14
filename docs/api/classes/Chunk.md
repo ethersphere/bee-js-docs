@@ -1,6 +1,6 @@
 # Class: Chunk
 
-Defined in: [bee-js/src/modules/chunk.ts:16](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L16)
+Defined in: [bee-js/src/modules/chunk.ts:16](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/chunk.ts#L16)
 
 Chunk operations backed by the `/chunks` endpoint.
 
@@ -12,7 +12,7 @@ Accessed as `bee.chunk`.
 
 > **new Chunk**(`context`): `Chunk`
 
-Defined in: [bee-js/src/modules/chunk.ts:17](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L17)
+Defined in: [bee-js/src/modules/chunk.ts:17](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/chunk.ts#L17)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/chunk.ts:17](https://github.com/ethersphere/bee-
 
 > **download**(`reference`, `options?`, `requestOptions?`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [bee-js/src/modules/chunk.ts:68](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L68)
+Defined in: [bee-js/src/modules/chunk.ts:68](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/chunk.ts#L68)
 
 Downloads a chunk as a `Uint8Array`.
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **openStream**(`options?`, `requestOptions?`): `Promise`\<[`ChunkStream`](../classes/ChunkStream.md)\>
 
-Defined in: [bee-js/src/modules/chunk.ts:106](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L106)
+Defined in: [bee-js/src/modules/chunk.ts:106](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/chunk.ts#L106)
 
 Opens a WebSocket stream to the node's `/chunks/stream` endpoint, over which chunk downloads
 and uploads are pipelined on one connection. Requires Bee 2.8.4 or newer.
@@ -114,7 +114,7 @@ BeeError when the node does not support the stream protocol.
 
 > **upload**(`stamp`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/chunk.ts:29](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/chunk.ts#L29)
+Defined in: [bee-js/src/modules/chunk.ts:29](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/chunk.ts#L29)
 
 Uploads a chunk to the network.
 

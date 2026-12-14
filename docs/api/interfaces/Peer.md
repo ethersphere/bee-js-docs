@@ -1,6 +1,6 @@
 # Interface: Peer
 
-Defined in: [bee-js/src/types/debug.ts:25](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L25)
+Defined in: [bee-js/src/types/debug.ts:25](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L25)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:25](https://github.com/ethersphere/bee-js
 
 > **address**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:26](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L26)
+Defined in: [bee-js/src/types/debug.ts:26](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L26)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [bee-js/src/types/debug.ts:26](https://github.com/ethersphere/bee-js
 
 > `optional` **fullNode**: `boolean`
 
-Defined in: [bee-js/src/types/debug.ts:27](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L27)
+Defined in: [bee-js/src/types/debug.ts:27](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L27)

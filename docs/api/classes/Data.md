@@ -1,6 +1,6 @@
 # Class: Data
 
-Defined in: [bee-js/src/modules/data.ts:23](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L23)
+Defined in: [bee-js/src/modules/data.ts:23](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L23)
 
 Raw data operations backed by the `/bytes` endpoint.
 
@@ -12,7 +12,7 @@ Accessed as `bee.data`.
 
 > **new Data**(`context`): `Data`
 
-Defined in: [bee-js/src/modules/data.ts:24](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L24)
+Defined in: [bee-js/src/modules/data.ts:24](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L24)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/data.ts:24](https://github.com/ethersphere/bee-j
 
 > **download**(`resource`, `options?`, `requestOptions?`): `Promise`\<[`Bytes`](../classes/Bytes.md)\>
 
-Defined in: [bee-js/src/modules/data.ts:77](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L77)
+Defined in: [bee-js/src/modules/data.ts:77](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L77)
 
 Downloads raw data through the `GET /bytes/{reference}` endpoint.
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **downloadReadable**(`resource`, `options?`, `requestOptions?`): `Promise`\<`ReadableStream`\<`Uint8Array`\<`ArrayBufferLike`\>\>\>
 
-Defined in: [bee-js/src/modules/data.ts:98](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L98)
+Defined in: [bee-js/src/modules/data.ts:98](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L98)
 
 Downloads raw data through the `GET /bytes/{reference}` endpoint as a readable stream.
 
@@ -100,7 +100,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **isRetrievable**(`reference`, `requestOptions?`): `Promise`\<`boolean`\>
 
-Defined in: [bee-js/src/modules/data.ts:135](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L135)
+Defined in: [bee-js/src/modules/data.ts:135](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L135)
 
 Checks if content specified by reference is retrievable from the network.
 
@@ -128,7 +128,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **probe**(`reference`, `requestOptions?`): `Promise`\<[`ReferenceInformation`](../interfaces/ReferenceInformation.md)\>
 
-Defined in: [bee-js/src/modules/data.ts:120](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L120)
+Defined in: [bee-js/src/modules/data.ts:120](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L120)
 
 Fetches content length for a `/bytes` reference through the `HEAD /bytes/{reference}` endpoint.
 
@@ -156,7 +156,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `data`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/data.ts:36](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L36)
+Defined in: [bee-js/src/modules/data.ts:36](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L36)
 
 Uploads raw data through the `POST /bytes` endpoint.
 
@@ -196,7 +196,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/data.ts:42](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L42)
+Defined in: [bee-js/src/modules/data.ts:42](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L42)
 
 Uploads raw data through the `POST /bytes` endpoint.
 
@@ -236,7 +236,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `data`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/data.ts:48](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/data.ts#L48)
+Defined in: [bee-js/src/modules/data.ts:48](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/data.ts#L48)
 
 Uploads raw data through the `POST /bytes` endpoint.
 

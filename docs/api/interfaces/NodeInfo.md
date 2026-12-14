@@ -1,6 +1,6 @@
 # Interface: NodeInfo
 
-Defined in: [bee-js/src/types/debug.ts:182](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L182)
+Defined in: [bee-js/src/types/debug.ts:182](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L182)
 
 Information about Bee node and its configuration
 
@@ -10,7 +10,7 @@ Information about Bee node and its configuration
 
 > **beeMode**: [`BeeModes`](../enumerations/BeeModes.md)
 
-Defined in: [bee-js/src/types/debug.ts:186](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L186)
+Defined in: [bee-js/src/types/debug.ts:186](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L186)
 
 Indicates in what mode Bee is running.
 
@@ -20,7 +20,7 @@ Indicates in what mode Bee is running.
 
 > **chequebookEnabled**: `boolean`
 
-Defined in: [bee-js/src/types/debug.ts:193](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L193)
+Defined in: [bee-js/src/types/debug.ts:193](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L193)
 
 Indicates whether the Bee node has its own deployed chequebook.
 
@@ -34,7 +34,7 @@ Indicates whether the Bee node has its own deployed chequebook.
 
 > **swapEnabled**: `boolean`
 
-Defined in: [bee-js/src/types/debug.ts:200](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L200)
+Defined in: [bee-js/src/types/debug.ts:200](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L200)
 
 Indicates whether SWAP is enabled for the Bee node.
 

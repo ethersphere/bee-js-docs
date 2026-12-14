@@ -1,6 +1,6 @@
 # Interface: FeedUpdateHeaders
 
-Defined in: [bee-js/src/api/feed.ts:50](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/api/feed.ts#L50)
+Defined in: [bee-js/src/api/feed.ts:49](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/api/feed.ts#L49)
 
 ## Extended by
 
@@ -13,7 +13,7 @@ Defined in: [bee-js/src/api/feed.ts:50](https://github.com/ethersphere/bee-js/bl
 
 > **feedIndex**: [`FeedIndex`](../classes/FeedIndex.md)
 
-Defined in: [bee-js/src/api/feed.ts:54](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/api/feed.ts#L54)
+Defined in: [bee-js/src/api/feed.ts:53](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/api/feed.ts#L53)
 
 The current feed's index
 
@@ -23,7 +23,7 @@ The current feed's index
 
 > `optional` **feedIndexNext**: [`FeedIndex`](../classes/FeedIndex.md)
 
-Defined in: [bee-js/src/api/feed.ts:60](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/api/feed.ts#L60)
+Defined in: [bee-js/src/api/feed.ts:59](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/api/feed.ts#L59)
 
 The feed's index for next update.
 Only set for the latest update. If update is fetched using previous index, then this is an empty string.

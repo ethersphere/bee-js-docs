@@ -1,6 +1,6 @@
 # Interface: BpsPublishOptions
 
-Defined in: [bee-js/src/types/index.ts:481](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L481)
+Defined in: [bee-js/src/types/index.ts:481](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L481)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:481](https://github.com/ethersphere/bee-j
 
 > **broker**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`PeerAddress`](../classes/PeerAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:482](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L482)
+Defined in: [bee-js/src/types/index.ts:482](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L482)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:482](https://github.com/ethersphere/bee-j
 
 > `optional` **heartbeat**: `number`
 
-Defined in: [bee-js/src/types/index.ts:490](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L490)
+Defined in: [bee-js/src/types/index.ts:490](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L490)
 
 Resends the AUTH at this interval (ms) so the broker keeps an idle channel alive.
 
@@ -26,7 +26,7 @@ Resends the AUTH at this interval (ms) so the broker keeps an idle channel alive
 
 > `optional` **index**: `bigint`
 
-Defined in: [bee-js/src/types/index.ts:485](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L485)
+Defined in: [bee-js/src/types/index.ts:485](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L485)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [bee-js/src/types/index.ts:485](https://github.com/ethersphere/bee-j
 
 > `optional` **position**: [`BpsPosition`](../classes/BpsPosition.md)
 
-Defined in: [bee-js/src/types/index.ts:491](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L491)
+Defined in: [bee-js/src/types/index.ts:491](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L491)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [bee-js/src/types/index.ts:491](https://github.com/ethersphere/bee-j
 
 > `optional` **roster**: (`string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`EthAddress`](../classes/EthAddress.md))[]
 
-Defined in: [bee-js/src/types/index.ts:488](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L488)
+Defined in: [bee-js/src/types/index.ts:488](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L488)
 
 Principal only: the current roster, re-published right after authenticating.
 
@@ -52,7 +52,7 @@ Principal only: the current roster, re-published right after authenticating.
 
 > `optional` **rosterIndex**: `bigint`
 
-Defined in: [bee-js/src/types/index.ts:486](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L486)
+Defined in: [bee-js/src/types/index.ts:486](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L486)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [bee-js/src/types/index.ts:486](https://github.com/ethersphere/bee-j
 
 > `optional` **signal**: `AbortSignal`
 
-Defined in: [bee-js/src/types/index.ts:493](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L493)
+Defined in: [bee-js/src/types/index.ts:493](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L493)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [bee-js/src/types/index.ts:493](https://github.com/ethersphere/bee-j
 
 > `optional` **signer**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`PrivateKey`](../classes/PrivateKey.md)
 
-Defined in: [bee-js/src/types/index.ts:484](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L484)
+Defined in: [bee-js/src/types/index.ts:484](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L484)
 
 Defaults to the Bee instance signer; its address is the stream's owner.
 
@@ -78,4 +78,4 @@ Defaults to the Bee instance signer; its address is the stream's owner.
 
 > `optional` **verify**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:492](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L492)
+Defined in: [bee-js/src/types/index.ts:492](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L492)

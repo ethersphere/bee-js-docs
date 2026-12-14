@@ -1,6 +1,6 @@
 # Interface: Bin
 
-Defined in: [bee-js/src/types/debug.ts:208](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L208)
+Defined in: [bee-js/src/types/debug.ts:208](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L208)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:208](https://github.com/ethersphere/bee-j
 
 > **connected**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:210](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L210)
+Defined in: [bee-js/src/types/debug.ts:210](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L210)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:210](https://github.com/ethersphere/bee-j
 
 > **connectedPeers**: [`Peer`](Peer.md)[]
 
-Defined in: [bee-js/src/types/debug.ts:212](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L212)
+Defined in: [bee-js/src/types/debug.ts:212](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L212)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:212](https://github.com/ethersphere/bee-j
 
 > **disconnectedPeers**: [`Peer`](Peer.md)[]
 
-Defined in: [bee-js/src/types/debug.ts:211](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L211)
+Defined in: [bee-js/src/types/debug.ts:211](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L211)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/debug.ts:211](https://github.com/ethersphere/bee-j
 
 > **population**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:209](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L209)
+Defined in: [bee-js/src/types/debug.ts:209](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L209)

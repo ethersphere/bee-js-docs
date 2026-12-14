@@ -1,6 +1,6 @@
 # Class: ChunkSplitter
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:24](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L24)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:24](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L24)
 
 Splits data into ready-to-upload chunks, including parity chunks, the root chunk and its replicas.
 
@@ -10,7 +10,7 @@ Splits data into ready-to-upload chunks, including parity chunks, the root chunk
 
 > **new ChunkSplitter**(`__namedParameters?`): `ChunkSplitter`
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:31](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L31)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:31](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L31)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:31](https://github.com/ethersp
 
 > **append**(`data`): `Promise`\<`void`\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:78](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L78)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:78](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L78)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:78](https://github.com/ethersp
 
 > **finalize**(): `Promise`\<[`Reference`](Reference.md)\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:83](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L83)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:83](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L83)
 
 #### Returns
 
@@ -58,7 +58,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:83](https://github.com/ethersp
 
 > `static` **encryptedRoot**(`data`): `Promise`\<\{ `address`: [`Reference`](Reference.md); `key`: `Uint8Array`; \}\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:69](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L69)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:69](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L69)
 
 Returns the encrypted root address and key of `data` without emitting any chunks.
 
@@ -78,7 +78,7 @@ Returns the encrypted root address and key of `data` without emitting any chunks
 
 > `static` **root**(`data`): `Promise`\<[`ChunkBuilder`](ChunkBuilder.md)\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:59](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L59)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:59](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L59)
 
 Returns the unencrypted root chunk of `data` without emitting any chunks.
 
@@ -98,7 +98,7 @@ Returns the unencrypted root chunk of `data` without emitting any chunks.
 
 > `static` **split**(`data`, `options?`): `Promise`\<[`Reference`](Reference.md)\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:49](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L49)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:49](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L49)
 
 #### Parameters
 

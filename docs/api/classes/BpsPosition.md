@@ -1,6 +1,6 @@
 # Class: BpsPosition
 
-Defined in: [core-sdk/src/bps/position.ts:13](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L13)
+Defined in: [core-sdk/src/bps/position.ts:13](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L13)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [core-sdk/src/bps/position.ts:13](https://github.com/ethersphere/cor
 
 > **new BpsPosition**(`owner`, `options?`): `BpsPosition`
 
-Defined in: [core-sdk/src/bps/position.ts:20](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L20)
+Defined in: [core-sdk/src/bps/position.ts:20](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L20)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [core-sdk/src/bps/position.ts:20](https://github.com/ethersphere/cor
 
 > **get** **ended**(): `boolean`
 
-Defined in: [core-sdk/src/bps/position.ts:34](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L34)
+Defined in: [core-sdk/src/bps/position.ts:34](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L34)
 
 ##### Returns
 
@@ -46,7 +46,7 @@ Defined in: [core-sdk/src/bps/position.ts:34](https://github.com/ethersphere/cor
 
 > **get** **roster**(): [`EthAddress`](EthAddress.md)[]
 
-Defined in: [core-sdk/src/bps/position.ts:38](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L38)
+Defined in: [core-sdk/src/bps/position.ts:38](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L38)
 
 ##### Returns
 
@@ -60,7 +60,7 @@ Defined in: [core-sdk/src/bps/position.ts:38](https://github.com/ethersphere/cor
 
 > **get** **rosterCursor**(): `bigint`
 
-Defined in: [core-sdk/src/bps/position.ts:42](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L42)
+Defined in: [core-sdk/src/bps/position.ts:42](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L42)
 
 ##### Returns
 
@@ -72,7 +72,7 @@ Defined in: [core-sdk/src/bps/position.ts:42](https://github.com/ethersphere/cor
 
 > **accept**(`delivery`): `boolean`
 
-Defined in: [core-sdk/src/bps/position.ts:50](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L50)
+Defined in: [core-sdk/src/bps/position.ts:50](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L50)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [core-sdk/src/bps/position.ts:50](https://github.com/ethersphere/cor
 
 > **cursor**(`publisher?`): `bigint`
 
-Defined in: [core-sdk/src/bps/position.ts:46](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L46)
+Defined in: [core-sdk/src/bps/position.ts:46](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L46)
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [core-sdk/src/bps/position.ts:46](https://github.com/ethersphere/cor
 
 > **toQuery**(): `Record`\<`string`, `string`\>
 
-Defined in: [core-sdk/src/bps/position.ts:87](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bps/position.ts#L87)
+Defined in: [core-sdk/src/bps/position.ts:87](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bps/position.ts#L87)
 
 #### Returns
 

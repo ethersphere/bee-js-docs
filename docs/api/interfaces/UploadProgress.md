@@ -1,6 +1,6 @@
 # Interface: UploadProgress
 
-Defined in: [bee-js/src/utils/upload-progress.ts:1](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/upload-progress.ts#L1)
+Defined in: [bee-js/src/utils/upload-progress.ts:1](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/upload-progress.ts#L1)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/utils/upload-progress.ts:1](https://github.com/ethersphe
 
 > **processed**: `number`
 
-Defined in: [bee-js/src/utils/upload-progress.ts:3](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/upload-progress.ts#L3)
+Defined in: [bee-js/src/utils/upload-progress.ts:3](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/upload-progress.ts#L3)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [bee-js/src/utils/upload-progress.ts:3](https://github.com/ethersphe
 
 > **total**: `number`
 
-Defined in: [bee-js/src/utils/upload-progress.ts:2](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/upload-progress.ts#L2)
+Defined in: [bee-js/src/utils/upload-progress.ts:2](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/upload-progress.ts#L2)

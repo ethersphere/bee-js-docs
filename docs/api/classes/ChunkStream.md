@@ -1,6 +1,6 @@
 # Class: ChunkStream
 
-Defined in: bee-js/src/chunk/stream.ts:175
+Defined in: [bee-js/src/chunk/stream.ts:177](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L177)
 
 A WebSocket connection to a Bee node's `/chunks/stream` endpoint, over which chunk downloads and
 uploads are pipelined. Requires Bee 2.8.4 or newer.
@@ -16,7 +16,7 @@ Open one with `bee.chunk.openStream`.
 
 > `readonly` **closed**: `Promise`\<[`ChunkStreamCloseEvent`](../interfaces/ChunkStreamCloseEvent.md)\>
 
-Defined in: bee-js/src/chunk/stream.ts:179
+Defined in: [bee-js/src/chunk/stream.ts:181](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L181)
 
 Resolves when the connection is closed, by either side.
 
@@ -28,7 +28,7 @@ Resolves when the connection is closed, by either side.
 
 > **get** **pending**(): `number`
 
-Defined in: bee-js/src/chunk/stream.ts:212
+Defined in: [bee-js/src/chunk/stream.ts:214](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L214)
 
 Number of requests that are queued or waiting for a reply.
 
@@ -42,7 +42,7 @@ Number of requests that are queued or waiting for a reply.
 
 > **close**(): `Promise`\<[`ChunkStreamCloseEvent`](../interfaces/ChunkStreamCloseEvent.md)\>
 
-Defined in: bee-js/src/chunk/stream.ts:295
+Defined in: [bee-js/src/chunk/stream.ts:297](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L297)
 
 Closes the connection. Requests without a reply are rejected.
 
@@ -56,7 +56,7 @@ Closes the connection. Requests without a reply are rejected.
 
 > **get**(`address`, `options?`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: bee-js/src/chunk/stream.ts:228
+Defined in: [bee-js/src/chunk/stream.ts:230](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L230)
 
 Downloads a chunk by its address.
 
@@ -93,7 +93,7 @@ example `NOT_FOUND`.
 
 > **put**(`chunk`, `stamp?`): `Promise`\<`void`\>
 
-Defined in: bee-js/src/chunk/stream.ts:255
+Defined in: [bee-js/src/chunk/stream.ts:257](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L257)
 
 Uploads a chunk. Resolves once the node has pushed the chunk to the network: uploads on the
 stream are always direct.

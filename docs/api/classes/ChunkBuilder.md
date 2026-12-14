@@ -1,6 +1,6 @@
 # Class: ChunkBuilder
 
-Defined in: [core-sdk/src/chunk/builder.ts:13](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L13)
+Defined in: [core-sdk/src/chunk/builder.ts:13](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L13)
 
 A chunk (up to 4096 bytes of payload) being filled in by a ChunkSplitter,
 before it's sealed. Unlike the immutable CAC [Chunk](../interfaces/Chunk.md), this is a
@@ -12,7 +12,7 @@ mutable buffer - only `hash()`/`encryptedHash()`/`build()` finalize it.
 
 > **new ChunkBuilder**(`span?`): `ChunkBuilder`
 
-Defined in: [core-sdk/src/chunk/builder.ts:17](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L17)
+Defined in: [core-sdk/src/chunk/builder.ts:17](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L17)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [core-sdk/src/chunk/builder.ts:17](https://github.com/ethersphere/co
 
 > **span**: `bigint`
 
-Defined in: [core-sdk/src/chunk/builder.ts:14](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L14)
+Defined in: [core-sdk/src/chunk/builder.ts:14](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L14)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [core-sdk/src/chunk/builder.ts:14](https://github.com/ethersphere/co
 
 > **writer**: `Uint8ArrayWriter`
 
-Defined in: [core-sdk/src/chunk/builder.ts:15](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L15)
+Defined in: [core-sdk/src/chunk/builder.ts:15](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L15)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [core-sdk/src/chunk/builder.ts:15](https://github.com/ethersphere/co
 
 > **build**(): `Uint8Array`
 
-Defined in: [core-sdk/src/chunk/builder.ts:25](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L25)
+Defined in: [core-sdk/src/chunk/builder.ts:25](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L25)
 
 Returns the raw chunk bytes: 8-byte span || 4096-byte payload buffer.
 
@@ -60,7 +60,7 @@ Returns the raw chunk bytes: 8-byte span || 4096-byte payload buffer.
 
 > **encryptedHash**(`key?`): `object`
 
-Defined in: [core-sdk/src/chunk/builder.ts:40](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L40)
+Defined in: [core-sdk/src/chunk/builder.ts:40](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L40)
 
 Encrypts this chunk with `key` (generating a random one if omitted) and
 returns the resulting address, the key used and the encrypted span || payload.
@@ -93,7 +93,7 @@ returns the resulting address, the key used and the encrypted span || payload.
 
 > **hash**(): [`Reference`](Reference.md)
 
-Defined in: [core-sdk/src/chunk/builder.ts:32](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/builder.ts#L32)
+Defined in: [core-sdk/src/chunk/builder.ts:32](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/builder.ts#L32)
 
 Computes the unencrypted BMT address of this chunk.
 

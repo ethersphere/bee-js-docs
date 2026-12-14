@@ -1,6 +1,6 @@
 # Interface: FeedUploadOptions
 
-Defined in: [bee-js/src/feed/index.ts:47](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/feed/index.ts#L47)
+Defined in: [bee-js/src/feed/index.ts:47](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/feed/index.ts#L47)
 
 ## Extends
 
@@ -12,7 +12,7 @@ Defined in: [bee-js/src/feed/index.ts:47](https://github.com/ethersphere/bee-js/
 
 > `optional` **act**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:136](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L136)
+Defined in: [bee-js/src/types/index.ts:136](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L136)
 
 If set to true, an ACT will be created for the uploaded data.
 
@@ -26,7 +26,7 @@ If set to true, an ACT will be created for the uploaded data.
 
 > `optional` **actHistoryAddress**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`Reference`](../classes/Reference.md)
 
-Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L138)
+Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L138)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-j
 
 > `optional` **at**: `number`
 
-Defined in: [bee-js/src/feed/index.ts:51](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/feed/index.ts#L51)
+Defined in: [bee-js/src/feed/index.ts:51](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/feed/index.ts#L51)
 
 Unix timestamp (seconds) stored in the feed update. Defaults to the current time.
 
@@ -52,7 +52,7 @@ Unix timestamp (seconds) stored in the feed update. Defaults to the current time
 
 > `optional` **deferred**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:178](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L178)
+Defined in: [bee-js/src/types/index.ts:178](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L178)
 
 Determines if the uploaded data should be sent to the network immediately (eq. deferred=false) or in a deferred fashion (eq. deferred=true).
 
@@ -77,7 +77,7 @@ true
 
 > `optional` **encrypt**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L157)
+Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L157)
 
 Will encrypt the uploaded data and return longer hash which also includes the decryption key.
 
@@ -97,7 +97,7 @@ Will encrypt the uploaded data and return longer hash which also includes the de
 
 > `optional` **hasTimestamp**: `boolean`
 
-Defined in: [bee-js/src/api/feed.ts:47](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/api/feed.ts#L47)
+Defined in: [bee-js/src/api/feed.ts:46](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/api/feed.ts#L46)
 
 Whether the first 8 bytes of the payload are a timestamp
 
@@ -111,7 +111,7 @@ Whether the first 8 bytes of the payload are a timestamp
 
 > `optional` **index**: `number` \| [`FeedIndex`](../classes/FeedIndex.md)
 
-Defined in: [bee-js/src/api/feed.ts:31](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/api/feed.ts#L31)
+Defined in: [bee-js/src/api/feed.ts:30](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/api/feed.ts#L30)
 
 Fetch specific previous Feed's update (default fetches latest update)
 
@@ -125,7 +125,7 @@ Fetch specific previous Feed's update (default fetches latest update)
 
 > `optional` **pin**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L148)
+Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L148)
 
 Will pin the data locally in the Bee node as well.
 
@@ -146,7 +146,7 @@ Locally pinned data is possible to reupload to network if it disappear.
 
 > `optional` **tag**: `number`
 
-Defined in: [bee-js/src/types/index.ts:166](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L166)
+Defined in: [bee-js/src/types/index.ts:166](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L166)
 
 Tags keep track of syncing the data with network. This option allows attach existing Tag UUID to the uploaded data.
 

@@ -1,6 +1,6 @@
 # Interface: SplitChunk
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:10](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L10)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:10](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L10)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:10](https://github.com/ethersp
 
 > **address**: [`Reference`](../classes/Reference.md)
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:11](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L11)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:11](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L11)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:11](https://github.com/ethersp
 
 > **data**: `Uint8Array`
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:12](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L12)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:12](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L12)

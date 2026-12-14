@@ -2,7 +2,7 @@
 
 > **approximateOverheadForRedundancyLevel**(`chunks`, `level`, `encrypted`): `number`
 
-Defined in: [core-sdk/src/erasure-coding/levels.ts:95](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/erasure-coding/levels.ts#L95)
+Defined in: [core-sdk/src/erasure-coding/levels.ts:95](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/erasure-coding/levels.ts#L95)
 
 Returns an approximate multiplier for the storage overhead of uploading
 `chunks` data shards at the given redundancy level: use it to estimate how

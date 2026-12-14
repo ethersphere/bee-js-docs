@@ -1,6 +1,6 @@
 # Interface: GlobalPostageBatch
 
-Defined in: [bee-js/src/types/index.ts:607](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L607)
+Defined in: [bee-js/src/types/index.ts:607](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L607)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:607](https://github.com/ethersphere/bee-j
 
 > **batchID**: [`BatchId`](../classes/BatchId.md)
 
-Defined in: [bee-js/src/types/index.ts:608](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L608)
+Defined in: [bee-js/src/types/index.ts:608](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L608)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:608](https://github.com/ethersphere/bee-j
 
 > **batchTTL**: `number`
 
-Defined in: [bee-js/src/types/index.ts:615](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L615)
+Defined in: [bee-js/src/types/index.ts:615](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L615)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:615](https://github.com/ethersphere/bee-j
 
 > **bucketDepth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:613](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L613)
+Defined in: [bee-js/src/types/index.ts:613](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L613)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:613](https://github.com/ethersphere/bee-j
 
 > **depth**: `number`
 
-Defined in: [bee-js/src/types/index.ts:612](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L612)
+Defined in: [bee-js/src/types/index.ts:612](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L612)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/types/index.ts:612](https://github.com/ethersphere/bee-j
 
 > **immutable**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:614](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L614)
+Defined in: [bee-js/src/types/index.ts:614](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L614)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [bee-js/src/types/index.ts:614](https://github.com/ethersphere/bee-j
 
 > **owner**: [`EthAddress`](../classes/EthAddress.md)
 
-Defined in: [bee-js/src/types/index.ts:611](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L611)
+Defined in: [bee-js/src/types/index.ts:611](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L611)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [bee-js/src/types/index.ts:611](https://github.com/ethersphere/bee-j
 
 > **start**: `number`
 
-Defined in: [bee-js/src/types/index.ts:610](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L610)
+Defined in: [bee-js/src/types/index.ts:610](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L610)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [bee-js/src/types/index.ts:610](https://github.com/ethersphere/bee-j
 
 > **value**: [`NumberString`](../type-aliases/NumberString.md)
 
-Defined in: [bee-js/src/types/index.ts:609](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L609)
+Defined in: [bee-js/src/types/index.ts:609](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L609)

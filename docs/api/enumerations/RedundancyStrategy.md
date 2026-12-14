@@ -1,6 +1,6 @@
 # Enumeration: RedundancyStrategy
 
-Defined in: [bee-js/src/types/index.ts:215](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L215)
+Defined in: [bee-js/src/types/index.ts:215](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L215)
 
 Specify the retrieve strategy on redundant data.
 The possible values are NONE, DATA, PROX and RACE.
@@ -17,7 +17,7 @@ The default strategy is NONE, DATA, falling back to PROX, falling back to RACE
 
 > **DATA**: `1`
 
-Defined in: [bee-js/src/types/index.ts:217](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L217)
+Defined in: [bee-js/src/types/index.ts:217](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L217)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [bee-js/src/types/index.ts:217](https://github.com/ethersphere/bee-j
 
 > **NONE**: `0`
 
-Defined in: [bee-js/src/types/index.ts:216](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L216)
+Defined in: [bee-js/src/types/index.ts:216](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L216)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [bee-js/src/types/index.ts:216](https://github.com/ethersphere/bee-j
 
 > **PROX**: `2`
 
-Defined in: [bee-js/src/types/index.ts:218](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L218)
+Defined in: [bee-js/src/types/index.ts:218](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L218)
 
 ***
 
@@ -41,4 +41,4 @@ Defined in: [bee-js/src/types/index.ts:218](https://github.com/ethersphere/bee-j
 
 > **RACE**: `3`
 
-Defined in: [bee-js/src/types/index.ts:219](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L219)
+Defined in: [bee-js/src/types/index.ts:219](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L219)

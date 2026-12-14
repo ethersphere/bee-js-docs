@@ -1,6 +1,6 @@
 # Enumeration: BpsCloseCode
 
-Defined in: [bee-js/src/types/index.ts:424](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L424)
+Defined in: [bee-js/src/types/index.ts:424](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L424)
 
 ## Enumeration Members
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:424](https://github.com/ethersphere/bee-j
 
 > **AuthTimeout**: `4005`
 
-Defined in: [bee-js/src/types/index.ts:431](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L431)
+Defined in: [bee-js/src/types/index.ts:431](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L431)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:431](https://github.com/ethersphere/bee-j
 
 > **BrokerGone**: `4003`
 
-Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L429)
+Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L429)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:429](https://github.com/ethersphere/bee-j
 
 > **EndOfStream**: `4004`
 
-Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L430)
+Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L430)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/index.ts:430](https://github.com/ethersphere/bee-j
 
 > **FrameTooLarge**: `1009`
 
-Defined in: [bee-js/src/types/index.ts:426](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L426)
+Defined in: [bee-js/src/types/index.ts:426](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L426)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/types/index.ts:426](https://github.com/ethersphere/bee-j
 
 > **InvalidMessage**: `4002`
 
-Defined in: [bee-js/src/types/index.ts:428](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L428)
+Defined in: [bee-js/src/types/index.ts:428](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L428)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [bee-js/src/types/index.ts:428](https://github.com/ethersphere/bee-j
 
 > **InvalidSoc**: `4001`
 
-Defined in: [bee-js/src/types/index.ts:427](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L427)
+Defined in: [bee-js/src/types/index.ts:427](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L427)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [bee-js/src/types/index.ts:427](https://github.com/ethersphere/bee-j
 
 > **NodeShuttingDown**: `1001`
 
-Defined in: [bee-js/src/types/index.ts:425](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L425)
+Defined in: [bee-js/src/types/index.ts:425](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L425)

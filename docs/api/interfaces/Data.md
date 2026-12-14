@@ -1,6 +1,6 @@
 # Interface: Data
 
-Defined in: [bee-js/src/types/index.ts:353](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L353)
+Defined in: [bee-js/src/types/index.ts:353](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L353)
 
 Helper interface that adds utility functions
 to work more conveniently with bytes in normal
@@ -394,7 +394,7 @@ If thisArg is omitted, undefined is used as the this value.
 
 > **hex**(): `string`
 
-Defined in: [bee-js/src/types/index.ts:362](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L362)
+Defined in: [bee-js/src/types/index.ts:362](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L362)
 
 Converts the binary data into hex-string.
 
@@ -500,7 +500,7 @@ resulting String. If omitted, the array elements are separated with a comma.
 
 > **json**(): `Record`\<`string`, `unknown`\>
 
-Defined in: [bee-js/src/types/index.ts:367](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L367)
+Defined in: [bee-js/src/types/index.ts:367](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L367)
 
 Converts the binary data into string which is then parsed into JSON.
 
@@ -973,7 +973,7 @@ The index of the end of the array.
 
 > **text**(): `string`
 
-Defined in: [bee-js/src/types/index.ts:357](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L357)
+Defined in: [bee-js/src/types/index.ts:357](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L357)
 
 Converts the binary data using UTF-8 decoding into string.
 

@@ -1,6 +1,6 @@
 # Interface: PssMessageHandler
 
-Defined in: [bee-js/src/types/index.ts:390](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L390)
+Defined in: [bee-js/src/types/index.ts:390](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L390)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:390](https://github.com/ethersphere/bee-j
 
 > **onClose**: (`subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:393](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L393)
+Defined in: [bee-js/src/types/index.ts:393](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L393)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [bee-js/src/types/index.ts:393](https://github.com/ethersphere/bee-j
 
 > **onError**: (`error`, `subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:392](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L392)
+Defined in: [bee-js/src/types/index.ts:392](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L392)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [bee-js/src/types/index.ts:392](https://github.com/ethersphere/bee-j
 
 > **onMessage**: (`message`, `subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:391](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L391)
+Defined in: [bee-js/src/types/index.ts:391](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L391)
 
 #### Parameters
 

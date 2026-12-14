@@ -1,6 +1,6 @@
 # Interface: ReserveState
 
-Defined in: [bee-js/src/types/debug.ts:264](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L264)
+Defined in: [bee-js/src/types/debug.ts:264](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L264)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:264](https://github.com/ethersphere/bee-j
 
 > **commitment**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:267](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L267)
+Defined in: [bee-js/src/types/debug.ts:267](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L267)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:267](https://github.com/ethersphere/bee-j
 
 > **radius**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:265](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L265)
+Defined in: [bee-js/src/types/debug.ts:265](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L265)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:265](https://github.com/ethersphere/bee-j
 
 > **reserveCapacityDoubling**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:268](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L268)
+Defined in: [bee-js/src/types/debug.ts:268](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L268)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/debug.ts:268](https://github.com/ethersphere/bee-j
 
 > **storageRadius**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:266](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L266)
+Defined in: [bee-js/src/types/debug.ts:266](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L266)

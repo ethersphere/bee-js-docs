@@ -1,6 +1,6 @@
 # Enumeration: BeeModes
 
-Defined in: [bee-js/src/types/debug.ts:136](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L136)
+Defined in: [bee-js/src/types/debug.ts:136](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L136)
 
 ## Enumeration Members
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:136](https://github.com/ethersphere/bee-j
 
 > **DEV**: `"dev"`
 
-Defined in: [bee-js/src/types/debug.ts:140](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L140)
+Defined in: [bee-js/src/types/debug.ts:140](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L140)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:140](https://github.com/ethersphere/bee-j
 
 > **FULL**: `"full"`
 
-Defined in: [bee-js/src/types/debug.ts:137](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L137)
+Defined in: [bee-js/src/types/debug.ts:137](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L137)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:137](https://github.com/ethersphere/bee-j
 
 > **LIGHT**: `"light"`
 
-Defined in: [bee-js/src/types/debug.ts:138](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L138)
+Defined in: [bee-js/src/types/debug.ts:138](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L138)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/debug.ts:138](https://github.com/ethersphere/bee-j
 
 > **ULTRA\_LIGHT**: `"ultra-light"`
 
-Defined in: [bee-js/src/types/debug.ts:139](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L139)
+Defined in: [bee-js/src/types/debug.ts:139](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L139)

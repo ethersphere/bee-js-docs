@@ -2,7 +2,7 @@
 
 > **getStampDuration**(`amount`, `pricePerBlock`, `blockTime`): [`Duration`](../../classes/Duration.md)
 
-Defined in: [bee-js/src/utils/stamps.ts:35](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/stamps.ts#L35)
+Defined in: [bee-js/src/utils/stamps.ts:35](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/stamps.ts#L35)
 
 Utility function that calculates the TTL of a postage batch based on its amount, price per block and block time.
 

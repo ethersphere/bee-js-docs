@@ -1,6 +1,6 @@
 # Interface: BatchBucket
 
-Defined in: [bee-js/src/types/index.ts:672](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L672)
+Defined in: [bee-js/src/types/index.ts:672](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L672)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:672](https://github.com/ethersphere/bee-j
 
 > **bucketID**: `number`
 
-Defined in: [bee-js/src/types/index.ts:673](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L673)
+Defined in: [bee-js/src/types/index.ts:673](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L673)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [bee-js/src/types/index.ts:673](https://github.com/ethersphere/bee-j
 
 > **collisions**: `number`
 
-Defined in: [bee-js/src/types/index.ts:674](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L674)
+Defined in: [bee-js/src/types/index.ts:674](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L674)

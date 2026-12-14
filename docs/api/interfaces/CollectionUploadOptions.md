@@ -1,6 +1,6 @@
 # Interface: CollectionUploadOptions
 
-Defined in: [bee-js/src/types/index.ts:269](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L269)
+Defined in: [bee-js/src/types/index.ts:269](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L269)
 
 ## Extends
 
@@ -12,7 +12,7 @@ Defined in: [bee-js/src/types/index.ts:269](https://github.com/ethersphere/bee-j
 
 > `optional` **act**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:136](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L136)
+Defined in: [bee-js/src/types/index.ts:136](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L136)
 
 If set to true, an ACT will be created for the uploaded data.
 
@@ -26,7 +26,7 @@ If set to true, an ACT will be created for the uploaded data.
 
 > `optional` **actHistoryAddress**: `string` \| `Uint8Array`\<`ArrayBufferLike`\> \| [`Reference`](../classes/Reference.md)
 
-Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L138)
+Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L138)
 
 #### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [bee-js/src/types/index.ts:138](https://github.com/ethersphere/bee-j
 
 > `optional` **deferred**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:178](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L178)
+Defined in: [bee-js/src/types/index.ts:178](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L178)
 
 Determines if the uploaded data should be sent to the network immediately (eq. deferred=false) or in a deferred fashion (eq. deferred=true).
 
@@ -63,7 +63,7 @@ true
 
 > `optional` **encrypt**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L157)
+Defined in: [bee-js/src/types/index.ts:157](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L157)
 
 Will encrypt the uploaded data and return longer hash which also includes the decryption key.
 
@@ -83,7 +83,7 @@ Will encrypt the uploaded data and return longer hash which also includes the de
 
 > `optional` **errorDocument**: `string`
 
-Defined in: [bee-js/src/types/index.ts:284](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L284)
+Defined in: [bee-js/src/types/index.ts:284](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L284)
 
 Configure custom error document to be returned when a specified path can not be found in collection.
 
@@ -98,7 +98,7 @@ Configure custom error document to be returned when a specified path can not be 
 
 > `optional` **indexDocument**: `string`
 
-Defined in: [bee-js/src/types/index.ts:276](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L276)
+Defined in: [bee-js/src/types/index.ts:276](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L276)
 
 Default file to be returned when the root hash of collection is accessed.
 
@@ -113,7 +113,7 @@ Default file to be returned when the root hash of collection is accessed.
 
 > `optional` **pin**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L148)
+Defined in: [bee-js/src/types/index.ts:148](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L148)
 
 Will pin the data locally in the Bee node as well.
 
@@ -134,7 +134,7 @@ Locally pinned data is possible to reupload to network if it disappear.
 
 > `optional` **redundancyLevel**: [`RedundancyLevel`](../enumerations/RedundancyLevel.md)
 
-Defined in: [bee-js/src/types/index.ts:286](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L286)
+Defined in: [bee-js/src/types/index.ts:286](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L286)
 
 ***
 
@@ -142,7 +142,7 @@ Defined in: [bee-js/src/types/index.ts:286](https://github.com/ethersphere/bee-j
 
 > `optional` **tag**: `number`
 
-Defined in: [bee-js/src/types/index.ts:166](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L166)
+Defined in: [bee-js/src/types/index.ts:166](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L166)
 
 Tags keep track of syncing the data with network. This option allows attach existing Tag UUID to the uploaded data.
 

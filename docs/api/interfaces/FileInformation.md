@@ -1,6 +1,6 @@
 # Interface: FileInformation
 
-Defined in: [bee-js/src/types/index.ts:341](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L341)
+Defined in: [bee-js/src/types/index.ts:341](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L341)
 
 ## Extends
 
@@ -12,7 +12,7 @@ Defined in: [bee-js/src/types/index.ts:341](https://github.com/ethersphere/bee-j
 
 > **contentLength**: `number`
 
-Defined in: [bee-js/src/types/index.ts:338](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L338)
+Defined in: [bee-js/src/types/index.ts:338](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L338)
 
 #### Inherited from
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/index.ts:338](https://github.com/ethersphere/bee-j
 
 > `optional` **contentType**: `string`
 
-Defined in: [bee-js/src/types/index.ts:343](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L343)
+Defined in: [bee-js/src/types/index.ts:343](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L343)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [bee-js/src/types/index.ts:343](https://github.com/ethersphere/bee-j
 
 > `optional` **name**: `string`
 
-Defined in: [bee-js/src/types/index.ts:342](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L342)
+Defined in: [bee-js/src/types/index.ts:342](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L342)

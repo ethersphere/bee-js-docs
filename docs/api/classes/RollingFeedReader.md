@@ -1,6 +1,6 @@
 # Class: RollingFeedReader
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L211)
+Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/rolling-feed.ts#L211)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:211](https://github.com/ethersph
 
 > **new RollingFeedReader**(`context`, `baseTopic`, `owner`, `periodLength`): `RollingFeedReader`
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L212)
+Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/rolling-feed.ts#L212)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [bee-js/src/modules/rolling-feed.ts:212](https://github.com/ethersph
 
 > **downloadPayload**(`options?`): `Promise`\<[`FeedPayloadResult`](../interfaces/FeedPayloadResult.md)\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:223](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L223)
+Defined in: [bee-js/src/modules/rolling-feed.ts:223](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/rolling-feed.ts#L223)
 
 Reads the current period's feed; falls back to the previous period once if empty,
 to tolerate clock skew between writer and reader.
@@ -59,7 +59,7 @@ to tolerate clock skew between writer and reader.
 
 > **downloadReference**(): `Promise`\<[`FeedReferenceResult`](../interfaces/FeedReferenceResult.md)\>
 
-Defined in: [bee-js/src/modules/rolling-feed.ts:241](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/rolling-feed.ts#L241)
+Defined in: [bee-js/src/modules/rolling-feed.ts:241](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/rolling-feed.ts#L241)
 
 Same as `downloadPayload`, but for a reference to data uploaded elsewhere.
 

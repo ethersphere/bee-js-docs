@@ -5,7 +5,7 @@ description: 'value: T | null | undefined'
 
 # Class: Optional\<T\>
 
-Defined in: [bee-js/src/utils/optional.ts:3](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L3)
+Defined in: [bee-js/src/utils/optional.ts:3](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L3)
 
 ## Type Parameters
 
@@ -19,7 +19,7 @@ Defined in: [bee-js/src/utils/optional.ts:3](https://github.com/ethersphere/bee-
 
 > **value**: `T` \| `null` \| `undefined`
 
-Defined in: [bee-js/src/utils/optional.ts:4](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L4)
+Defined in: [bee-js/src/utils/optional.ts:4](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L4)
 
 ## Methods
 
@@ -27,7 +27,7 @@ Defined in: [bee-js/src/utils/optional.ts:4](https://github.com/ethersphere/bee-
 
 > **getOrFallback**(`fn`): `T`
 
-Defined in: [bee-js/src/utils/optional.ts:58](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L58)
+Defined in: [bee-js/src/utils/optional.ts:58](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L58)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Defined in: [bee-js/src/utils/optional.ts:58](https://github.com/ethersphere/bee
 
 > **getOrFallbackAsync**(`fn`): `Promise`\<`T`\>
 
-Defined in: [bee-js/src/utils/optional.ts:62](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L62)
+Defined in: [bee-js/src/utils/optional.ts:62](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L62)
 
 #### Parameters
 
@@ -63,7 +63,7 @@ Defined in: [bee-js/src/utils/optional.ts:62](https://github.com/ethersphere/bee
 
 > **getOrThrow**(): `T`
 
-Defined in: [bee-js/src/utils/optional.ts:66](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L66)
+Defined in: [bee-js/src/utils/optional.ts:66](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L66)
 
 #### Returns
 
@@ -75,7 +75,7 @@ Defined in: [bee-js/src/utils/optional.ts:66](https://github.com/ethersphere/bee
 
 > **ifAbsent**(`fn`): `this`
 
-Defined in: [bee-js/src/utils/optional.ts:42](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L42)
+Defined in: [bee-js/src/utils/optional.ts:42](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L42)
 
 #### Parameters
 
@@ -93,7 +93,7 @@ Defined in: [bee-js/src/utils/optional.ts:42](https://github.com/ethersphere/bee
 
 > **ifAbsentAsync**(`fn`): `Promise`\<`Optional`\<`T`\>\>
 
-Defined in: [bee-js/src/utils/optional.ts:50](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L50)
+Defined in: [bee-js/src/utils/optional.ts:50](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L50)
 
 #### Parameters
 
@@ -111,7 +111,7 @@ Defined in: [bee-js/src/utils/optional.ts:50](https://github.com/ethersphere/bee
 
 > **ifPresent**(`fn`): `this`
 
-Defined in: [bee-js/src/utils/optional.ts:26](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L26)
+Defined in: [bee-js/src/utils/optional.ts:26](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L26)
 
 #### Parameters
 
@@ -129,7 +129,7 @@ Defined in: [bee-js/src/utils/optional.ts:26](https://github.com/ethersphere/bee
 
 > **ifPresentAsync**(`fn`): `Promise`\<`Optional`\<`T`\>\>
 
-Defined in: [bee-js/src/utils/optional.ts:34](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L34)
+Defined in: [bee-js/src/utils/optional.ts:34](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L34)
 
 #### Parameters
 
@@ -147,7 +147,7 @@ Defined in: [bee-js/src/utils/optional.ts:34](https://github.com/ethersphere/bee
 
 > **map**\<`K`\>(`fn`): `Optional`\<`K`\>
 
-Defined in: [bee-js/src/utils/optional.ts:18](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L18)
+Defined in: [bee-js/src/utils/optional.ts:18](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L18)
 
 #### Type Parameters
 
@@ -171,7 +171,7 @@ Defined in: [bee-js/src/utils/optional.ts:18](https://github.com/ethersphere/bee
 
 > **mapAsync**\<`K`\>(`fn`): `Promise`\<`Optional`\<`K`\>\>
 
-Defined in: [bee-js/src/utils/optional.ts:22](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L22)
+Defined in: [bee-js/src/utils/optional.ts:22](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L22)
 
 #### Type Parameters
 
@@ -195,7 +195,7 @@ Defined in: [bee-js/src/utils/optional.ts:22](https://github.com/ethersphere/bee
 
 > `static` **empty**\<`U`\>(): `Optional`\<`U`\>
 
-Defined in: [bee-js/src/utils/optional.ts:10](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L10)
+Defined in: [bee-js/src/utils/optional.ts:10](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L10)
 
 #### Type Parameters
 
@@ -213,7 +213,7 @@ Defined in: [bee-js/src/utils/optional.ts:10](https://github.com/ethersphere/bee
 
 > `static` **of**\<`U`\>(`value`): `Optional`\<`U`\>
 
-Defined in: [bee-js/src/utils/optional.ts:6](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/optional.ts#L6)
+Defined in: [bee-js/src/utils/optional.ts:6](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/optional.ts#L6)
 
 #### Type Parameters
 

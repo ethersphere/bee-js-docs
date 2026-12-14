@@ -1,6 +1,6 @@
 # Interface: ChunkStreamCloseEvent
 
-Defined in: bee-js/src/chunk/stream.ts:75
+Defined in: [bee-js/src/chunk/stream.ts:74](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L74)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: bee-js/src/chunk/stream.ts:75
 
 > **code**: `number`
 
-Defined in: bee-js/src/chunk/stream.ts:76
+Defined in: [bee-js/src/chunk/stream.ts:75](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L75)
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: bee-js/src/chunk/stream.ts:76
 
 > **reason**: `string`
 
-Defined in: bee-js/src/chunk/stream.ts:77
+Defined in: [bee-js/src/chunk/stream.ts:76](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L76)

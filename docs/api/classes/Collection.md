@@ -1,6 +1,6 @@
 # Class: Collection
 
-Defined in: [bee-js/src/modules/collection.ts:22](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L22)
+Defined in: [bee-js/src/modules/collection.ts:21](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L21)
 
 Collection (multi-file) operations backed by the `/bzz` endpoint.
 
@@ -12,7 +12,7 @@ Accessed as `bee.collection`.
 
 > **new Collection**(`context`): `Collection`
 
-Defined in: [bee-js/src/modules/collection.ts:23](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L23)
+Defined in: [bee-js/src/modules/collection.ts:22](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L22)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/collection.ts:23](https://github.com/ethersphere
 
 > **hashDirectory**(`dir`): `Promise`\<[`Reference`](../classes/Reference.md)\>
 
-Defined in: [bee-js/src/modules/collection.ts:266](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L266)
+Defined in: [bee-js/src/modules/collection.ts:265](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L265)
 
 Hashes a directory locally and returns the root hash (Swarm reference).
 
@@ -54,7 +54,7 @@ The actual Swarm reference may be different as there is no canonical hashing of 
 
 > **stream**(`postageBatchId`, `files`, `onUploadProgress`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:167](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L167)
+Defined in: [bee-js/src/modules/collection.ts:166](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L166)
 
 Uploads a collection of files by streaming them to the Bee node, which supports arbitrary
 sizes, but may be slower due to uploading chunks one by one.
@@ -93,7 +93,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **stream**(`postageBatchId`, `files`, `onUploadProgress?`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:174](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L174)
+Defined in: [bee-js/src/modules/collection.ts:173](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L173)
 
 Uploads a collection of files by streaming them to the Bee node, which supports arbitrary
 sizes, but may be slower due to uploading chunks one by one.
@@ -132,7 +132,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **stream**(`postageBatchId`, `files`, `onUploadProgress?`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:181](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L181)
+Defined in: [bee-js/src/modules/collection.ts:180](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L180)
 
 Uploads a collection of files by streaming them to the Bee node, which supports arbitrary
 sizes, but may be slower due to uploading chunks one by one.
@@ -175,7 +175,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **streamFromDirectory**(`postageBatchId`, `dir`, `onUploadProgress`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:219](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L219)
+Defined in: [bee-js/src/modules/collection.ts:218](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L218)
 
 Uploads a directory by streaming its contents directly to the Bee node, which supports
 arbitrary directory sizes, but may be slower due to uploading chunks one by one.
@@ -214,7 +214,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **streamFromDirectory**(`postageBatchId`, `dir`, `onUploadProgress?`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:226](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L226)
+Defined in: [bee-js/src/modules/collection.ts:225](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L225)
 
 Uploads a directory by streaming its contents directly to the Bee node, which supports
 arbitrary directory sizes, but may be slower due to uploading chunks one by one.
@@ -253,7 +253,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **streamFromDirectory**(`postageBatchId`, `dir`, `onUploadProgress?`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:233](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L233)
+Defined in: [bee-js/src/modules/collection.ts:232](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L232)
 
 Uploads a directory by streaming its contents directly to the Bee node, which supports
 arbitrary directory sizes, but may be slower due to uploading chunks one by one.
@@ -296,7 +296,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `collection`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:33](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L33)
+Defined in: [bee-js/src/modules/collection.ts:32](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L32)
 
 Uploads a collection that you assemble yourself.
 
@@ -330,7 +330,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `collection`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:39](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L39)
+Defined in: [bee-js/src/modules/collection.ts:38](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L38)
 
 Uploads a collection that you assemble yourself.
 
@@ -364,7 +364,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **upload**(`postageBatchId`, `collection`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:45](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L45)
+Defined in: [bee-js/src/modules/collection.ts:44](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L44)
 
 Uploads a collection that you assemble yourself.
 
@@ -402,7 +402,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromDirectory**(`postageBatchId`, `dir`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:120](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L120)
+Defined in: [bee-js/src/modules/collection.ts:119](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L119)
 
 Uploads a collection of files from a directory on the filesystem.
 
@@ -442,7 +442,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromDirectory**(`postageBatchId`, `dir`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:126](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L126)
+Defined in: [bee-js/src/modules/collection.ts:125](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L125)
 
 Uploads a collection of files from a directory on the filesystem.
 
@@ -482,7 +482,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromDirectory**(`postageBatchId`, `dir`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:132](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L132)
+Defined in: [bee-js/src/modules/collection.ts:131](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L131)
 
 Uploads a collection of files from a directory on the filesystem.
 
@@ -526,7 +526,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromFileList**(`postageBatchId`, `fileList`, `options`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:75](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L75)
+Defined in: [bee-js/src/modules/collection.ts:74](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L74)
 
 Uploads a collection of files using the browser `FileList` API.
 
@@ -564,7 +564,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromFileList**(`postageBatchId`, `fileList`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:81](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L81)
+Defined in: [bee-js/src/modules/collection.ts:80](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L80)
 
 Uploads a collection of files using the browser `FileList` API.
 
@@ -602,7 +602,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **uploadFromFileList**(`postageBatchId`, `fileList`, `options?`, `requestOptions?`): `Promise`\<[`UploadResult`](../interfaces/UploadResult.md)\<[`ActReference`](../classes/ActReference.md) \| [`Reference`](../classes/Reference.md)\>\>
 
-Defined in: [bee-js/src/modules/collection.ts:87](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/collection.ts#L87)
+Defined in: [bee-js/src/modules/collection.ts:86](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/collection.ts#L86)
 
 Uploads a collection of files using the browser `FileList` API.
 

@@ -1,6 +1,6 @@
 # Interface: ChunkSplitterOptions
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:15](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L15)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:15](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L15)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:15](https://github.com/ethersp
 
 > `optional` **encrypted**: `boolean`
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:16](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L16)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:16](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L16)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:16](https://github.com/ethersp
 
 > `optional` **onChunk**: (`chunk`) => `Promise`\<`void`\>
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:18](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L18)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:18](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L18)
 
 #### Parameters
 
@@ -34,4 +34,4 @@ Defined in: [core-sdk/src/chunk/chunk-splitter.ts:18](https://github.com/ethersp
 
 > `optional` **redundancyLevel**: `number`
 
-Defined in: [core-sdk/src/chunk/chunk-splitter.ts:17](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/chunk/chunk-splitter.ts#L17)
+Defined in: [core-sdk/src/chunk/chunk-splitter.ts:17](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/chunk/chunk-splitter.ts#L17)

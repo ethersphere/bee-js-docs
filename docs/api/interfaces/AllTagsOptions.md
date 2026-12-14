@@ -1,6 +1,6 @@
 # Interface: AllTagsOptions
 
-Defined in: [bee-js/src/types/index.ts:317](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L317)
+Defined in: [bee-js/src/types/index.ts:317](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L317)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/index.ts:317](https://github.com/ethersphere/bee-j
 
 > `optional` **after**: `number`
 
-Defined in: [bee-js/src/types/index.ts:320](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L320)
+Defined in: [bee-js/src/types/index.ts:320](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L320)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/index.ts:320](https://github.com/ethersphere/bee-j
 
 > `optional` **limit**: `number`
 
-Defined in: [bee-js/src/types/index.ts:318](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L318)
+Defined in: [bee-js/src/types/index.ts:318](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L318)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [bee-js/src/types/index.ts:318](https://github.com/ethersphere/bee-j
 
 > `optional` **offset**: `number`
 
-Defined in: [bee-js/src/types/index.ts:319](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L319)
+Defined in: [bee-js/src/types/index.ts:319](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L319)

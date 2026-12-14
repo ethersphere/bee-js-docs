@@ -1,6 +1,6 @@
 # Class: Duration
 
-Defined in: [bee-js/src/utils/duration.ts:4](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L4)
+Defined in: [bee-js/src/utils/duration.ts:4](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L4)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/utils/duration.ts:4](https://github.com/ethersphere/bee-
 
 > `static` **ZERO**: `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:6](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L6)
+Defined in: [bee-js/src/utils/duration.ts:6](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L6)
 
 ## Methods
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/utils/duration.ts:6](https://github.com/ethersphere/bee-
 
 > **isZero**(): `boolean`
 
-Defined in: [bee-js/src/utils/duration.ts:99](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L99)
+Defined in: [bee-js/src/utils/duration.ts:99](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L99)
 
 #### Returns
 
@@ -28,7 +28,7 @@ Defined in: [bee-js/src/utils/duration.ts:99](https://github.com/ethersphere/bee
 
 > **represent**(): `string`
 
-Defined in: [bee-js/src/utils/duration.ts:95](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L95)
+Defined in: [bee-js/src/utils/duration.ts:95](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L95)
 
 #### Returns
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/utils/duration.ts:95](https://github.com/ethersphere/bee
 
 > **toDays**(): `number`
 
-Defined in: [bee-js/src/utils/duration.ts:79](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L79)
+Defined in: [bee-js/src/utils/duration.ts:79](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L79)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [bee-js/src/utils/duration.ts:79](https://github.com/ethersphere/bee
 
 > **toEndDate**(`startDate?`): `Date`
 
-Defined in: [bee-js/src/utils/duration.ts:91](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L91)
+Defined in: [bee-js/src/utils/duration.ts:91](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L91)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [bee-js/src/utils/duration.ts:91](https://github.com/ethersphere/bee
 
 > **toHours**(): `number`
 
-Defined in: [bee-js/src/utils/duration.ts:75](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L75)
+Defined in: [bee-js/src/utils/duration.ts:75](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L75)
 
 #### Returns
 
@@ -82,7 +82,7 @@ Defined in: [bee-js/src/utils/duration.ts:75](https://github.com/ethersphere/bee
 
 > **toSeconds**(): `number`
 
-Defined in: [bee-js/src/utils/duration.ts:71](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L71)
+Defined in: [bee-js/src/utils/duration.ts:71](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L71)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [bee-js/src/utils/duration.ts:71](https://github.com/ethersphere/bee
 
 > **toWeeks**(): `number`
 
-Defined in: [bee-js/src/utils/duration.ts:83](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L83)
+Defined in: [bee-js/src/utils/duration.ts:83](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L83)
 
 #### Returns
 
@@ -106,7 +106,7 @@ Defined in: [bee-js/src/utils/duration.ts:83](https://github.com/ethersphere/bee
 
 > **toYears**(): `number`
 
-Defined in: [bee-js/src/utils/duration.ts:87](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L87)
+Defined in: [bee-js/src/utils/duration.ts:87](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L87)
 
 #### Returns
 
@@ -118,7 +118,7 @@ Defined in: [bee-js/src/utils/duration.ts:87](https://github.com/ethersphere/bee
 
 > `static` **fromDays**(`days`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:28](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L28)
+Defined in: [bee-js/src/utils/duration.ts:28](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L28)
 
 #### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [bee-js/src/utils/duration.ts:28](https://github.com/ethersphere/bee
 
 > `static` **fromEndDate**(`endDate`, `startDate?`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:40](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L40)
+Defined in: [bee-js/src/utils/duration.ts:40](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L40)
 
 #### Parameters
 
@@ -158,7 +158,7 @@ Defined in: [bee-js/src/utils/duration.ts:40](https://github.com/ethersphere/bee
 
 > `static` **fromHours**(`hours`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:24](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L24)
+Defined in: [bee-js/src/utils/duration.ts:24](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L24)
 
 #### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [bee-js/src/utils/duration.ts:24](https://github.com/ethersphere/bee
 
 > `static` **fromMilliseconds**(`milliseconds`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:16](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L16)
+Defined in: [bee-js/src/utils/duration.ts:16](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L16)
 
 #### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [bee-js/src/utils/duration.ts:16](https://github.com/ethersphere/bee
 
 > `static` **fromSeconds**(`seconds`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:20](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L20)
+Defined in: [bee-js/src/utils/duration.ts:20](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L20)
 
 #### Parameters
 
@@ -212,7 +212,7 @@ Defined in: [bee-js/src/utils/duration.ts:20](https://github.com/ethersphere/bee
 
 > `static` **fromWeeks**(`weeks`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:32](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L32)
+Defined in: [bee-js/src/utils/duration.ts:32](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L32)
 
 #### Parameters
 
@@ -230,7 +230,7 @@ Defined in: [bee-js/src/utils/duration.ts:32](https://github.com/ethersphere/bee
 
 > `static` **fromYears**(`years`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:36](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L36)
+Defined in: [bee-js/src/utils/duration.ts:36](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L36)
 
 #### Parameters
 
@@ -248,7 +248,7 @@ Defined in: [bee-js/src/utils/duration.ts:36](https://github.com/ethersphere/bee
 
 > `static` **parseFromString**(`duration`): `Duration`
 
-Defined in: [bee-js/src/utils/duration.ts:67](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/duration.ts#L67)
+Defined in: [bee-js/src/utils/duration.ts:67](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/duration.ts#L67)
 
 Parses a duration string and returns a `Duration` instance.
 

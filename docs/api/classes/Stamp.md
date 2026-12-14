@@ -1,6 +1,6 @@
 # Class: Stamp
 
-Defined in: [bee-js/src/modules/stamp.ts:29](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L29)
+Defined in: [bee-js/src/modules/stamp.ts:29](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L29)
 
 Low-level postage batch (stamp) operations.
 
@@ -12,7 +12,7 @@ Accessed as `bee.stamp`. For the ergonomic wrapper see `bee.storage`.
 
 > **new Stamp**(`context`): `Stamp`
 
-Defined in: [bee-js/src/modules/stamp.ts:30](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L30)
+Defined in: [bee-js/src/modules/stamp.ts:30](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L30)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [bee-js/src/modules/stamp.ts:30](https://github.com/ethersphere/bee-
 
 > **calculateTopUpForBZZ**(`depth`, `bzz`, `requestOptions?`): `Promise`\<\{ `amount`: `bigint`; `duration`: [`Duration`](../classes/Duration.md); \}\>
 
-Defined in: [bee-js/src/modules/stamp.ts:109](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L109)
+Defined in: [bee-js/src/modules/stamp.ts:109](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L109)
 
 Calculates the `amount` and expected duration extension for topping up a postage batch with a given BZZ value.
 
@@ -64,7 +64,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **create**(`amount`, `depth`, `options?`, `requestOptions?`): `Promise`\<[`BatchId`](../classes/BatchId.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:42](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L42)
+Defined in: [bee-js/src/modules/stamp.ts:42](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L42)
 
 Creates a new postage batch, spending BZZ tokens from the node wallet.
 
@@ -106,7 +106,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **dilute**(`postageBatchId`, `depth`, `requestOptions?`): `Promise`\<[`BatchId`](../classes/BatchId.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:147](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L147)
+Defined in: [bee-js/src/modules/stamp.ts:147](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L147)
 
 Dilutes a postage batch to extend its capacity by increasing its depth.
 
@@ -140,7 +140,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **get**(`postageBatchId`, `requestOptions?`, `encryption?`, `erasureCodeLevel?`): `Promise`\<[`PostageBatch`](../interfaces/PostageBatch.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:166](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L166)
+Defined in: [bee-js/src/modules/stamp.ts:166](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L166)
 
 Returns details for a specific postage batch.
 
@@ -180,7 +180,7 @@ Assume that uploads with this postage batch are erasure coded, which skews the c
 
 > **getAll**(`requestOptions?`): `Promise`\<[`PostageBatch`](../interfaces/PostageBatch.md)[]\>
 
-Defined in: [bee-js/src/modules/stamp.ts:217](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L217)
+Defined in: [bee-js/src/modules/stamp.ts:217](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L217)
 
 Returns all postage batches that belong to the node.
 
@@ -202,7 +202,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getAllGlobal**(`requestOptions?`): `Promise`\<[`GlobalPostageBatch`](../interfaces/GlobalPostageBatch.md)[]\>
 
-Defined in: [bee-js/src/modules/stamp.ts:226](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L226)
+Defined in: [bee-js/src/modules/stamp.ts:226](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L226)
 
 Returns all globally available postage batches.
 
@@ -224,7 +224,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getBuckets**(`postageBatchId`, `requestOptions?`): `Promise`\<[`PostageBatchBuckets`](../interfaces/PostageBatchBuckets.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:203](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L203)
+Defined in: [bee-js/src/modules/stamp.ts:203](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L203)
 
 Returns detailed information related to buckets for a specific postage batch.
 
@@ -252,7 +252,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **getGlobal**(`postageBatchId`, `requestOptions?`): `Promise`\<[`GlobalPostageBatch`](../interfaces/GlobalPostageBatch.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:188](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L188)
+Defined in: [bee-js/src/modules/stamp.ts:188](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L188)
 
 Returns details for a specific globally available postage batch.
 
@@ -280,7 +280,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **topUp**(`postageBatchId`, `amount`, `requestOptions?`): `Promise`\<[`BatchId`](../classes/BatchId.md)\>
 
-Defined in: [bee-js/src/modules/stamp.ts:129](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L129)
+Defined in: [bee-js/src/modules/stamp.ts:129](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L129)
 
 Increases the duration of a postage batch by increasing its amount.
 
@@ -314,7 +314,7 @@ Options for making requests, such as timeouts, custom HTTP agents, headers, etc.
 
 > **updateLabel**(`postageBatchId`, `label`, `requestOptions?`): `Promise`\<`void`\>
 
-Defined in: [bee-js/src/modules/stamp.ts:92](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/modules/stamp.ts#L92)
+Defined in: [bee-js/src/modules/stamp.ts:92](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/modules/stamp.ts#L92)
 
 Updates the label of a certain postage batch.
 

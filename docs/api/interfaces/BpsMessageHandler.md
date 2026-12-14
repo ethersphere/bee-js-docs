@@ -4,7 +4,7 @@ title: 'Interface: BpsMessageHandler<S>'
 
 # Interface: BpsMessageHandler\<S\>
 
-Defined in: [bee-js/src/types/index.ts:465](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L465)
+Defined in: [bee-js/src/types/index.ts:465](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L465)
 
 ## Type Parameters
 
@@ -18,7 +18,7 @@ Defined in: [bee-js/src/types/index.ts:465](https://github.com/ethersphere/bee-j
 
 > **onClose**: (`subscription`, `event`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:469](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L469)
+Defined in: [bee-js/src/types/index.ts:469](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L469)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [bee-js/src/types/index.ts:469](https://github.com/ethersphere/bee-j
 
 > **onError**: (`error`, `subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:468](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L468)
+Defined in: [bee-js/src/types/index.ts:468](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L468)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Defined in: [bee-js/src/types/index.ts:468](https://github.com/ethersphere/bee-j
 
 > **onMessage**: (`message`, `subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:466](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L466)
+Defined in: [bee-js/src/types/index.ts:466](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L466)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [bee-js/src/types/index.ts:466](https://github.com/ethersphere/bee-j
 
 > `optional` **onRoster**: (`roster`, `subscription`) => `void`
 
-Defined in: [bee-js/src/types/index.ts:467](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L467)
+Defined in: [bee-js/src/types/index.ts:467](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L467)
 
 #### Parameters
 

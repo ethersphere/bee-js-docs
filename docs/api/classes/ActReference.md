@@ -1,6 +1,6 @@
 # Class: ActReference
 
-Defined in: [core-sdk/src/act/act-reference.ts:13](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L13)
+Defined in: [core-sdk/src/act/act-reference.ts:13](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L13)
 
 A reference published under an ACT: legacy (32 or 64 bytes) or version 1 (`Enc(ref) ‖ nonce ‖ version byte`, 81 bytes).
 
@@ -14,7 +14,7 @@ A reference published under an ACT: legacy (32 or 64 bytes) or version 1 (`Enc(r
 
 > **new ActReference**(`bytes`): `ActReference`
 
-Defined in: [core-sdk/src/act/act-reference.ts:20](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L20)
+Defined in: [core-sdk/src/act/act-reference.ts:20](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L20)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:20](https://github.com/etherspher
 
 > `readonly` **body**: `Uint8Array`
 
-Defined in: [core-sdk/src/act/act-reference.ts:17](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L17)
+Defined in: [core-sdk/src/act/act-reference.ts:17](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L17)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:17](https://github.com/etherspher
 
 > `readonly` **length**: `number`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:24](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L24)
+Defined in: [core-sdk/src/bytes/bytes.ts:24](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L24)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [core-sdk/src/bytes/bytes.ts:24](https://github.com/ethersphere/core
 
 > `readonly` **nonce**: `Uint8Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [core-sdk/src/act/act-reference.ts:18](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L18)
+Defined in: [core-sdk/src/act/act-reference.ts:18](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L18)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:18](https://github.com/etherspher
 
 > `readonly` **version**: `number`
 
-Defined in: [core-sdk/src/act/act-reference.ts:16](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L16)
+Defined in: [core-sdk/src/act/act-reference.ts:16](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L16)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:16](https://github.com/etherspher
 
 > `readonly` `static` **LENGTH**: `number`
 
-Defined in: [core-sdk/src/act/act-reference.ts:14](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L14)
+Defined in: [core-sdk/src/act/act-reference.ts:14](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L14)
 
 ## Methods
 
@@ -80,7 +80,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:14](https://github.com/etherspher
 
 > **equals**(`other`): `boolean`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:180](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L180)
+Defined in: [core-sdk/src/bytes/bytes.ts:180](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L180)
 
 Byte-wise equality against another Bytes instance, raw bytes, or hex string.
 
@@ -104,7 +104,7 @@ Byte-wise equality against another Bytes instance, raw bytes, or hex string.
 
 > **isLegacy**(): `boolean`
 
-Defined in: [core-sdk/src/act/act-reference.ts:68](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L68)
+Defined in: [core-sdk/src/act/act-reference.ts:68](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L68)
 
 #### Returns
 
@@ -116,7 +116,7 @@ Defined in: [core-sdk/src/act/act-reference.ts:68](https://github.com/etherspher
 
 > **offset**(`index`): `Uint8Array`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:117](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L117)
+Defined in: [core-sdk/src/bytes/bytes.ts:117](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L117)
 
 Returns a copy of the bytes from `index` to the end.
 
@@ -140,7 +140,7 @@ Returns a copy of the bytes from `index` to the end.
 
 > **parsePayloadAsJson**(): `unknown`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:166](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L166)
+Defined in: [core-sdk/src/bytes/bytes.ts:166](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L166)
 
 Parses the bytes as UTF-8 JSON.
 
@@ -158,7 +158,7 @@ Parses the bytes as UTF-8 JSON.
 
 > **represent**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:187](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L187)
+Defined in: [core-sdk/src/bytes/bytes.ts:187](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L187)
 
 Human-readable representation, used by debuggers/loggers. Same as [toHex](Bytes.md#tohex).
 
@@ -176,7 +176,7 @@ Human-readable representation, used by debuggers/loggers. Same as [toHex](Bytes.
 
 > **toBase32**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:145](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L145)
+Defined in: [core-sdk/src/bytes/bytes.ts:145](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L145)
 
 Encodes as a padded base32 string.
 
@@ -194,7 +194,7 @@ Encodes as a padded base32 string.
 
 > **toBase64**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:138](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L138)
+Defined in: [core-sdk/src/bytes/bytes.ts:138](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L138)
 
 Encodes as a padded base64 string.
 
@@ -212,7 +212,7 @@ Encodes as a padded base64 string.
 
 > **toHex**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:131](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L131)
+Defined in: [core-sdk/src/bytes/bytes.ts:131](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L131)
 
 Encodes as a lowercase hex string, with no `0x` prefix.
 
@@ -230,7 +230,7 @@ Encodes as a lowercase hex string, with no `0x` prefix.
 
 > **toJSON**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:173](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L173)
+Defined in: [core-sdk/src/bytes/bytes.ts:173](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L173)
 
 Serialized as its hex string by `JSON.stringify`.
 
@@ -248,7 +248,7 @@ Serialized as its hex string by `JSON.stringify`.
 
 > **toString**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:152](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L152)
+Defined in: [core-sdk/src/bytes/bytes.ts:152](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L152)
 
 Same as [toHex](Bytes.md#tohex).
 
@@ -266,7 +266,7 @@ Same as [toHex](Bytes.md#tohex).
 
 > **toUint8Array**(): `Uint8Array`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:124](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L124)
+Defined in: [core-sdk/src/bytes/bytes.ts:124](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L124)
 
 Returns a copy of the underlying bytes.
 
@@ -284,7 +284,7 @@ Returns a copy of the underlying bytes.
 
 > **toUtf8**(): `string`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:159](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L159)
+Defined in: [core-sdk/src/bytes/bytes.ts:159](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L159)
 
 Decodes the bytes as UTF-8 text.
 
@@ -302,7 +302,7 @@ Decodes the bytes as UTF-8 text.
 
 > `static` **concat**(...`arrays`): `Uint8Array`
 
-Defined in: [core-sdk/src/bytes/bytes.ts:82](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L82)
+Defined in: [core-sdk/src/bytes/bytes.ts:82](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L82)
 
 Concatenates any number of byte arrays (or Bytes instances) into one new array.
 
@@ -326,7 +326,7 @@ Concatenates any number of byte arrays (or Bytes instances) into one new array.
 
 > `static` **fromSlice**(`bytes`, `start`, `length?`): [`Bytes`](Bytes.md)
 
-Defined in: [core-sdk/src/bytes/bytes.ts:107](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L107)
+Defined in: [core-sdk/src/bytes/bytes.ts:107](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L107)
 
 Wraps a slice of `bytes` starting at `start`, running to the end unless
 `length` is given.
@@ -359,7 +359,7 @@ Wraps a slice of `bytes` starting at `start`, running to the end unless
 
 > `static` **fromUtf8**(`utf8`): [`Bytes`](Bytes.md)
 
-Defined in: [core-sdk/src/bytes/bytes.ts:99](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L99)
+Defined in: [core-sdk/src/bytes/bytes.ts:99](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L99)
 
 Wraps the UTF-8 encoding of a string.
 
@@ -383,7 +383,7 @@ Wraps the UTF-8 encoding of a string.
 
 > `static` **keccak256**(`bytes`): [`Bytes`](Bytes.md)
 
-Defined in: [core-sdk/src/bytes/bytes.ts:75](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/bytes/bytes.ts#L75)
+Defined in: [core-sdk/src/bytes/bytes.ts:75](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/bytes/bytes.ts#L75)
 
 Hashes `bytes` with keccak256 and wraps the 32-byte digest.
 
@@ -407,7 +407,7 @@ Hashes `bytes` with keccak256 and wraps the 32-byte digest.
 
 > `static` **seal**(`encryptedReference`, `nonce`): `ActReference`
 
-Defined in: [core-sdk/src/act/act-reference.ts:54](https://github.com/ethersphere/core-sdk/blob/core-sdk-v2.1.0/src/act/act-reference.ts#L54)
+Defined in: [core-sdk/src/act/act-reference.ts:54](https://github.com/ethersphere/core-sdk/blob/a696e9b0fab3541845bfbc50c10a94777dab6209/src/act/act-reference.ts#L54)
 
 #### Parameters
 

@@ -1,6 +1,6 @@
 # Class: ChunkStreamError
 
-Defined in: bee-js/src/chunk/stream.ts:83
+Defined in: [bee-js/src/chunk/stream.ts:82](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L82)
 
 A `get` or `put` answered with a status other than [ChunkStreamStatus.OK](../enumerations/ChunkStreamStatus.md#ok).
 
@@ -14,7 +14,7 @@ A `get` or `put` answered with a status other than [ChunkStreamStatus.OK](../enu
 
 > **new ChunkStreamError**(`request`, `address`, `status`, `reason`): `ChunkStreamError`
 
-Defined in: bee-js/src/chunk/stream.ts:84
+Defined in: [bee-js/src/chunk/stream.ts:83](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L83)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: bee-js/src/chunk/stream.ts:84
 
 > `readonly` **address**: [`Reference`](Reference.md)
 
-Defined in: bee-js/src/chunk/stream.ts:86
+Defined in: [bee-js/src/chunk/stream.ts:85](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L85)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: typescript/lib/lib.es5.d.ts:1076
 
 > `readonly` **reason**: `string`
 
-Defined in: bee-js/src/chunk/stream.ts:88
+Defined in: [bee-js/src/chunk/stream.ts:87](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L87)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: bee-js/src/chunk/stream.ts:88
 
 > `readonly` **request**: `"get"` \| `"put"`
 
-Defined in: bee-js/src/chunk/stream.ts:85
+Defined in: [bee-js/src/chunk/stream.ts:84](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L84)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: typescript/lib/lib.es5.d.ts:1078
 
 > `readonly` **status**: [`ChunkStreamStatus`](../enumerations/ChunkStreamStatus.md)
 
-Defined in: bee-js/src/chunk/stream.ts:87
+Defined in: [bee-js/src/chunk/stream.ts:86](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream.ts#L86)
 
 ***
 

@@ -7,7 +7,7 @@ description: 'HookCallback<V> = (value) => void | Promise<void>'
 
 > **HookCallback**\<`V`\> = (`value`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [bee-js/src/types/index.ts:502](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L502)
+Defined in: [bee-js/src/types/index.ts:502](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L502)
 
 ## Type Parameters
 

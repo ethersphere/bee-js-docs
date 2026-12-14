@@ -1,6 +1,6 @@
 # Interface: ChainState
 
-Defined in: [bee-js/src/types/debug.ts:271](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L271)
+Defined in: [bee-js/src/types/debug.ts:271](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L271)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:271](https://github.com/ethersphere/bee-j
 
 > **block**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:273](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L273)
+Defined in: [bee-js/src/types/debug.ts:273](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L273)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:273](https://github.com/ethersphere/bee-j
 
 > **chainTip**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:272](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L272)
+Defined in: [bee-js/src/types/debug.ts:272](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L272)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [bee-js/src/types/debug.ts:272](https://github.com/ethersphere/bee-j
 
 > **currentPrice**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:275](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L275)
+Defined in: [bee-js/src/types/debug.ts:275](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L275)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [bee-js/src/types/debug.ts:275](https://github.com/ethersphere/bee-j
 
 > `optional` **minimumValidityBlocks**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:276](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L276)
+Defined in: [bee-js/src/types/debug.ts:276](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L276)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [bee-js/src/types/debug.ts:276](https://github.com/ethersphere/bee-j
 
 > **totalAmount**: [`NumberString`](../type-aliases/NumberString.md)
 
-Defined in: [bee-js/src/types/debug.ts:274](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L274)
+Defined in: [bee-js/src/types/debug.ts:274](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L274)

@@ -1,6 +1,6 @@
 # Class: BeeError
 
-Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/error.ts#L1)
+Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/error.ts#L1)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [bee-js/src/utils/error.ts:1](https://github.com/ethersphere/bee-js/
 
 > **new BeeError**(`message`): `BeeError`
 
-Defined in: [bee-js/src/utils/error.ts:2](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/utils/error.ts#L2)
+Defined in: [bee-js/src/utils/error.ts:2](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/utils/error.ts#L2)
 
 #### Parameters
 

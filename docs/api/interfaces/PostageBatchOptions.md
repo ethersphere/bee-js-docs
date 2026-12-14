@@ -1,6 +1,6 @@
 # Interface: PostageBatchOptions
 
-Defined in: [bee-js/src/types/index.ts:711](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L711)
+Defined in: [bee-js/src/types/index.ts:711](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L711)
 
 Options for creation of postage batch
 
@@ -10,7 +10,7 @@ Options for creation of postage batch
 
 > `optional` **feePriority**: `"low"` \| `"market"` \| `"aggressive"`
 
-Defined in: [bee-js/src/types/index.ts:722](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L722)
+Defined in: [bee-js/src/types/index.ts:722](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L722)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [bee-js/src/types/index.ts:722](https://github.com/ethersphere/bee-j
 
 > `optional` **gasPrice**: `string` \| `bigint` \| [`NumberString`](../type-aliases/NumberString.md)
 
-Defined in: [bee-js/src/types/index.ts:720](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L720)
+Defined in: [bee-js/src/types/index.ts:720](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L720)
 
 Sets gas price in Wei for the transaction that creates the postage batch
 
@@ -28,7 +28,7 @@ Sets gas price in Wei for the transaction that creates the postage batch
 
 > `optional` **immutableFlag**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:727](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L727)
+Defined in: [bee-js/src/types/index.ts:727](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L727)
 
 Controls whether data can be overwritten that was uploaded with this postage batch.
 
@@ -38,7 +38,7 @@ Controls whether data can be overwritten that was uploaded with this postage bat
 
 > `optional` **label**: `string`
 
-Defined in: [bee-js/src/types/index.ts:715](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L715)
+Defined in: [bee-js/src/types/index.ts:715](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L715)
 
 Sets label for the postage batch
 
@@ -48,7 +48,7 @@ Sets label for the postage batch
 
 > `optional` **waitForUsable**: `boolean`
 
-Defined in: [bee-js/src/types/index.ts:739](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L739)
+Defined in: [bee-js/src/types/index.ts:739](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L739)
 
 The returned Promise will await until the purchased Postage Batch is usable.
 In other word, it has to have enough block confirmations that Bee pronounce it usable.
@@ -69,7 +69,7 @@ true
 
 > `optional` **waitForUsableTimeout**: `number`
 
-Defined in: [bee-js/src/types/index.ts:745](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/index.ts#L745)
+Defined in: [bee-js/src/types/index.ts:745](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/index.ts#L745)
 
 When waiting for the postage stamp to become usable, this specify the timeout for the waiting.
 Default: 120s

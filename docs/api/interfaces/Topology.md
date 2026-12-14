@@ -1,6 +1,6 @@
 # Interface: Topology
 
-Defined in: [bee-js/src/types/debug.ts:215](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L215)
+Defined in: [bee-js/src/types/debug.ts:215](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L215)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [bee-js/src/types/debug.ts:215](https://github.com/ethersphere/bee-j
 
 > **baseAddr**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:216](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L216)
+Defined in: [bee-js/src/types/debug.ts:216](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L216)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [bee-js/src/types/debug.ts:216](https://github.com/ethersphere/bee-j
 
 > **bins**: `object`
 
-Defined in: [bee-js/src/types/debug.ts:224](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L224)
+Defined in: [bee-js/src/types/debug.ts:224](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L224)
 
 #### bin\_0
 
@@ -152,7 +152,7 @@ Defined in: [bee-js/src/types/debug.ts:224](https://github.com/ethersphere/bee-j
 
 > **connected**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:218](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L218)
+Defined in: [bee-js/src/types/debug.ts:218](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L218)
 
 ***
 
@@ -160,7 +160,7 @@ Defined in: [bee-js/src/types/debug.ts:218](https://github.com/ethersphere/bee-j
 
 > **depth**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:221](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L221)
+Defined in: [bee-js/src/types/debug.ts:221](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L221)
 
 ***
 
@@ -168,7 +168,7 @@ Defined in: [bee-js/src/types/debug.ts:221](https://github.com/ethersphere/bee-j
 
 > **networkAvailability**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:223](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L223)
+Defined in: [bee-js/src/types/debug.ts:223](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L223)
 
 ***
 
@@ -176,7 +176,7 @@ Defined in: [bee-js/src/types/debug.ts:223](https://github.com/ethersphere/bee-j
 
 > **nnLowWatermark**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:220](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L220)
+Defined in: [bee-js/src/types/debug.ts:220](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L220)
 
 ***
 
@@ -184,7 +184,7 @@ Defined in: [bee-js/src/types/debug.ts:220](https://github.com/ethersphere/bee-j
 
 > **population**: `number`
 
-Defined in: [bee-js/src/types/debug.ts:217](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L217)
+Defined in: [bee-js/src/types/debug.ts:217](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L217)
 
 ***
 
@@ -192,7 +192,7 @@ Defined in: [bee-js/src/types/debug.ts:217](https://github.com/ethersphere/bee-j
 
 > **reachability**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:222](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L222)
+Defined in: [bee-js/src/types/debug.ts:222](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L222)
 
 ***
 
@@ -200,4 +200,4 @@ Defined in: [bee-js/src/types/debug.ts:222](https://github.com/ethersphere/bee-j
 
 > **timestamp**: `string`
 
-Defined in: [bee-js/src/types/debug.ts:219](https://github.com/ethersphere/bee-js/blob/v14.0.0/src/types/debug.ts#L219)
+Defined in: [bee-js/src/types/debug.ts:219](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/types/debug.ts#L219)

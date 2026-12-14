@@ -1,6 +1,6 @@
 # Enumeration: ChunkStreamStatus
 
-Defined in: bee-js/src/chunk/stream-proto.ts:11
+Defined in: [bee-js/src/chunk/stream-proto.ts:11](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L11)
 
 Status of a reply on the chunk stream.
 
@@ -10,7 +10,7 @@ Status of a reply on the chunk stream.
 
 > **BAD\_REQUEST**: `4`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:18
+Defined in: [bee-js/src/chunk/stream-proto.ts:18](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L18)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: bee-js/src/chunk/stream-proto.ts:18
 
 > **BUSY**: `5`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:20
+Defined in: [bee-js/src/chunk/stream-proto.ts:20](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L20)
 
 The node's request queue is full. Retry with backoff.
 
@@ -28,7 +28,7 @@ The node's request queue is full. Retry with backoff.
 
 > **ERROR**: `3`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:17
+Defined in: [bee-js/src/chunk/stream-proto.ts:17](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L17)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: bee-js/src/chunk/stream-proto.ts:17
 
 > **NOT\_FOUND**: `2`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:16
+Defined in: [bee-js/src/chunk/stream-proto.ts:16](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L16)
 
 The node does not have the chunk and the peers it asked did not return it. The chunk may still exist.
 
@@ -46,7 +46,7 @@ The node does not have the chunk and the peers it asked did not return it. The c
 
 > **OK**: `1`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:14
+Defined in: [bee-js/src/chunk/stream-proto.ts:14](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L14)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: bee-js/src/chunk/stream-proto.ts:14
 
 > **UNAVAILABLE**: `6`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:22
+Defined in: [bee-js/src/chunk/stream-proto.ts:22](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L22)
 
 The node ran out of peers to ask. The chunk may or may not exist.
 
@@ -64,6 +64,6 @@ The node ran out of peers to ask. The chunk may or may not exist.
 
 > **UNSPECIFIED**: `0`
 
-Defined in: bee-js/src/chunk/stream-proto.ts:13
+Defined in: [bee-js/src/chunk/stream-proto.ts:13](https://github.com/ethersphere/bee-js/blob/e562ad482060f1dbd8dfa5767e9aadbfead05668/src/chunk/stream-proto.ts#L13)
 
 Never sent by Bee.
