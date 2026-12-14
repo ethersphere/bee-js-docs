@@ -427,7 +427,7 @@ To use it, save the script to a file called `getBatch.js` so we can import it in
 
 ```javascript
 import { Bee } from '@ethersphere/bee-js'
-import { getBatch } from './getBatch'
+import { getBatch } from './getBatch.js'
 
 const bee = new Bee('http://localhost:1633')
 

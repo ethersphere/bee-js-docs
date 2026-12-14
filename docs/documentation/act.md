@@ -410,9 +410,26 @@ if (reference instanceof ActReference) {
 }
 ```
 
-Some operations do not support ACT:
+A feed update cannot point to ACT content. Uploading a feed update with `act: true` throws `Feed updates cannot be uploaded with ACT`.
 
-- A feed update cannot point to ACT content. Uploading a feed update with `act: true` throws `Feed updates cannot be uploaded with ACT`.
-- `MantarayNode#saveRecursively` with `act: true` throws when Bee returns an 81 byte reference for one of the forks, because it does not fit in a manifest node. To protect a whole directory, upload it as a collection, for example with `bee.collection.uploadFromDirectory` and `act: true`, which returns a single `ActReference` for the collection.
+A manifest you build with `MantarayNode` can be saved under ACT. `saveRecursively` with `act: true` uploads the root node with ACT and returns an `ActReference` with its `historyAddress`. The nodes below the root are uploaded encrypted, because an 81 byte reference does not fit in a manifest node. They can only be found through the root, so reading any file of the manifest still requires ACT access to the root. Pass the history address of a grantee list as `actHistoryAddress` to share the manifest with its grantees.
+
+```ts
+const node = new MantarayNode()
+node.addFork('index.html', indexReference, { 'Content-Type': 'text/html', Filename: 'index.html' })
+
+const { reference, historyAddress } = await node.saveRecursively(bee, batchId, {
+  act: true,
+  actHistoryAddress: granteeList.historyref,
+})
+
+// A grantee, on their own node
+const file = await bee.file.download(reference, 'index.html', {
+  actPublisher: publisherPublicKey,
+  actHistoryAddress: historyAddress.getOrThrow(),
+})
+```
+
+`MantarayNode.unmarshal` with the same ACT options, followed by `loadRecursively`, reads the whole manifest back. To protect a directory from disk, uploading it with `bee.collection.uploadFromDirectory` and `act: true` is simpler and also returns a single `ActReference`.
 
 A feed manifest can be created with ACT: `bee.feed.createManifest` with `act: true` returns an `ActReference` together with the `historyAddress` that readers need. See [Using Feed Manifests for Fixed References](./soc-and-feeds.md#using-feed-manifests-for-fixed-references).

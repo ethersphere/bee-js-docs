@@ -11,6 +11,7 @@ Version 14 targets Bee 2.8.4 and `@ethersphere/core-sdk` 2.1. Most of its breaki
 ## Requirements
 
 - Bee 2.8.4 or later, which serves API version 9.3.0. `bee.status.isSupportedApiVersion()` compares major API versions, so bee-js 14 reports an older node as unsupported, and bee-js 13 reports a Bee 2.8.4 node as unsupported.
+- Node.js 22 or later, when you run bee-js in Node.js. See [Node.js 22 and the built-in WebSocket](#nodejs-22-and-the-built-in-websocket).
 - If your project depends on `@ethersphere/core-sdk` directly, upgrade it to 2.1 together with `bee-js`.
 
 :::warning Upgrade bee-js before your nodes
@@ -92,7 +93,7 @@ The other ACT changes:
 - The download methods (`bee.data.download`, `bee.file.download`, their readable and probe variants, and `MantarayNode.unmarshal`) accept an `ActReference` or its 162-character hex string.
 - Uploading the same content twice with ACT returns two different references, because each upload draws a new nonce. Do not deduplicate or cache by ACT reference.
 - Uploading a feed update with `act: true` throws `Feed updates cannot be uploaded with ACT`.
-- `MantarayNode#saveRecursively` with `act: true` throws when Bee returns an 81-byte reference for a fork, which with Bee 2.8.4 is every fork. To protect a whole directory, upload it as a collection, for example with `bee.collection.uploadFromDirectory` and `act: true`, which returns one `ActReference` for the collection.
+- `MantarayNode#saveRecursively` with `act: true` uploads only the root node with ACT and returns an `ActReference` for it. The nodes below the root are uploaded encrypted, because an 81-byte reference does not fit in a manifest node. v13 uploaded every node with ACT and stored a history address in the metadata of each fork. `loadRecursively` still reads manifests saved that way.
 - An ACT download without `actTimestamp` reads the latest version of the grantee history.
 
 Where you persist references, for example in a database column or a validation pattern, allow 162 hex characters next to 64 and 128.
@@ -171,6 +172,16 @@ const { reference } = await reader.downloadReference({ index: 0 })
 The `at` option of feed writes is unchanged. It sets the timestamp stored in the update.
 
 The new `after` option of feed reads is not a replacement for `at`. It sets the index where Bee starts searching for the latest update, and the result is always the latest update. See [Faster Lookups on Long Feeds](./soc-and-feeds.md#faster-lookups-on-long-feeds).
+
+### Node.js 22 and the built-in WebSocket
+
+bee-js 14 opens its WebSocket connections for PSS, GSOC, BPS and the chunk stream with the `WebSocket` class that Node.js 22 and browsers provide, and no longer depends on the `ws` package. On an older Node.js version, these methods throw `WebSocket is not available: bee-js requires Node.js 22 or newer`.
+
+In Node.js, the headers you set on the `Bee` instance are still sent with the WebSocket handshake. Browsers do not allow headers on a WebSocket, so they are left out there, as in v13.
+
+The messages that `onError` callbacks receive come from the built-in client and differ from the ones `ws` produced. When a connection cannot be opened and Node.js gives no details, the message is `WebSocket error`.
+
+If you installed `@types/ws` only for the type declarations of bee-js 13, you can remove it.
 
 ### Smaller changes
 

@@ -543,7 +543,7 @@ import { Bee, EthAddress, Topic } from '@ethersphere/bee-js'
 
 const bee = new Bee('http://localhost:1633')
 
-const owner = new EthAddress('0x8d3766440f0d7b949a5e32995d09619a7f86e632')
+const owner = new EthAddress('0xfcad0b19bb29d4674531d6f115237e16afce377c')
 const topic = Topic.fromString('my-rolling-feed')
 const periodLength = 600 // must match the writer
 
